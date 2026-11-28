@@ -309,5 +309,63 @@
    "the telly": "the television",
    "half the battle": "a big part of solving a problem"
   }
+ },
+ {
+  "id": "s019",
+  "title": "Daniel's brother",
+  "genre": "Overheard conversation",
+  "text": "\"Did you hear about Daniel's brother?\" \"The one who got done for fraud?\" \"Yeah. Proper serious, apparently. It's a {{felony|felony}}, not some parking fine.\" \"So is he inside?\" \"Nah. The judge let him out on {{bail|bail}} until the trial. His mum put the house up as a guarantee.\" \"Blimey. Is he {{at liberty|at liberty}} to go abroad?\" \"No chance. Passport's gone, and he has to sign in at the station every Friday.\" \"Poor woman. She's had to bail him out twice already.\"",
+  "words": [
+   "felony",
+   "bail",
+   "at liberty"
+  ],
+  "gloss": {
+   "done for": "caught and punished for a crime",
+   "fraud": "crime of getting money by lying",
+   "inside": "in prison (informal)",
+   "blimey": "an exclamation of surprise",
+   "no chance": "definitely not",
+   "bail out": "help someone out of trouble, often with money",
+   "put up": "give money or property as a guarantee"
+  }
+ },
+ {
+  "id": "s020",
+  "title": "Straw for the chickens",
+  "genre": "WhatsApp",
+  "text": "Gran: Morning love. Dad's gone to the farm shop, can you help him later?\nMe: Course. What for?\nGran: He bought six straw {{bales|bale}} for the chickens and the lot is sitting in the rain.\nMe: The top ones will be {{damp|damp}} by now.\nGran: Probably. Don't let him leave them like that, they'll go mouldy.\nMe: I'll shift them into the shed. Is the shed door still stuck?\nGran: Yes. Kick it, it likes that.\nMe: Right. Kettle's on when I'm done?\nGran: Always.",
+  "words": [
+   "bale",
+   "damp"
+  ],
+  "gloss": {
+   "love": "friendly word for someone you know well",
+   "farm shop": "a shop on a farm selling local food",
+   "the lot": "all of it",
+   "mouldy": "covered in green or white growth because it is old and wet",
+   "shift": "move",
+   "kettle's on": "I will make tea"
+  }
+ },
+ {
+  "id": "s021",
+  "title": "Boat trip",
+  "genre": "Review",
+  "text": "Three stars. The boat trip itself was lovely, but the skipper's idea of a safety briefing was one {{feeble|feeble}} shrug. Halfway round the bay a wave came over the side and half the passengers were soaked. We ended up {{bailing|bail}} out water with a bucket while he rang the harbour. Nobody was hurt, but one chap declared he would {{bail|bail}} on the whole trip and swim home. He did not. Our tour guide, a retired pilot, said he had {{baled|bale}} out of worse. Lunch afterwards was proper good, though.",
+  "words": [
+   "feeble",
+   "bail",
+   "bale"
+  ],
+  "gloss": {
+   "skipper": "the captain of a small boat",
+   "shrug": "lifting your shoulders to show you don't know or don't care",
+   "soaked": "completely wet",
+   "chap": "man (informal)",
+   "proper good": "really good",
+   "bail out": "scoop water out of a boat",
+   "bale out": "jump from an aircraft in an emergency"
+  }
  }
 ]

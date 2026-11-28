@@ -703,7 +703,8 @@
      "The film is about a felon who tries to start again after leaving prison."
     ]
    }
-  ]
+  ],
+  "topic": "Crime and court"
  },
  {
   "word": "ridge",
@@ -738,6 +739,68 @@
      "The wind had blown the sand into long ridges.",
      "There was a ridge of dried mud where the lorry had turned.",
      "She felt a rough ridge on the back of the old coin."
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bail",
+  "pronunciation": "beɪl",
+  "topic": "Crime and court",
+  "definitions": [
+   {
+    "def": "Money paid to a court so an accused person can wait for their trial outside prison",
+    "context": "Law · News",
+    "description": "When someone is arrested, a court can let them go home until the trial, often after money is paid. This money is called bail. If bail is refused, the person stays in custody.",
+    "examples": [
+     "The judge granted bail on condition that he handed in his passport.",
+     "She was released on bail and told to report to the police station every Friday.",
+     "Prosecutors argued that he might flee, so the court refused bail.",
+     "His family paid £20,000 in bail and he walked out of the court that afternoon.",
+     "At the bail hearing, the defence said she was no danger to the public. She stayed in custody until the trial."
+    ]
+   },
+   {
+    "def": "To rescue someone from trouble (bail someone out), or to give up and leave (bail out, bail on)",
+    "context": "Everyday · Money · Informal",
+    "description": "Bail someone out means to help them out of a difficult situation, usually with money. In informal speech, bail on someone means to suddenly cancel or leave. The person goes in the middle: bail him out.",
+    "examples": [
+     "Her dad bailed her out when she couldn't pay the rent.",
+     "The government had to bail out the bank to stop it from collapsing.",
+     "The boat was leaking, so we spent an hour bailing out water with a bucket.",
+     "He bailed on us at the last minute, so we went to the pub without him.",
+     "The pilot baled out just before the plane crashed."
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bale",
+  "pronunciation": "beɪl",
+  "imgQuery": "hay bales field",
+  "definitions": [
+   {
+    "def": "A large bundle of hay, straw, cotton or paper, pressed together and tied up",
+    "context": "Farming · Objects",
+    "description": "Farmers cut grass or straw and press it into bales so it is easy to store and move. Round bales are rolled up and square ones are pressed flat. The machine that makes them is called a baler.",
+    "examples": [
+     "The farmer stacked the hay bales along the edge of the field.",
+     "A round bale is rolled up, and a square one is pressed flat.",
+     "The warehouse was full of bales of cotton.",
+     "Straw bales are even used to build houses.",
+     "The baler worked late into the evening to finish before the rain."
+    ]
+   },
+   {
+    "def": "To bale out: to jump from an aircraft in an emergency, or to scoop water out of a boat",
+    "context": "Emergencies · Boats",
+    "description": "Bale out is the same as bail out. British speakers often write bale out for jumping from a plane. You can also bale out a leaking boat with a bucket.",
+    "examples": [
+     "The pilot baled out just before the plane crashed.",
+     "We spent an hour baling out water with a bucket.",
+     "He baled out of the project when the budget was cut.",
+     "When the engine failed, the crew had to bale out over the sea.",
+     "The boat was sinking, so everyone grabbed a bucket and started to bale."
     ]
    }
   ]
