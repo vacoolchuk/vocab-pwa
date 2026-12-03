@@ -1,155 +1,159 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "intro": "Ten stories from the last day, rewritten in plain British English. Tap any word you don't know.",
  "items": [
   {
-   "id": "n2026-12-02-1",
+   "id": "n2026-12-03-1",
    "cat": "World",
-   "title": "Kim Jong Un meets Xi Jinping in China",
-   "text": "North Korean leader Kim Jong Un held a summit with Chinese President Xi Jinping during a state visit to China. According to Korean reports, Kim did not mention denuclearisation of the Korean Peninsula. He said he would give priority to relations with China. Xi, for his part, voiced firm support for the North Korean regime. The two leaders have also agreed to defend their countries' sovereignty and security together, according to a headline from Anadolu Agency.",
-   "source": "SBS News",
-   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008873978",
+   "title": "Estonia closes its border crossing with Russia",
+   "text": "Estonia has closed its crossing with Russia, and hundreds of lorries have been stuck at the nearby Russian-Latvian border. NATO has warned Moscow that it cannot defeat the alliance's militaries. US Secretary of State Rubio met NATO ministers as divisions over Russia deepen. He also backed a Polish plan to shoot down Russian missiles over Ukraine. Separately, a Spanish frigate joined the EU's first boarding of a so-called shadow fleet tanker.",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/video/2026/12/03/latest-news-bulletin-december-3rd-2026-morning",
    "gloss": {
-    "state visit": "an official visit to a country by a head of state",
-    "denuclearisation": "the removal of nuclear weapons from a place",
-    "give priority to": "to treat something as more important than other things",
-    "voice": "to say publicly what you think or feel",
-    "sovereignty": "the power of a country to govern itself"
+    "crossing": "a place where people and vehicles pass from one country to another",
+    "frigate": "a medium-sized warship",
+    "shadow fleet": "ships that carry oil in secret to avoid sanctions",
+    "deepen": "to become stronger or more serious",
+    "back": "to support a plan or person",
+    "board": "to go onto a ship, often to inspect it"
    }
   },
   {
-   "id": "n2026-12-02-2",
+   "id": "n2026-12-03-2",
    "cat": "World",
-   "title": "Settlers set fire to church in West Bank",
-   "text": "Israeli settlers attacked the West Bank towns of Taybeh and Aboud at about the same time. In Taybeh, a mostly Christian town, they set fire to a Catholic church and sprayed racist slogans. They also painted Hebrew graffiti on nearby homes. A reporter from Anadolu saw fire damage and a drawn Star of David. Italy's foreign minister described the violence against Palestinian civilians as \"full-scale persecution\", and Turkey condemned the attacks.",
-   "source": "Anadolu Agency",
-   "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-2-2026/4144775",
+   "title": "Russian drone hits outside German embassy in Kyiv",
+   "text": "A Russian drone exploded outside the German embassy in central Kyiv on Wednesday and set cars on fire. The blast came during a wave of strikes on the Ukrainian capital and regional cities. At least 17 people were killed in the attacks, according to the report. Germany's embassy building was damaged. The strikes come as tensions inside NATO over the war continue to rise.",
+   "source": "The Standard (Hong Kong)",
+   "url": "https://www.thestandard.com.hk/news/article/350310/Morning-Recap-December-3-2026",
    "gloss": {
-    "settler": "a person who moves to live in a new area, often one that others claim",
-    "set fire to": "to make something start burning",
-    "graffiti": "words or pictures painted on walls in public places",
-    "persecution": "cruel and unfair treatment of a group of people",
-    "condemn": "to say publicly that something is very bad"
+    "drone": "an aircraft without a pilot, controlled from the ground",
+    "embassy": "the official building of one country in another country",
+    "set on fire": "to make something start burning",
+    "wave of strikes": "a series of attacks one after another",
+    "regional": "in an area outside the capital city"
    }
   },
   {
-   "id": "n2026-12-02-3",
+   "id": "n2026-12-03-3",
    "cat": "UK",
-   "title": "Chinese carmakers may take quarter of UK sales",
-   "text": "Forecasts suggest that Chinese car brands could account for about one in four new car sales in the UK next year. The forecast covers 2027, which would mark a big change in the market. Motoring reports say Chinese firms have been gaining ground with British buyers. If the prediction proves correct, Chinese brands will take a much larger share of sales than they do at present.",
-   "source": "Daily Digest",
-   "url": "https://dailydigest.com/story/chinese-autos-tipped-to-capture-one-in-four-uk-sales-next-year-858889/",
+   "title": "MPs to debate the Energy Independence Bill",
+   "text": "MPs are due to debate the Energy Independence Bill in the Commons on Thursday. The bill has 186 clauses. It would strengthen the powers of Ofgem, the energy regulator, reform how the electricity grid is planned and let ministers remove gas standing charges. One clause, which would end the power of the North Sea Transition Authority to grant new petroleum licences, is contested. Reportedly, nearly 100 Labour MPs have urged the Prime Minister to oppose the Rosebank oil field.",
+   "source": "Hansard Society",
+   "url": "https://www.hansardsociety.org.uk/news/parliament-matters-bulletin-30-november-2026",
    "gloss": {
-    "forecast": "a statement about what is likely to happen in the future",
-    "account for": "to make up a certain part of a total",
-    "gain ground": "to become more successful or popular",
-    "hybrid": "a car that uses both petrol and electric power",
-    "market": "the buyers and sellers of a type of product"
+    "clause": "a separate part of a law or bill",
+    "regulator": "an official body that checks that an industry follows the rules",
+    "standing charge": "a fixed daily amount you pay for energy, whatever you use",
+    "contested": "argued about, not agreed",
+    "licence": "an official document that gives permission to do something",
+    "urge": "to strongly ask someone to do something"
    }
   },
   {
-   "id": "n2026-12-02-4",
+   "id": "n2026-12-03-4",
    "cat": "Football",
-   "title": "Man United director of football Wilcox leaves",
-   "text": "Manchester United's director of football, Jason Wilcox, has left the club by mutual agreement. The decision came amid pressure over United's poor start to the season. Wilcox joined the club as technical director in April 2024. The news follows a difficult start to the campaign for the club.",
-   "source": "Anadolu Agency",
-   "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-2-2026/4144775",
+   "title": "Haaland scores 100th home goal as City beat Leeds",
+   "text": "Manchester City beat Leeds United 2-0 at the Etihad on Wednesday night. Enzo Fernandez scored in the 28th minute after a run and pass from Jeremy Doku, and Erling Haaland added a second before half-time. It was Haaland's 100th home goal for the club and his 178th in total, which puts him second on City's all-time list behind Sergio Aguero. City had gone five league games without a win. Arsenal still lead the Premier League by four points.",
+   "source": "The National",
+   "url": "https://www.thenationalnews.com/sport/2026/12/03/erling-haaland-reaches-100-home-goals-as-man-city-cut-arsenals-lead-in-premier-league/",
    "gloss": {
-    "by mutual agreement": "in a way that both sides have accepted",
-    "amid": "during a difficult situation",
-    "pressure": "strong demands for someone to act or change",
-    "depart": "to leave a place or a job",
-    "replacement": "a person who takes over another person's job"
+    "run": "a fast movement with the ball towards goal",
+    "all-time list": "a ranking of everyone in the history of a club",
+    "go without a win": "to play several games and not win any",
+    "half-time": "the break in the middle of a match",
+    "lead": "to be in first place"
    }
   },
   {
-   "id": "n2026-12-02-5",
+   "id": "n2026-12-03-5",
    "cat": "Football",
-   "title": "Sol Campbell joins Premier League Hall of Fame",
-   "text": "Former defender Sol Campbell has been inducted into the Premier League Hall of Fame. The 52-year-old was chosen by the 26 existing members. He made 503 Premier League appearances over 19 seasons, playing for Tottenham, Arsenal, Portsmouth and Newcastle. Campbell won two league titles with Arsenal, including the unbeaten 2003-04 season, when the club went through the whole campaign without losing a league match.",
-   "source": "Anadolu Agency",
-   "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-2-2026/4144775",
+   "title": "Late drama as Chelsea beat Crystal Palace",
+   "text": "Chelsea ended a run of four straight league defeats with a dramatic 2-1 win over Crystal Palace. Jean-Philippe Mateta put Palace ahead in the first half. Levi Colwill equalised in the 94th minute, and substitute Estevao scored the winner two minutes later. Palace have now lost six league matches in a row. Elsewhere, Arsenal drew 1-1 with Brentford, who equalised in the 88th minute, and Liverpool beat Sunderland 2-1 with a stoppage-time goal from Bradley Barcola.",
+   "source": "The National",
+   "url": "https://www.thenationalnews.com/sport/2026/12/03/erling-haaland-reaches-100-home-goals-as-man-city-cut-arsenals-lead-in-premier-league/",
    "gloss": {
-    "induct": "to officially accept someone as a member of a special group",
-    "hall of fame": "a group of the most successful people in a sport",
-    "appearance": "a time when a player takes part in a match",
-    "unbeaten": "not having lost any matches",
-    "campaign": "a season of matches played by a team"
+    "end a run": "to stop a series of bad results",
+    "equalise": "to score a goal that makes the score level",
+    "substitute": "a player who comes on to replace another",
+    "in a row": "one after another, without a break",
+    "stoppage time": "extra minutes added at the end of a match",
+    "put ahead": "to score and take the lead"
    }
   },
   {
-   "id": "n2026-12-02-6",
+   "id": "n2026-12-03-6",
    "cat": "Tech",
-   "title": "Amazon unveils open AI model called Ergo",
-   "text": "Amazon has unveiled an artificial intelligence model called Ergo at its re:Invent conference in Las Vegas. The model is designed for software development and for business AI agents. It has 1.1 trillion parameters, and it uses 55 billion of them for each token. Amazon also announced Trainium3SR, a chip system meant to give faster AI answers. Ergo is open-weight and is available under a free licence, subject to Amazon's acceptable use policy.",
-   "source": "Anadolu Agency",
-   "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-2-2026/4144775",
+   "title": "Nvidia chief meets US lawmakers over chips in China",
+   "text": "Nvidia chief executive Jensen Huang met lawmakers in Washington on Wednesday to discuss how the company's AI chips ended up in China. Nvidia's general counsel, its top lawyer, also took part. A source told Reuters on Tuesday that US authorities had sent Nvidia subpoenas as part of chip smuggling investigations. Nvidia said it cooperates with all government requests for information. Between meetings, Huang appeared at an Nvidia event.",
+   "source": "The Standard (Hong Kong)",
+   "url": "https://www.thestandard.com.hk/news/article/350310/Morning-Recap-December-3-2026",
    "gloss": {
-    "unveil": "to show or announce something new for the first time",
-    "parameter": "a number inside an AI model that is adjusted during training",
-    "open-weight": "describes an AI model whose trained settings can be downloaded and used",
-    "subject to": "depending on certain rules or conditions",
-    "enterprise": "a large business or company"
+    "lawmaker": "a person who makes laws, such as a member of Congress",
+    "general counsel": "the top lawyer of a company",
+    "subpoena": "an official order to give documents or appear in court",
+    "smuggling": "taking goods into or out of a country illegally",
+    "cooperate with": "to help and work together with someone"
    }
   },
   {
-   "id": "n2026-12-02-7",
+   "id": "n2026-12-03-7",
    "cat": "Health",
-   "title": "NHS approves AI tool to predict heart attacks",
-   "text": "The NHS has approved an artificial intelligence tool that can forecast a person's risk of a heart attack up to ten years ahead. The headline claim is that the tool can look a decade into a patient's future. Doctors could use such a warning to spot patients at high risk earlier. The approval was reported on 2 December, and further details of the rollout have not yet been made clear.",
-   "source": "Daily Digest",
-   "url": "https://dailydigest.com/story/nhs-approves-ai-tool-that-predicts-heart-attacks-a-decade-in-advance-858743/",
+   "title": "Exercise may protect muscle during weight-loss drugs",
+   "text": "Researchers have reported that combining the weight-loss drug tirzepatide with resistance training reduced the loss of lean tissue and increased muscle strength. Lean tissue is the part of the body that is not fat, and it includes muscle. The finding was published by ScienceDaily on 1 December. It suggests that a simple change to a patient's routine could reduce a hidden cost of weight-loss drugs.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261128193128.htm",
    "gloss": {
-    "approve": "to officially agree that something can be used",
-    "forecast": "to say what will probably happen in the future",
-    "at risk": "in danger of something bad happening",
-    "spot": "to notice something",
-    "lifestyle": "the way a person lives, including diet and exercise"
+    "resistance training": "exercise that makes muscles work against weight or force",
+    "lean tissue": "body tissue that is not fat, such as muscle",
+    "hidden cost": "a bad effect that is not obvious at first",
+    "routine": "the things you do regularly",
+    "reduce": "to make smaller"
    }
   },
   {
-   "id": "n2026-12-02-8",
+   "id": "n2026-12-03-8",
    "cat": "Culture",
-   "title": "Sir Michael Caine dies at 93",
-   "text": "Michael Caine, the two-time Oscar winner, has died at the age of 93. He died at home, surrounded by his family, according to a statement given to Deadline. He was born Maurice Joseph Micklewhite in London on 14 March 1933 and appeared in more than 100 films. His breakthrough came in the 1960s with Zulu, The Ipcress File and Alfie, which brought his first Oscar nomination.",
-   "source": "Anadolu Agency",
-   "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-2-2026/4144775",
+   "title": "Greek cheesemaking joins UNESCO heritage list",
+   "text": "Traditional Greek cheesemaking has been added to UNESCO's list of intangible cultural heritage, Euronews reported. This list recognises living traditions, skills and practices that are passed down from one generation to the next, rather than buildings or objects. The decision is a boost for Greece's food culture and for the farmers and families who still make cheese by traditional methods.",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/video/2026/12/03/latest-news-bulletin-december-3rd-2026-morning",
    "gloss": {
-    "surrounded by": "with people or things all around you",
-    "statement": "an official written or spoken announcement",
-    "breakthrough": "the moment when someone first becomes successful",
-    "nomination": "the act of naming someone as a possible winner of a prize",
-    "appear in": "to take part in a film or show"
+    "intangible": "existing as an idea or practice, not as a physical object",
+    "heritage": "traditions and objects passed down from the past",
+    "pass down": "to give knowledge or skills to younger people",
+    "recognise": "to officially accept that something is important",
+    "boost": "something that helps and encourages"
    }
   },
   {
-   "id": "n2026-12-02-9",
+   "id": "n2026-12-03-9",
    "cat": "Business",
-   "title": "Investor Warren Buffett dies aged 96",
-   "text": "Warren Buffett, the chairman emeritus of Berkshire Hathaway, has died at the age of 96, the company announced. It said he turned a struggling textile maker into one of the largest conglomerates in the world. Korean media reported that his wealth was about 157.5 billion dollars. In 2006, he promised to give away 99% of his fortune to charity.",
-   "source": "Anadolu Agency",
-   "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-2-2026/4144775",
+   "title": "Housebuilder Berkeley cuts profit forecast as prices stall",
+   "text": "The housebuilder Berkeley has cut its full-year pre-tax profit forecast to about £265m, down from £350m. Reservations fell 15% year to date and 25% over the latest three months, and its shares dropped around 30% at one point. Nationwide reported 0% annual house price growth in November, the first time since January 2024. Prices fell 0.2% on the month, and the average price was £273,104. Bank Rate stands at 4% after a rise in November.",
+   "source": "CPA",
+   "url": "https://cpa.co.uk/uk-business-news-today-2-december-2026-economy-markets-insolvencies/",
    "gloss": {
-    "chairman emeritus": "a retired leader who keeps an honorary title",
-    "conglomerate": "a large company made up of many different businesses",
-    "struggling": "having a lot of difficulty, especially with money",
-    "fortune": "a very large amount of money",
-    "pledge": "to promise to do something"
+    "pre-tax profit": "profit before the company pays tax",
+    "forecast": "a statement about what you expect to happen",
+    "reservation": "a customer's early promise to buy a home",
+    "year to date": "from the start of this year until now",
+    "shares": "small parts of a company that people can buy and sell",
+    "Bank Rate": "the interest rate set by the Bank of England"
    }
   },
   {
-   "id": "n2026-12-02-10",
+   "id": "n2026-12-03-10",
    "cat": "Games",
-   "title": "Rockstar plans faster content after GTA VI",
-   "text": "Bloomberg's Jason Schreier has said that Rockstar Games wants to release new content faster after Grand Theft Auto VI. He spoke on the Pablo Torre Finds Out podcast after visiting the studio in October. Rockstar reportedly told him that the next game would not take another eight years. It built GTA VI with \"sideways expansion\" in mind, which could mean extra content or new games based on its core systems. There is still no release date for GTA VI Online.",
+   "title": "Rockstar says GTA VI was built to expand",
+   "text": "Bloomberg's Jason Schreier has said Rockstar Games' leaders told him in October that the next release would not take another eight years. He said they described GTA VI as built with \"sideways expansion\" in mind, which could mean new games using its core mechanics, not only traditional add-ons. These comments are secondhand, and Rockstar has made no official statement. Meanwhile, Push Square reports that GTA VI appears to have quietly added holiday content, including a Thanksgiving radio advert.",
    "source": "Pure Xbox",
    "url": "https://www.purexbox.com/news/2026/12/rockstar-plans-sideways-expansion-for-grand-theft-auto-6-not-just-gta-6-online",
    "gloss": {
-    "sideways expansion": "adding new content or games built on the same technology",
-    "reportedly": "according to what people say, but not confirmed",
-    "core": "the most important central part of something",
-    "studio": "a company that makes games or films",
-    "release date": "the day when a product goes on sale"
+    "sideways expansion": "adding new games or modes next to the main game, not just more of the same",
+    "core mechanics": "the basic rules and actions of how a game works",
+    "add-on": "extra content you can add to a game after release",
+    "secondhand": "told by another person, not directly from the source",
+    "in mind": "as a plan or purpose when making something"
    }
   }
  ]
