@@ -1,159 +1,165 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "intro": "Ten stories from the last day, rewritten in plain British English. Tap any word you don't know.",
  "items": [
   {
-   "id": "n2026-12-03-1",
+   "id": "n2026-12-04-1",
    "cat": "World",
-   "title": "Estonia closes its border crossing with Russia",
-   "text": "Estonia has closed its crossing with Russia, and hundreds of lorries have been stuck at the nearby Russian-Latvian border. NATO has warned Moscow that it cannot defeat the alliance's militaries. US Secretary of State Rubio met NATO ministers as divisions over Russia deepen. He also backed a Polish plan to shoot down Russian missiles over Ukraine. Separately, a Spanish frigate joined the EU's first boarding of a so-called shadow fleet tanker.",
-   "source": "Euronews",
-   "url": "https://www.euronews.com/video/2026/12/03/latest-news-bulletin-december-3rd-2026-morning",
+   "title": "US says Russia is not serious about peace",
+   "text": "US Secretary of State Marco Rubio has told NATO diplomats in Brussels that Russia is not serious about peace, according to officials familiar with the talks. He described the invasion of Ukraine as a strategic mistake and urged European states to boost their military support for Kyiv. His view differs from that of President Trump, who has said that Vladimir Putin wants a lasting settlement. Separately, envoys Steve Witkoff and Jared Kushner met British, French and German security advisers to discuss security guarantees for Ukraine.",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/europe/rubio-says-russia-not-serious-about-ukraine-peace-deal-sources-say-2026-12-03/",
    "gloss": {
-    "crossing": "a place where people and vehicles pass from one country to another",
-    "frigate": "a medium-sized warship",
-    "shadow fleet": "ships that carry oil in secret to avoid sanctions",
-    "deepen": "to become stronger or more serious",
-    "back": "to support a plan or person",
-    "board": "to go onto a ship, often to inspect it"
+    "strategic mistake": "a wrong decision that harms a country's long-term aims",
+    "urge": "to strongly encourage someone to do something",
+    "boost": "to increase or improve something",
+    "settlement": "an official agreement that ends a conflict",
+    "security guarantee": "a promise to defend a country if it is attacked",
+    "differ from": "to be unlike or to disagree with"
    }
   },
   {
-   "id": "n2026-12-03-2",
+   "id": "n2026-12-04-2",
    "cat": "World",
-   "title": "Russian drone hits outside German embassy in Kyiv",
-   "text": "A Russian drone exploded outside the German embassy in central Kyiv on Wednesday and set cars on fire. The blast came during a wave of strikes on the Ukrainian capital and regional cities. At least 17 people were killed in the attacks, according to the report. Germany's embassy building was damaged. The strikes come as tensions inside NATO over the war continue to rise.",
-   "source": "The Standard (Hong Kong)",
-   "url": "https://www.thestandard.com.hk/news/article/350310/Morning-Recap-December-3-2026",
+   "title": "Foreign troops could reach Gaza within 60 days",
+   "text": "The commander of the International Stabilization Force says about 500 troops could deploy to Gaza within 60 days. Major General Jasper Jeffers said agreements have been reached with Morocco, Kosovo and Albania, and that Egypt and Jordan are also expected to contribute. A base is planned in Rafah, and the first tasks will include securing roads. The troops must act defensively and avoid conflict with Israeli forces. Prime Minister Netanyahu wants Hamas to disarm before Israel withdraws, while Hamas wants the opposite.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months",
    "gloss": {
-    "drone": "an aircraft without a pilot, controlled from the ground",
-    "embassy": "the official building of one country in another country",
-    "set on fire": "to make something start burning",
-    "wave of strikes": "a series of attacks one after another",
-    "regional": "in an area outside the capital city"
+    "deploy": "to send soldiers or equipment to a place for a task",
+    "contribute": "to give help, money or troops to a shared effort",
+    "disarm": "to give up weapons",
+    "withdraw": "to take forces out of a place",
+    "secure": "to make a place safe and protected",
+    "defensively": "in a way that protects rather than attacks"
    }
   },
   {
-   "id": "n2026-12-03-3",
+   "id": "n2026-12-04-3",
    "cat": "UK",
-   "title": "MPs to debate the Energy Independence Bill",
-   "text": "MPs are due to debate the Energy Independence Bill in the Commons on Thursday. The bill has 186 clauses. It would strengthen the powers of Ofgem, the energy regulator, reform how the electricity grid is planned and let ministers remove gas standing charges. One clause, which would end the power of the North Sea Transition Authority to grant new petroleum licences, is contested. Reportedly, nearly 100 Labour MPs have urged the Prime Minister to oppose the Rosebank oil field.",
-   "source": "Hansard Society",
-   "url": "https://www.hansardsociety.org.uk/news/parliament-matters-bulletin-30-november-2026",
+   "title": "Russia summons UK and French ambassadors",
+   "text": "Russia has summoned the British and French ambassadors over a transcript of an alleged phone call between Prime Minister Andy Burnham and President Emmanuel Macron. The document claimed the two leaders planned to prolong the war in Ukraine until 2029. Both governments have called it fake, and Britain said the call never took place. The transcript first appeared on an anonymous blog in Japanese before Russian state media picked it up. No audio recording has been published.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/03/russia-transcript-uk-france-ukraine",
    "gloss": {
-    "clause": "a separate part of a law or bill",
-    "regulator": "an official body that checks that an industry follows the rules",
-    "standing charge": "a fixed daily amount you pay for energy, whatever you use",
-    "contested": "argued about, not agreed",
-    "licence": "an official document that gives permission to do something",
-    "urge": "to strongly ask someone to do something"
+    "summon": "to officially order someone to come and explain something",
+    "transcript": "a written copy of what was said",
+    "alleged": "claimed to be true but not proved",
+    "prolong": "to make something last longer",
+    "fake": "not real, made to deceive",
+    "pick up": "to start to report or use a story"
    }
   },
   {
-   "id": "n2026-12-03-4",
+   "id": "n2026-12-04-4",
    "cat": "Football",
-   "title": "Haaland scores 100th home goal as City beat Leeds",
-   "text": "Manchester City beat Leeds United 2-0 at the Etihad on Wednesday night. Enzo Fernandez scored in the 28th minute after a run and pass from Jeremy Doku, and Erling Haaland added a second before half-time. It was Haaland's 100th home goal for the club and his 178th in total, which puts him second on City's all-time list behind Sergio Aguero. City had gone five league games without a win. Arsenal still lead the Premier League by four points.",
-   "source": "The National",
-   "url": "https://www.thenationalnews.com/sport/2026/12/03/erling-haaland-reaches-100-home-goals-as-man-city-cut-arsenals-lead-in-premier-league/",
+   "title": "Man City end winless run with 2-0 win over Leeds",
+   "text": "Manchester City have ended a run of five Premier League games without a win by beating Leeds United 2-0 at the Etihad Stadium. Enzo Fernandez scored in the 28th minute, and Erling Haaland added a second just before half-time. It was Haaland's 178th club goal, which puts him second on City's all-time list behind Sergio Aguero. The result moved City up to second place with 26 points. Leeds stay seventh on 20 points, despite coming into the game on a three-match winning streak.",
+   "source": "ESPN",
+   "url": "https://www.espn.com/soccer/report/_/gameId/401879218",
    "gloss": {
-    "run": "a fast movement with the ball towards goal",
-    "all-time list": "a ranking of everyone in the history of a club",
-    "go without a win": "to play several games and not win any",
-    "half-time": "the break in the middle of a match",
-    "lead": "to be in first place"
+    "winless run": "a series of matches without a victory",
+    "add": "to score another goal",
+    "all-time list": "a ranking that covers the whole history of a club",
+    "streak": "a series of similar results in a row",
+    "move up": "to rise to a higher position",
+    "come into": "to arrive at an event in a certain state"
    }
   },
   {
-   "id": "n2026-12-03-5",
+   "id": "n2026-12-04-5",
    "cat": "Football",
-   "title": "Late drama as Chelsea beat Crystal Palace",
-   "text": "Chelsea ended a run of four straight league defeats with a dramatic 2-1 win over Crystal Palace. Jean-Philippe Mateta put Palace ahead in the first half. Levi Colwill equalised in the 94th minute, and substitute Estevao scored the winner two minutes later. Palace have now lost six league matches in a row. Elsewhere, Arsenal drew 1-1 with Brentford, who equalised in the 88th minute, and Liverpool beat Sunderland 2-1 with a stoppage-time goal from Bradley Barcola.",
-   "source": "The National",
-   "url": "https://www.thenationalnews.com/sport/2026/12/03/erling-haaland-reaches-100-home-goals-as-man-city-cut-arsenals-lead-in-premier-league/",
+   "title": "Real Madrid lead Champions League table",
+   "text": "Real Madrid lead the Champions League league phase on 15 points, with Paris Saint-Germain second on 13. The final matchday takes place on 8 and 9 December. The top eight teams reach the last 16 directly, and the top two also get home advantage in the second leg of the knockout rounds. Only nine points separate first place from 24th, the last play-off spot, so many clubs still have something to play for. In La Liga, Barcelona top the table on 39 points.",
+   "source": "Fox Sports",
+   "url": "https://www.foxsports.com/stories/soccer/premier-league-la-liga-champions-league-mls-december",
    "gloss": {
-    "end a run": "to stop a series of bad results",
-    "equalise": "to score a goal that makes the score level",
-    "substitute": "a player who comes on to replace another",
-    "in a row": "one after another, without a break",
-    "stoppage time": "extra minutes added at the end of a match",
-    "put ahead": "to score and take the lead"
+    "league phase": "the first round of the Champions League, where every club plays eight different opponents",
+    "directly": "without needing another round",
+    "home advantage": "the benefit of playing in front of your own fans",
+    "knockout": "a stage where the loser of each tie goes out",
+    "play-off": "an extra round to decide the last places",
+    "top": "to be first in a table"
    }
   },
   {
-   "id": "n2026-12-03-6",
+   "id": "n2026-12-04-6",
    "cat": "Tech",
-   "title": "Nvidia chief meets US lawmakers over chips in China",
-   "text": "Nvidia chief executive Jensen Huang met lawmakers in Washington on Wednesday to discuss how the company's AI chips ended up in China. Nvidia's general counsel, its top lawyer, also took part. A source told Reuters on Tuesday that US authorities had sent Nvidia subpoenas as part of chip smuggling investigations. Nvidia said it cooperates with all government requests for information. Between meetings, Huang appeared at an Nvidia event.",
-   "source": "The Standard (Hong Kong)",
-   "url": "https://www.thestandard.com.hk/news/article/350310/Morning-Recap-December-3-2026",
+   "title": "Tech giants urge faster move to new encryption",
+   "text": "Eight major technology firms, including OpenAI, Anthropic, Microsoft, Google and Apple, have urged organisations to adopt post-quantum cryptography more quickly. The call followed a warning from the US National Security Agency about undisclosed discoveries made with artificial intelligence that could threaten current encryption systems. American authorities said there is no immediate or widespread threat. Cybersecurity shares rose sharply on the news, while Bitcoin fell to a two-year low. The firms said organisations should start moving to the new methods as soon as possible.",
+   "source": "CNN",
+   "url": "https://edition.cnn.com/2026/12/03/business/encryption-threat-post-quantum-computing-intl",
    "gloss": {
-    "lawmaker": "a person who makes laws, such as a member of Congress",
-    "general counsel": "the top lawyer of a company",
-    "subpoena": "an official order to give documents or appear in court",
-    "smuggling": "taking goods into or out of a country illegally",
-    "cooperate with": "to help and work together with someone"
+    "encryption": "a way of turning data into a secret code",
+    "post-quantum cryptography": "security methods designed to resist very powerful future computers",
+    "undisclosed": "not made public",
+    "threaten": "to be a danger to something",
+    "shares": "parts of a company that investors can buy",
+    "two-year low": "the lowest level for two years"
    }
   },
   {
-   "id": "n2026-12-03-7",
-   "cat": "Health",
-   "title": "Exercise may protect muscle during weight-loss drugs",
-   "text": "Researchers have reported that combining the weight-loss drug tirzepatide with resistance training reduced the loss of lean tissue and increased muscle strength. Lean tissue is the part of the body that is not fat, and it includes muscle. The finding was published by ScienceDaily on 1 December. It suggests that a simple change to a patient's routine could reduce a hidden cost of weight-loss drugs.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261128193128.htm",
+   "id": "n2026-12-04-7",
+   "cat": "Science",
+   "title": "El Nino is the strongest ever recorded",
+   "text": "The World Meteorological Organization has said the current El Nino is the strongest since measurements began in 1950. It is expected to peak in December or January, and there is a 90 per cent chance that it will last until April 2027. Provisional data show that November was the first month on record to be more than 2C above pre-industrial levels. UN food agencies warn that 49 million more people could face acute food insecurity by the end of 2027.",
+   "source": "Arab News",
+   "url": "https://www.arabnews.com/world/el-nino-warming-spell-is-strongest-ever-recorded-un-3015143",
    "gloss": {
-    "resistance training": "exercise that makes muscles work against weight or force",
-    "lean tissue": "body tissue that is not fat, such as muscle",
-    "hidden cost": "a bad effect that is not obvious at first",
-    "routine": "the things you do regularly",
-    "reduce": "to make smaller"
+    "El Nino": "a natural warming of Pacific Ocean waters that changes weather worldwide",
+    "peak": "to reach the highest point",
+    "provisional": "not final, and likely to change",
+    "pre-industrial": "from before large-scale factories and fossil fuel use",
+    "acute": "very serious and sudden",
+    "food insecurity": "not having enough reliable access to food"
    }
   },
   {
-   "id": "n2026-12-03-8",
+   "id": "n2026-12-04-8",
    "cat": "Culture",
-   "title": "Greek cheesemaking joins UNESCO heritage list",
-   "text": "Traditional Greek cheesemaking has been added to UNESCO's list of intangible cultural heritage, Euronews reported. This list recognises living traditions, skills and practices that are passed down from one generation to the next, rather than buildings or objects. The decision is a boost for Greece's food culture and for the farmers and families who still make cheese by traditional methods.",
-   "source": "Euronews",
-   "url": "https://www.euronews.com/video/2026/12/03/latest-news-bulletin-december-3rd-2026-morning",
+   "title": "AFI names its best films and TV of 2026",
+   "text": "The American Film Institute has announced its top 10 films and TV shows of 2026. The Odyssey, Obsession and The Further Mis-Adventures of Cliff Booth received the top film distinction, while Dune: Part Three and Project Hail Mary also made the list. The Pitt, Hacks and The Diplomat were among the television honourees. The institute also gave special recognition to a documentary and a foreign-language film. Last year's honoree, One Battle After Another, went on to win the top film prize.",
+   "source": "Rotten Tomatoes",
+   "url": "https://editorial.rottentomatoes.com/article/2026-afi-winners/",
    "gloss": {
-    "intangible": "existing as an idea or practice, not as a physical object",
-    "heritage": "traditions and objects passed down from the past",
-    "pass down": "to give knowledge or skills to younger people",
-    "recognise": "to officially accept that something is important",
-    "boost": "something that helps and encourages"
+    "honouree": "a person or work that receives an award",
+    "distinction": "a special mark of excellence",
+    "special recognition": "an extra award for something outside the main list",
+    "documentary": "a film about real events or people",
+    "go on to": "to do something later as the next step",
+    "make the list": "to be included in a list"
    }
   },
   {
-   "id": "n2026-12-03-9",
+   "id": "n2026-12-04-9",
    "cat": "Business",
-   "title": "Housebuilder Berkeley cuts profit forecast as prices stall",
-   "text": "The housebuilder Berkeley has cut its full-year pre-tax profit forecast to about £265m, down from £350m. Reservations fell 15% year to date and 25% over the latest three months, and its shares dropped around 30% at one point. Nationwide reported 0% annual house price growth in November, the first time since January 2024. Prices fell 0.2% on the month, and the average price was £273,104. Bank Rate stands at 4% after a rise in November.",
-   "source": "CPA",
-   "url": "https://cpa.co.uk/uk-business-news-today-2-december-2026-economy-markets-insolvencies/",
+   "title": "Crypto market falls below $2 trillion",
+   "text": "The value of the global crypto market has dropped below $2 trillion after Bitcoin fell by nearly 14 per cent. The sell-off followed an unusual call from major US technology firms for stronger encryption. Wall Street ended the day mixed, with cybersecurity shares rising and Nvidia falling after its chief executive was questioned at a Senate hearing. Separately, weekly US jobless claims dropped to their lowest level in more than 57 years, which suggests that the labour market remains strong.",
+   "source": "The Standard (Hong Kong)",
+   "url": "https://www.thestandard.com.hk/finance/article/350429/Crypto-market-value-plunges-below-US2-trillion-after-big-tech-encryption-warning",
    "gloss": {
-    "pre-tax profit": "profit before the company pays tax",
-    "forecast": "a statement about what you expect to happen",
-    "reservation": "a customer's early promise to buy a home",
-    "year to date": "from the start of this year until now",
-    "shares": "small parts of a company that people can buy and sell",
-    "Bank Rate": "the interest rate set by the Bank of England"
+    "sell-off": "a period when many investors sell at once, pushing prices down",
+    "jobless claims": "requests for unemployment benefit",
+    "labour market": "the supply of jobs and workers",
+    "drop": "to fall in value",
+    "hearing": "an official meeting where people are questioned",
+    "dampen": "to reduce enthusiasm or confidence"
    }
   },
   {
-   "id": "n2026-12-03-10",
+   "id": "n2026-12-04-10",
    "cat": "Games",
-   "title": "Rockstar says GTA VI was built to expand",
-   "text": "Bloomberg's Jason Schreier has said Rockstar Games' leaders told him in October that the next release would not take another eight years. He said they described GTA VI as built with \"sideways expansion\" in mind, which could mean new games using its core mechanics, not only traditional add-ons. These comments are secondhand, and Rockstar has made no official statement. Meanwhile, Push Square reports that GTA VI appears to have quietly added holiday content, including a Thanksgiving radio advert.",
-   "source": "Pure Xbox",
-   "url": "https://www.purexbox.com/news/2026/12/rockstar-plans-sideways-expansion-for-grand-theft-auto-6-not-just-gta-6-online",
+   "title": "GTA 6 leads The Game Awards nominations",
+   "text": "Grand Theft Auto VI has received eight nominations for The Game Awards 2026, more than any other title. They include Game of the Year, Best Game Direction and Best Narrative, and Manni L. Perez is up for Best Performance as Lucia. The game is competing with titles such as 007 First Light, Control Resonant and Resident Evil Requiem. The ceremony takes place on 10 December. The game is not yet released.",
+   "source": "Push Square",
+   "url": "https://www.pushsquare.com/news/2026/11/the-game-awards-2026-nominees-revealed-gta-6-up-for-8-awards",
    "gloss": {
-    "sideways expansion": "adding new games or modes next to the main game, not just more of the same",
-    "core mechanics": "the basic rules and actions of how a game works",
-    "add-on": "extra content you can add to a game after release",
-    "secondhand": "told by another person, not directly from the source",
-    "in mind": "as a plan or purpose when making something"
+    "nomination": "a formal suggestion that someone or something could win a prize",
+    "narrative": "the story of a game",
+    "compete with": "to try to win against others",
+    "title": "the name of a game or film, used for the product itself",
+    "up for": "being considered for a prize",
+    "ceremony": "a formal public event"
    }
   }
  ]
