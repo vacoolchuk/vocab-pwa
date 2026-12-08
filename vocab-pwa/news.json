@@ -1,115 +1,162 @@
 {
-  "date": "2026-12-06",
-  "intro": "Seven stories from the last day, rewritten in plain British English. Tap any word you don't know.",
-  "items": [
-    {
-      "id": "n2026-12-06-1",
-      "cat": "World",
-      "title": "US jet goes down near the Strait of Hormuz",
-      "text": "An American F-16 fighter jet went down near the Strait of Hormuz on Friday, and the US military used a naval drone to rescue the pilot, according to the Wall Street Journal. The Washington Post has reported that the Pentagon believes an Iranian surface-to-air missile hit the aircraft, but the cause has not been officially confirmed. President Donald Trump said the pilot was in great shape. He also said that nobody knew exactly what had happened to the plane. The incident has raised fresh concern about tension in one of the world's busiest oil shipping routes.",
-      "source": "Times of Israel",
-      "url": "https://www.timesofisrael.com/liveblog-december-05-2026/",
-      "gloss": {
-        "go down": "to fall from the sky or crash (for an aircraft)",
-        "strait": "a narrow stretch of sea between two areas of land",
-        "surface-to-air missile": "a weapon fired from the ground to hit aircraft",
-        "confirm": "to say officially that something is true",
-        "shipping route": "a sea path used by cargo ships"
-      }
-    },
-    {
-      "id": "n2026-12-06-2",
-      "cat": "World",
-      "title": "Saudi Arabia stops Houthi missile aimed at Riyadh",
-      "text": "The Saudi-led coalition said on Saturday that it had destroyed a ballistic missile fired by Yemen's Houthis towards the Riyadh region. Saudi civil defence issued an alert for the area and later said that the danger had passed. Fighting has grown worse since the Houthis captured strategic areas on Yemen's Red Sea coast in September. Since the civil war started again in July, the group has launched missiles and drones at Saudi airports, oil facilities and office buildings.",
-      "source": "Times of Israel",
-      "url": "https://www.timesofisrael.com/liveblog-december-05-2026/",
-      "gloss": {
-        "intercept": "to stop something before it reaches its target",
-        "ballistic missile": "a rocket weapon that flies high and then falls onto a target",
-        "civil defence": "the organisation that protects people during attacks or disasters",
-        "all-clear": "a signal that a danger is over",
-        "strategic": "important for a long-term military or political plan",
-        "launch": "to fire a weapon or send something into the air"
-      }
-    },
-    {
-      "id": "n2026-12-06-3",
-      "cat": "World",
-      "title": "Senior aide to Rubio leaves State Department",
-      "text": "Dan Holler, counsellor of the State Department and a longtime aide to Secretary of State Marco Rubio, is leaving his post. He is likely to go in January, once a replacement has been found, according to two US officials. Axios reported the news first. Mr Holler led American delegations in talks between Israel and Lebanon. He is the seventh high-level State Department official to leave since mid-October, and almost all of them were appointed by President Trump or the White House.",
-      "source": "Times of Israel",
-      "url": "https://www.timesofisrael.com/liveblog-december-05-2026/",
-      "gloss": {
-        "aide": "a person who helps a senior politician or official",
-        "delegation": "a group of people sent to represent their country or organisation",
-        "replacement": "a person who takes over another person's job",
-        "appoint": "to choose someone officially for a job",
-        "step down": "to leave an important job"
-      }
-    },
-    {
-      "id": "n2026-12-06-4",
-      "cat": "Football",
-      "title": "Chelsea beat Liverpool 3-0 at Stamford Bridge",
-      "text": "Chelsea beat Liverpool 3-0 in the Premier League on Saturday. The match was played at Stamford Bridge and kicked off at 12.30pm. It was the first game of a busy weekend in Matchweek 14, which also included Manchester City's trip to Brentford and the north London derby on Sunday. Liverpool defender Virgil van Dijk called the result very disappointing after the final whistle. Liverpool play Leeds United in their next league match.",
-      "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/de/news/liverpool-beaten-stamford-bridge-chelsea-premier-league?amp=1",
-      "gloss": {
-        "kick off": "to start a football match",
-        "trip": "a visit to another team's stadium to play",
-        "derby": "a match between two local rivals",
-        "final whistle": "the sound that ends a match",
-        "defender": "a player whose main job is to stop the other team scoring"
-      }
-    },
-    {
-      "id": "n2026-12-06-5",
-      "cat": "Tech",
-      "title": "AI firms speed up plan for safer encryption",
-      "text": "Anthropic and OpenAI have said they will move faster to adopt post-quantum cryptography, a type of security designed to resist future quantum computers. In a joint statement, the companies said researchers testing unreleased AI models had found weaknesses in some internet encryption. Bloomberg reported that both firms aim to finish the change by the end of the first half of 2027. The statement said that official US standards from NIST are not affected, and it supports faster adoption of them.",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027",
-      "gloss": {
-        "encryption": "a way of scrambling data so only the right people can read it",
-        "post-quantum cryptography": "security methods designed to stay safe against quantum computers",
-        "weakness": "a fault that can be used to attack a system",
-        "unreleased": "not yet available to the public",
-        "adopt": "to start using something",
-        "aim to": "to plan or try to do something"
-      }
-    },
-    {
-      "id": "n2026-12-06-6",
-      "cat": "Science",
-      "title": "Study maps what microbes do on human skin",
-      "text": "Researchers in Singapore have developed a way to see which microbes on human skin are active, not just which are present. The team studied samples from five body locations on 27 healthy adults. They found that fungi called Malassezia and bacteria called Staphylococcus were very active in many people, even when they were not the most common. Microbes also changed their behaviour depending on where they lived, for example on the scalp or the cheek. The study appeared in Nature Biotechnology, and the method could help future research on acne and eczema.",
-      "source": "ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261201005914.htm",
-      "gloss": {
-        "microbe": "a very small living thing that can only be seen with a microscope",
-        "active": "working or doing something now",
-        "scalp": "the skin on top of the head",
-        "eczema": "a skin condition that makes the skin dry and itchy",
-        "reveal": "to show something that was hidden",
-        "depend on": "to be decided by something else"
-      }
-    },
-    {
-      "id": "n2026-12-06-7",
-      "cat": "Games",
-      "title": "GTA 6 reaches round two of Players' Voice vote",
-      "text": "Rockstar Games announced on 3 December that Grand Theft Auto VI had moved into the second round of The Game Awards Players' Voice vote. Round two voting closes on Saturday at 9pm Eastern Time. Players can choose up to five of ten games to take forward. The game leads this year's nominations with eight, including Game of the Year. The Game Awards ceremony takes place on 10 December in Los Angeles and will stream on more than 40 platforms.",
-      "source": "PlayStation LifeStyle",
-      "url": "https://www.playstationlifestyle.net/2026/12/04/gta-6-game-of-the-year-milestone-players-voice-round-2",
-      "gloss": {
-        "nomination": "a formal suggestion that someone or something may win a prize",
-        "advance": "to move forward to the next stage",
-        "ceremony": "a formal event to give out awards",
-        "stream": "to broadcast live over the internet",
-        "take place": "to happen",
-        "lead": "to be in first place or ahead of others"
-      }
-    }
-  ]
+ "date": "2026-12-08",
+ "intro": "Ten stories from the last day, rewritten in plain British English. Tap any word you don't know.",
+ "items": [
+  {
+   "id": "n2026-12-08-1",
+   "cat": "World",
+   "title": "Trump threatens Ukraine aid over US shutdown",
+   "text": "President Donald Trump has threatened to suspend military aid to Ukraine and withdraw US troops from abroad if Congress fails to agree a funding deal by Friday. Defence Secretary Pete Hegseth has reportedly prepared an unsigned order that would stop intelligence sharing, logistics and weapons support for Ukraine. Democrats want to block spending on the war with Iran unless Congress approves it, while Republicans are asking for more defence money. Republicans remain in control of Congress until January. The threat has raised fears among European allies about the future of American support.",
+   "source": "Wall Street Journal",
+   "url": "https://www.wsj.com/politics/policy/trump-government-shutdown-military-foreign-aid-35ef9d70",
+   "gloss": {
+    "shutdown": "a time when the government stops most of its work because it has no approved budget",
+    "withdraw": "to take away or pull back",
+    "funding deal": "an agreement on how much money the government can spend",
+    "unsigned order": "an official instruction that nobody has approved yet",
+    "intelligence sharing": "giving secret information about enemies to another country",
+    "allies": "countries that support each other"
+   }
+  },
+  {
+   "id": "n2026-12-08-2",
+   "cat": "World",
+   "title": "133 countries back rules of war in Jordan",
+   "text": "A total of 133 countries have adopted a declaration in Jordan promising to respect international humanitarian law, which sets rules for how wars are fought. The Red Cross says the countries that signed represent more than 80 per cent of the world's population. Israel and Myanmar did not sign the text. UN Secretary-General Antonio Guterres warned that humanitarian law is under full-scale attack. The conference took place on Monday while wars continue in several parts of the world, including Gaza and Ukraine.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference",
+   "gloss": {
+    "declaration": "an official public statement",
+    "humanitarian law": "international rules that protect civilians and prisoners in war",
+    "sign": "to agree to a document by writing your name on it",
+    "under attack": "being strongly criticised or threatened",
+    "take place": "to happen"
+   }
+  },
+  {
+   "id": "n2026-12-08-3",
+   "cat": "UK",
+   "title": "UK sets May 2027 start for under-16 social media ban",
+   "text": "The UK government has confirmed that a ban on social media for children under 16 will begin on 26 May 2027. The rules will cover platforms such as YouTube, Instagram, TikTok, Snapchat and Reddit, where people view others' content and use features such as endless scrolling. Messaging apps, online games and audio services, including Spotify and Duolingo, are exempt. Companies must use highly effective age checks, and those that break the rules could be fined up to 10 per cent of their global turnover. About 116,000 people took part in the public consultation.",
+   "source": "Arab News",
+   "url": "https://www.arabnews.com/world/uk-social-media-ban-for-under-16s-set-for-may-2027-3015596",
+   "gloss": {
+    "ban": "an official rule that stops something",
+    "exempt": "not required to follow a rule",
+    "age check": "a way of proving how old a user is",
+    "turnover": "the total money a company earns from sales",
+    "consultation": "a period when the public is asked for its opinions",
+    "take part in": "to join an activity"
+   }
+  },
+  {
+   "id": "n2026-12-08-4",
+   "cat": "Football",
+   "title": "Chelsea beat Liverpool 3-0 at home",
+   "text": "Chelsea beat Liverpool 3-0 on Saturday in one of the biggest games of the Premier League weekend. The defeat leaves Liverpool third in the table with 25 points after 14 matches. Elsewhere, Aston Villa and Crystal Palace drew 3-3, and Manchester United won 3-1 against Coventry. Brighton, who are fourth with 24 points, drew 0-0 at Nottingham Forest. Manchester City also dropped points, drawing 1-1 at Brentford, which keeps them behind the leaders.",
+   "source": "Nigfooty",
+   "url": "https://www.nigfooty.com/2026/12/premier-league-matchday-14-results-and.html",
+   "gloss": {
+    "defeat": "a loss in a game or contest",
+    "table": "the list that shows how teams rank",
+    "draw": "to finish a game with the same score",
+    "drop points": "to fail to win a match",
+    "leaders": "the teams at the top of the table"
+   }
+  },
+  {
+   "id": "n2026-12-08-5",
+   "cat": "Football",
+   "title": "Arsenal stay top after draw at Tottenham",
+   "text": "Arsenal drew 1-1 with Tottenham in the north London derby on Sunday and remain top of the Premier League. They have 31 points from 14 games, four more than second-placed Manchester City. Liverpool are third on 25 points, while Brighton and Leeds are fourth and fifth. Newcastle lost 1-0 at home to Sunderland on the same day, and Everton and Fulham drew 2-2. The next round of matches is on 12 and 13 December.",
+   "source": "Nigfooty",
+   "url": "https://www.nigfooty.com/2026/12/premier-league-matchday-14-results-and.html",
+   "gloss": {
+    "derby": "a match between two teams from the same area",
+    "remain": "to stay in the same position",
+    "second-placed": "in the position just below the top",
+    "round": "a set of matches played on the same weekend",
+    "lose": "to be beaten in a game"
+   }
+  },
+  {
+   "id": "n2026-12-08-6",
+   "cat": "Tech",
+   "title": "NATO warns AI could break encryption sooner",
+   "text": "NATO Secretary-General Mark Rutte has warned that artificial intelligence could weaken the encryption that protects the alliance's data sooner than expected. The US National Security Agency has also called AI-driven discoveries a significant threat and urged an immediate move to new forms of encryption. Officials say current systems have not been broken, but hostile states are collecting encrypted data to read it later. Experts say companies may now need to finish upgrades within a year, not five. NATO recently held its largest ever cyber exercise.",
+   "source": "Anadolu Agency",
+   "url": "https://aa.com.tr/en/world/nato-chief-warns-ai-could-threaten-encryption-systems-sooner-than-expected/4150999",
+   "gloss": {
+    "encryption": "turning information into a secret code so others cannot read it",
+    "alliance": "a group of countries that work together",
+    "urge": "to strongly ask someone to do something",
+    "hostile": "unfriendly or enemy",
+    "upgrade": "to replace something with a better version",
+    "cyber exercise": "a practice event that tests defence against online attacks"
+   }
+  },
+  {
+   "id": "n2026-12-08-7",
+   "cat": "Science",
+   "title": "Natural antibiotic switches off a deadly fungus",
+   "text": "Scientists have found that a natural antibiotic made by bacteria can disarm a dangerous fungus without killing it. The substance, called gladiolin, affects Candida albicans, a fungus that can cause serious infections. It makes the fungus use up its glucose supply very quickly, which switches off its aggressive behaviour. Researchers say this is a different way of fighting infection from simply destroying the germs. The findings were reported on ScienceDaily on Monday, and more research will be needed before any treatment is possible.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261201200732.htm",
+   "gloss": {
+    "fungus": "a living thing such as mould or yeast",
+    "disarm": "to remove the ability to cause harm",
+    "use up": "to finish a supply of something",
+    "aggressive": "ready to attack or cause damage",
+    "infection": "an illness caused by germs",
+    "glucose": "a type of sugar that gives energy"
+   }
+  },
+  {
+   "id": "n2026-12-08-8",
+   "cat": "Culture",
+   "title": "The Odyssey leads Golden Globe nominations",
+   "text": "Christopher Nolan's film The Odyssey has led the nominations for the 2027 Golden Globes, with nine nods, according to live reports from the announcement on Monday. In television, the comedy Beef is seen as the frontrunner. Dune: Part Three received only one nomination. The ceremony will take place on Sunday 10 January 2027 and will be hosted by Nikki Glaser. Sylvester Stallone will receive the Cecil B. DeMille Award for his contribution to entertainment, in a separate special programme.",
+   "source": "Yahoo Entertainment",
+   "url": "https://www.yahoo.com/entertainment/music/live/golden-globes-2027-nominations-live-updates-cara-delevingne-and-mike-colter-to-announce-the-nominees-this-morning-102309393.html",
+   "gloss": {
+    "nomination": "an official suggestion that someone or something could win a prize",
+    "nod": "an informal word for a nomination",
+    "frontrunner": "the person or thing most likely to win",
+    "host": "to present an event or show",
+    "contribution": "something you give to help achieve a result"
+   }
+  },
+  {
+   "id": "n2026-12-08-9",
+   "cat": "Business",
+   "title": "Tesla and SpaceX end merger talks",
+   "text": "Tesla and SpaceX have ended talks about a possible merger after their special committees failed to agree terms. Tesla said in a filing on Monday that valuation was the main obstacle. Tesla shares fell sharply in early trading, while SpaceX shares rose slightly. Elon Musk had publicly supported the idea in October, and a combined company could have been worth around 3.5 trillion dollars. The companies did not say whether talks could start again.",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tumbles-musk-spacex-merger-124132201.html",
+   "gloss": {
+    "merger": "when two companies join to become one",
+    "committee": "a small group chosen to make a decision",
+    "filing": "an official document sent to a regulator",
+    "valuation": "an estimate of how much a company is worth",
+    "obstacle": "something that makes progress difficult",
+    "shares": "small parts of a company that people can buy"
+   }
+  },
+  {
+   "id": "n2026-12-08-10",
+   "cat": "Games",
+   "title": "GTA VI takes over 40% of console playtime",
+   "text": "Grand Theft Auto VI, which came out on 19 November, took more than 40 per cent of all play time on PS5 in the US and on Xbox Series consoles worldwide in its first tracked week, according to Circana. No other game passed 7 per cent. Some 58 per cent of weekly active US PS5 players played it, and each spent an average of 21.1 hours in the game. Circana's figures cover only the first three days after release. The game also leads this year's Game Awards nominations with seven.",
+   "source": "Stupiddope",
+   "url": "https://stupiddope.com/2026/12/gta-vi-playtime-share-hits-over-40-on-ps5-and-xbox-in-launch-week-circana/",
+   "gloss": {
+    "come out": "to be released",
+    "play time": "the amount of time people spend playing",
+    "weekly active": "used at least once during a week",
+    "average": "the typical amount, found by adding and dividing",
+    "cover": "to include or deal with",
+    "nominations": "official suggestions for prizes"
+   }
+  }
+ ]
 }
