@@ -1,161 +1,140 @@
 {
- "date": "2026-12-08",
- "intro": "Ten stories from the last day, rewritten in plain British English. Tap any word you don't know.",
+ "date": "2026-12-09",
+ "intro": "Nine stories from the last day, rewritten in plain British English. Tap any word you don't know.",
  "items": [
   {
-   "id": "n2026-12-08-1",
+   "id": "n2026-12-09-1",
    "cat": "World",
-   "title": "Trump threatens Ukraine aid over US shutdown",
-   "text": "President Donald Trump has threatened to suspend military aid to Ukraine and withdraw US troops from abroad if Congress fails to agree a funding deal by Friday. Defence Secretary Pete Hegseth has reportedly prepared an unsigned order that would stop intelligence sharing, logistics and weapons support for Ukraine. Democrats want to block spending on the war with Iran unless Congress approves it, while Republicans are asking for more defence money. Republicans remain in control of Congress until January. The threat has raised fears among European allies about the future of American support.",
-   "source": "Wall Street Journal",
-   "url": "https://www.wsj.com/politics/policy/trump-government-shutdown-military-foreign-aid-35ef9d70",
-   "gloss": {
-    "shutdown": "a time when the government stops most of its work because it has no approved budget",
-    "withdraw": "to take away or pull back",
-    "funding deal": "an agreement on how much money the government can spend",
-    "unsigned order": "an official instruction that nobody has approved yet",
-    "intelligence sharing": "giving secret information about enemies to another country",
-    "allies": "countries that support each other"
-   }
-  },
-  {
-   "id": "n2026-12-08-2",
-   "cat": "World",
-   "title": "133 countries back rules of war in Jordan",
-   "text": "A total of 133 countries have adopted a declaration in Jordan promising to respect international humanitarian law, which sets rules for how wars are fought. The Red Cross says the countries that signed represent more than 80 per cent of the world's population. Israel and Myanmar did not sign the text. UN Secretary-General Antonio Guterres warned that humanitarian law is under full-scale attack. The conference took place on Monday while wars continue in several parts of the world, including Gaza and Ukraine.",
+   "title": "Germany: vote to stop AfD premier",
+   "text": "Lawmakers in the eastern state of Saxony-Anhalt voted on Tuesday for a new state premier. The SPD and the Greens backed Tamara Zieschang of the CDU, the caretaker interior minister, to keep the far-right AfD out of power. The AfD won 44% in September and holds 39 of 83 seats, which is short of a majority. Its candidate, Ulrich Siegmund, needed three more votes in the first two rounds. He would have been the first far-right state premier in Germany since 1945.",
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference",
+   "url": "https://www.aljazeera.com/news/2026/12/8/german-parties-back-unified-candidate-in-state-vote-to-block-far-right-afd",
    "gloss": {
-    "declaration": "an official public statement",
-    "humanitarian law": "international rules that protect civilians and prisoners in war",
-    "sign": "to agree to a document by writing your name on it",
-    "under attack": "being strongly criticised or threatened",
-    "take place": "to happen"
+    "caretaker": "temporary, in charge until a new person is chosen",
+    "far-right": "holding very strong nationalist political views",
+    "state premier": "the leader of a regional government",
+    "majority": "more than half of the votes or seats",
+    "back": "to support someone or something"
    }
   },
   {
-   "id": "n2026-12-08-3",
+   "id": "n2026-12-09-2",
+   "cat": "World",
+   "title": "Hezbollah calls national strike in Lebanon",
+   "text": "Hezbollah has asked people across Lebanon to strike and protest on Wednesday. The group wants the government to reverse its decision to send a weapons case to a court. The case began on 5 October, when security forces stopped a van full of explosives near Beirut, and thirteen people have been charged. President Joseph Aoun said there was no going back on the decision. On Monday, protesters burned tyres and blocked roads in Beirut, and a judge opened proceedings against 32 detained protesters.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case",
+   "gloss": {
+    "strike": "a refusal to work or open as a form of protest",
+    "refer to": "to send a matter to a court or an official body",
+    "charge": "to accuse someone officially of a crime",
+    "reverse": "to change a decision to the opposite",
+    "no going back": "the decision is final and will not change"
+   }
+  },
+  {
+   "id": "n2026-12-09-3",
+   "cat": "World",
+   "title": "Missile hits Kingdom Tower in Riyadh",
+   "text": "A projectile hit the lower part of Kingdom Tower, a 99-storey skyscraper in Riyadh, and injured 13 people. Seven were Saudi citizens and six were foreign nationals. Saudi Civil Defence blamed the Houthis, although the authorities were still identifying the projectile. Witnesses said shop windows nearby were shattered. It was the third major building struck in the Saudi capital in under a week.",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/09/houthi-strike-on-saudi-kingdom-tower-causes-damage-and-injures-13",
+   "gloss": {
+    "skyscraper": "a very tall building",
+    "projectile": "an object fired or thrown through the air",
+    "foreign nationals": "people who are citizens of other countries",
+    "shattered": "broken suddenly into many small pieces",
+    "blame": "to say that someone is responsible for something bad"
+   }
+  },
+  {
+   "id": "n2026-12-09-4",
    "cat": "UK",
-   "title": "UK sets May 2027 start for under-16 social media ban",
-   "text": "The UK government has confirmed that a ban on social media for children under 16 will begin on 26 May 2027. The rules will cover platforms such as YouTube, Instagram, TikTok, Snapchat and Reddit, where people view others' content and use features such as endless scrolling. Messaging apps, online games and audio services, including Spotify and Duolingo, are exempt. Companies must use highly effective age checks, and those that break the rules could be fined up to 10 per cent of their global turnover. About 116,000 people took part in the public consultation.",
-   "source": "Arab News",
-   "url": "https://www.arabnews.com/world/uk-social-media-ban-for-under-16s-set-for-may-2027-3015596",
+   "title": "Santander: scam victims over 75 lose most",
+   "text": "Santander has warned older people about fraud after new figures were published. The bank says scam victims aged over 75 lose more than £10,000 on average. That is a large sum for people who often live on a pension. The warning comes at a time of year when criminals often target shoppers and people who feel lonely. Banks urge customers to hang up if a caller asks for money or personal details.",
+   "source": "The Independent",
+   "url": "https://dailydigest.com/story/santander-warns-pensioners-after-ps10079-in-scam-losses-are-revealed-985007/",
    "gloss": {
-    "ban": "an official rule that stops something",
-    "exempt": "not required to follow a rule",
-    "age check": "a way of proving how old a user is",
-    "turnover": "the total money a company earns from sales",
-    "consultation": "a period when the public is asked for its opinions",
-    "take part in": "to join an activity"
+    "scam": "a trick to get money from someone dishonestly",
+    "on average": "as a typical amount when all cases are counted",
+    "pension": "regular money paid to someone who has retired",
+    "target": "to choose someone as a victim",
+    "hang up": "to end a phone call"
    }
   },
   {
-   "id": "n2026-12-08-4",
+   "id": "n2026-12-09-5",
    "cat": "Football",
-   "title": "Chelsea beat Liverpool 3-0 at home",
-   "text": "Chelsea beat Liverpool 3-0 on Saturday in one of the biggest games of the Premier League weekend. The defeat leaves Liverpool third in the table with 25 points after 14 matches. Elsewhere, Aston Villa and Crystal Palace drew 3-3, and Manchester United won 3-1 against Coventry. Brighton, who are fourth with 24 points, drew 0-0 at Nottingham Forest. Manchester City also dropped points, drawing 1-1 at Brentford, which keeps them behind the leaders.",
-   "source": "Nigfooty",
-   "url": "https://www.nigfooty.com/2026/12/premier-league-matchday-14-results-and.html",
+   "title": "Slavia Prague win 5-3 at Bayern Munich",
+   "text": "Slavia Prague beat Bayern Munich 5-3 in an eight-goal Champions League night. Barcelona beat Manchester City 2-1, and the page names Fermin Lopez and Raphinha among their scorers. Manchester United drew 1-1 with RB Leipzig and Aston Villa drew 1-1 with Paris Saint-Germain. After the games, Barcelona led the league phase table with 15 points from six matches.",
+   "source": "Khel Now",
+   "url": "https://khelnow.com/football/champions-league-table-8-december-202612",
    "gloss": {
-    "defeat": "a loss in a game or contest",
-    "table": "the list that shows how teams rank",
-    "draw": "to finish a game with the same score",
-    "drop points": "to fail to win a match",
-    "leaders": "the teams at the top of the table"
+    "thriller": "an exciting game with many goals",
+    "league phase": "the first stage of the competition where every team plays several games",
+    "draw": "to finish a game with the same score for both teams",
+    "scorer": "a player who scores a goal",
+    "lead": "to be in first place"
    }
   },
   {
-   "id": "n2026-12-08-5",
-   "cat": "Football",
-   "title": "Arsenal stay top after draw at Tottenham",
-   "text": "Arsenal drew 1-1 with Tottenham in the north London derby on Sunday and remain top of the Premier League. They have 31 points from 14 games, four more than second-placed Manchester City. Liverpool are third on 25 points, while Brighton and Leeds are fourth and fifth. Newcastle lost 1-0 at home to Sunderland on the same day, and Everton and Fulham drew 2-2. The next round of matches is on 12 and 13 December.",
-   "source": "Nigfooty",
-   "url": "https://www.nigfooty.com/2026/12/premier-league-matchday-14-results-and.html",
-   "gloss": {
-    "derby": "a match between two teams from the same area",
-    "remain": "to stay in the same position",
-    "second-placed": "in the position just below the top",
-    "round": "a set of matches played on the same weekend",
-    "lose": "to be beaten in a game"
-   }
-  },
-  {
-   "id": "n2026-12-08-6",
+   "id": "n2026-12-09-6",
    "cat": "Tech",
-   "title": "NATO warns AI could break encryption sooner",
-   "text": "NATO Secretary-General Mark Rutte has warned that artificial intelligence could weaken the encryption that protects the alliance's data sooner than expected. The US National Security Agency has also called AI-driven discoveries a significant threat and urged an immediate move to new forms of encryption. Officials say current systems have not been broken, but hostile states are collecting encrypted data to read it later. Experts say companies may now need to finish upgrades within a year, not five. NATO recently held its largest ever cyber exercise.",
-   "source": "Anadolu Agency",
-   "url": "https://aa.com.tr/en/world/nato-chief-warns-ai-could-threaten-encryption-systems-sooner-than-expected/4150999",
+   "title": "Megaspeed chief charged over Nvidia chips",
+   "text": "A chief executive linked to the company Megaspeed has been charged in the United States. Prosecutors say he conspired to divert Nvidia computer chips to China. Euronews says the case is tied to an ongoing scandal that involves Nvidia boss Jensen Huang. The charges were reported on Tuesday evening.",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/08/ceo-linked-to-megaspeed-charged-with-conspiring-to-divert-nvidia-chips-to-china",
    "gloss": {
-    "encryption": "turning information into a secret code so others cannot read it",
-    "alliance": "a group of countries that work together",
-    "urge": "to strongly ask someone to do something",
-    "hostile": "unfriendly or enemy",
-    "upgrade": "to replace something with a better version",
-    "cyber exercise": "a practice event that tests defence against online attacks"
+    "chief executive": "the person with the highest job in a company",
+    "conspire": "to secretly plan something illegal with other people",
+    "divert": "to send something to a different place",
+    "prosecutor": "a lawyer who brings a criminal case against someone",
+    "tied to": "connected with"
    }
   },
   {
-   "id": "n2026-12-08-7",
-   "cat": "Science",
-   "title": "Natural antibiotic switches off a deadly fungus",
-   "text": "Scientists have found that a natural antibiotic made by bacteria can disarm a dangerous fungus without killing it. The substance, called gladiolin, affects Candida albicans, a fungus that can cause serious infections. It makes the fungus use up its glucose supply very quickly, which switches off its aggressive behaviour. Researchers say this is a different way of fighting infection from simply destroying the germs. The findings were reported on ScienceDaily on Monday, and more research will be needed before any treatment is possible.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261201200732.htm",
-   "gloss": {
-    "fungus": "a living thing such as mould or yeast",
-    "disarm": "to remove the ability to cause harm",
-    "use up": "to finish a supply of something",
-    "aggressive": "ready to attack or cause damage",
-    "infection": "an illness caused by germs",
-    "glucose": "a type of sugar that gives energy"
-   }
-  },
-  {
-   "id": "n2026-12-08-8",
+   "id": "n2026-12-09-7",
    "cat": "Culture",
-   "title": "The Odyssey leads Golden Globe nominations",
-   "text": "Christopher Nolan's film The Odyssey has led the nominations for the 2027 Golden Globes, with nine nods, according to live reports from the announcement on Monday. In television, the comedy Beef is seen as the frontrunner. Dune: Part Three received only one nomination. The ceremony will take place on Sunday 10 January 2027 and will be hosted by Nikki Glaser. Sylvester Stallone will receive the Cecil B. DeMille Award for his contribution to entertainment, in a separate special programme.",
-   "source": "Yahoo Entertainment",
-   "url": "https://www.yahoo.com/entertainment/music/live/golden-globes-2027-nominations-live-updates-cara-delevingne-and-mike-colter-to-announce-the-nominees-this-morning-102309393.html",
+   "title": "Kengo Kuma pool opens in Copenhagen",
+   "text": "KAI, a new swimming and wellness centre in Copenhagen, opened to the public on 5 December. Japanese architect Kengo Kuma designed it for Paper Island on the harbour. It has indoor and outdoor pools, Japanese-style hot baths, a gym and a yoga studio. All 600 tickets for opening day sold out in under a minute. The harbour was heavily polluted until a clean-up about 25 years ago, and it is now a popular place to swim.",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/video/2026/12/08/denmark-architect-kengo-kuma-brings-japanese-bathing-culture-to-copenhagen",
    "gloss": {
-    "nomination": "an official suggestion that someone or something could win a prize",
-    "nod": "an informal word for a nomination",
-    "frontrunner": "the person or thing most likely to win",
-    "host": "to present an event or show",
-    "contribution": "something you give to help achieve a result"
+    "harbour": "a sheltered area of water where ships stay",
+    "polluted": "made dirty by harmful substances",
+    "clean-up": "the work of removing dirt or damage",
+    "sell out": "to sell all the tickets or items available",
+    "wellness": "good health of body and mind"
    }
   },
   {
-   "id": "n2026-12-08-9",
+   "id": "n2026-12-09-8",
    "cat": "Business",
-   "title": "Tesla and SpaceX end merger talks",
-   "text": "Tesla and SpaceX have ended talks about a possible merger after their special committees failed to agree terms. Tesla said in a filing on Monday that valuation was the main obstacle. Tesla shares fell sharply in early trading, while SpaceX shares rose slightly. Elon Musk had publicly supported the idea in October, and a combined company could have been worth around 3.5 trillion dollars. The companies did not say whether talks could start again.",
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tumbles-musk-spacex-merger-124132201.html",
+   "title": "Study: Russian oil reached EU after ban",
+   "text": "A study reported by Euronews says Russian oil still reached the European Union after the ban came into force. According to the headline, the oil earned about €500 million. The finding raises questions about how well the sanctions work. The full details of the study were not available when this issue was written.",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/08/exclusive-russian-oil-reached-eu-after-ban-earning-500mn-study-says",
    "gloss": {
-    "merger": "when two companies join to become one",
-    "committee": "a small group chosen to make a decision",
-    "filing": "an official document sent to a regulator",
-    "valuation": "an estimate of how much a company is worth",
-    "obstacle": "something that makes progress difficult",
-    "shares": "small parts of a company that people can buy"
+    "ban": "an official order that stops something",
+    "come into force": "to start to apply as a rule or law",
+    "sanctions": "penalties that stop countries trading with another country",
+    "finding": "a result of a study",
+    "earn": "to receive money for work or sales"
    }
   },
   {
-   "id": "n2026-12-08-10",
+   "id": "n2026-12-09-9",
    "cat": "Games",
-   "title": "GTA VI takes over 40% of console playtime",
-   "text": "Grand Theft Auto VI, which came out on 19 November, took more than 40 per cent of all play time on PS5 in the US and on Xbox Series consoles worldwide in its first tracked week, according to Circana. No other game passed 7 per cent. Some 58 per cent of weekly active US PS5 players played it, and each spent an average of 21.1 hours in the game. Circana's figures cover only the first three days after release. The game also leads this year's Game Awards nominations with seven.",
-   "source": "Stupiddope",
-   "url": "https://stupiddope.com/2026/12/gta-vi-playtime-share-hits-over-40-on-ps5-and-xbox-in-launch-week-circana/",
+   "title": "GTA VI gets update 1.003.001",
+   "text": "Rockstar began rolling out update 1.003.001 for Grand Theft Auto VI on Tuesday. It is available on PlayStation 5 and Xbox Series X|S. The patch fixes three missions: Fully Catered, Power Play and The Cartel Heist. It also improves autosave reliability and fixes a heat haze effect. Tech Times says it does not fix missing outfits in the Ultimate Edition.",
+   "source": "Tech Times",
+   "url": "https://www.techtimes.com/articles/332363/20261208/gta-6-update-fixes-three-missions-while-outfit-weather-bugs-go-unlisted.htm",
    "gloss": {
-    "come out": "to be released",
-    "play time": "the amount of time people spend playing",
-    "weekly active": "used at least once during a week",
-    "average": "the typical amount, found by adding and dividing",
-    "cover": "to include or deal with",
-    "nominations": "official suggestions for prizes"
+    "roll out": "to release something gradually to users",
+    "patch": "a small update that fixes problems in a game",
+    "crash": "to stop working suddenly",
+    "autosave": "a feature that saves progress automatically",
+    "fix": "to repair a problem"
    }
   }
  ]
