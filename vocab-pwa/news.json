@@ -1,140 +1,156 @@
 {
- "date": "2026-12-09",
- "intro": "Nine stories from the last day, rewritten in plain British English. Tap any word you don't know.",
+ "date": "2026-12-10",
+ "intro": "Ten stories from the last day, rewritten in plain British English. Tap any word you don't know.",
  "items": [
   {
-   "id": "n2026-12-09-1",
+   "id": "n2026-12-10-1",
    "cat": "World",
-   "title": "Germany: vote to stop AfD premier",
-   "text": "Lawmakers in the eastern state of Saxony-Anhalt voted on Tuesday for a new state premier. The SPD and the Greens backed Tamara Zieschang of the CDU, the caretaker interior minister, to keep the far-right AfD out of power. The AfD won 44% in September and holds 39 of 83 seats, which is short of a majority. Its candidate, Ulrich Siegmund, needed three more votes in the first two rounds. He would have been the first far-right state premier in Germany since 1945.",
+   "title": "Colombia: drone attack near president",
+   "text": "Colombian President Abelardo de la Espriella said on Wednesday that a drone attack was aimed at his helicopter in Pasto, in the south of the country. The drone crashed a short distance from the helipad. One woman was killed and another person was seriously injured. He called the incident a terrorist attack and said, \"You do not intimidate me.\" De la Espriella took office in August and has led a hard crackdown on crime. Critics say the violence has not fallen.",
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/8/german-parties-back-unified-candidate-in-state-vote-to-block-far-right-afd",
+   "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him",
    "gloss": {
-    "caretaker": "temporary, in charge until a new person is chosen",
-    "far-right": "holding very strong nationalist political views",
-    "state premier": "the leader of a regional government",
-    "majority": "more than half of the votes or seats",
-    "back": "to support someone or something"
+    "helipad": "a small landing area for helicopters",
+    "crackdown": "strong official action against crime or a group",
+    "take office": "to start a job, usually a senior political one",
+    "aim at": "to point or direct something at a target",
+    "seriously injured": "badly hurt"
    }
   },
   {
-   "id": "n2026-12-09-2",
-   "cat": "World",
-   "title": "Hezbollah calls national strike in Lebanon",
-   "text": "Hezbollah has asked people across Lebanon to strike and protest on Wednesday. The group wants the government to reverse its decision to send a weapons case to a court. The case began on 5 October, when security forces stopped a van full of explosives near Beirut, and thirteen people have been charged. President Joseph Aoun said there was no going back on the decision. On Monday, protesters burned tyres and blocked roads in Beirut, and a judge opened proceedings against 32 detained protesters.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case",
-   "gloss": {
-    "strike": "a refusal to work or open as a form of protest",
-    "refer to": "to send a matter to a court or an official body",
-    "charge": "to accuse someone officially of a crime",
-    "reverse": "to change a decision to the opposite",
-    "no going back": "the decision is final and will not change"
-   }
-  },
-  {
-   "id": "n2026-12-09-3",
-   "cat": "World",
-   "title": "Missile hits Kingdom Tower in Riyadh",
-   "text": "A projectile hit the lower part of Kingdom Tower, a 99-storey skyscraper in Riyadh, and injured 13 people. Seven were Saudi citizens and six were foreign nationals. Saudi Civil Defence blamed the Houthis, although the authorities were still identifying the projectile. Witnesses said shop windows nearby were shattered. It was the third major building struck in the Saudi capital in under a week.",
-   "source": "Euronews",
-   "url": "https://www.euronews.com/2026/12/09/houthi-strike-on-saudi-kingdom-tower-causes-damage-and-injures-13",
-   "gloss": {
-    "skyscraper": "a very tall building",
-    "projectile": "an object fired or thrown through the air",
-    "foreign nationals": "people who are citizens of other countries",
-    "shattered": "broken suddenly into many small pieces",
-    "blame": "to say that someone is responsible for something bad"
-   }
-  },
-  {
-   "id": "n2026-12-09-4",
+   "id": "n2026-12-10-2",
    "cat": "UK",
-   "title": "Santander: scam victims over 75 lose most",
-   "text": "Santander has warned older people about fraud after new figures were published. The bank says scam victims aged over 75 lose more than £10,000 on average. That is a large sum for people who often live on a pension. The warning comes at a time of year when criminals often target shoppers and people who feel lonely. Banks urge customers to hang up if a caller asks for money or personal details.",
-   "source": "The Independent",
-   "url": "https://dailydigest.com/story/santander-warns-pensioners-after-ps10079-in-scam-losses-are-revealed-985007/",
+   "title": "Burnham's 10-year plan due on 17 December",
+   "text": "Prime Minister Andy Burnham's ten-year plan for Britain is due to be published on 17 December. A small group around Downing Street is writing it. Some lobbyists say they have found it hard to get meetings with the people drafting it. The government has held roundtables with think tanks and academics. Warnings from the government's AI Security Institute reportedly led to a late push to add more about artificial intelligence. The CBI business group does not expect any big surprises.",
+   "source": "Wisevoter",
+   "url": "https://wisevoter.com/world/uk/2026/12/10/burnham-10-year-plan-britain-publication",
    "gloss": {
-    "scam": "a trick to get money from someone dishonestly",
-    "on average": "as a typical amount when all cases are counted",
-    "pension": "regular money paid to someone who has retired",
-    "target": "to choose someone as a victim",
-    "hang up": "to end a phone call"
+    "lobbyist": "a person paid to persuade politicians",
+    "draft": "to write a first version of a document",
+    "roundtable": "a meeting where people discuss a topic as equals",
+    "think tank": "a group of experts who study policy and give advice",
+    "last-minute": "done very late, just before a deadline"
    }
   },
   {
-   "id": "n2026-12-09-5",
+   "id": "n2026-12-10-3",
    "cat": "Football",
-   "title": "Slavia Prague win 5-3 at Bayern Munich",
-   "text": "Slavia Prague beat Bayern Munich 5-3 in an eight-goal Champions League night. Barcelona beat Manchester City 2-1, and the page names Fermin Lopez and Raphinha among their scorers. Manchester United drew 1-1 with RB Leipzig and Aston Villa drew 1-1 with Paris Saint-Germain. After the games, Barcelona led the league phase table with 15 points from six matches.",
-   "source": "Khel Now",
-   "url": "https://khelnow.com/football/champions-league-table-8-december-202612",
+   "title": "Mbappe double sinks Arsenal",
+   "text": "Real Madrid beat Arsenal 4-2 at the Emirates on Wednesday and reached the last 16 of the Champions League. Kylian Mbappe scored after about 88 seconds and again in the 19th minute. Yan Diomande and Jude Bellingham also scored for Madrid. Martin Odegaard replied for Arsenal. Mbappe has now scored in eight Champions League games in a row, a record that passes Lionel Messi. According to Opta, Arsenal were the first team in the competition to be 2-0 down at home after less than four minutes.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/sports/2026/12/9/mbappe-breaks-messis-champions-league-record-as-real-madrid-beat-arsenal",
    "gloss": {
-    "thriller": "an exciting game with many goals",
-    "league phase": "the first stage of the competition where every team plays several games",
-    "draw": "to finish a game with the same score for both teams",
-    "scorer": "a player who scores a goal",
-    "lead": "to be in first place"
+    "last 16": "the knockout round with sixteen teams left",
+    "in a row": "one after another without a break",
+    "reply": "to score a goal after the other team has scored",
+    "reach": "to get to a place or stage",
+    "pass": "to go beyond a number or record"
    }
   },
   {
-   "id": "n2026-12-09-6",
+   "id": "n2026-12-10-4",
+   "cat": "Football",
+   "title": "Eriksen retires at 34",
+   "text": "Christian Eriksen, the Denmark midfielder, has announced his retirement from football at the age of 34. He said: \"It's entirely my own decision. No doctor has told me I have to stop.\" The announcement came six months after he collapsed on the pitch for a second time while playing for Denmark against Ukraine. His first collapse was in June 2021 at Euro 2020, and he later had a defibrillator fitted. Eriksen won a record 151 caps for Denmark and played for Ajax, Tottenham, Inter Milan, Brentford, Manchester United and Wolfsburg.",
+   "source": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50731010/christian-eriksen-retires-man-united-tottenham-denmark",
+   "gloss": {
+    "retirement": "the act of stopping work or a career",
+    "collapse": "to fall down suddenly because of illness",
+    "defibrillator": "a device that sends electric shocks to keep the heart beating normally",
+    "cap": "an appearance for a national team",
+    "announce": "to say something officially and publicly"
+   }
+  },
+  {
+   "id": "n2026-12-10-5",
    "cat": "Tech",
-   "title": "Megaspeed chief charged over Nvidia chips",
-   "text": "A chief executive linked to the company Megaspeed has been charged in the United States. Prosecutors say he conspired to divert Nvidia computer chips to China. Euronews says the case is tied to an ongoing scandal that involves Nvidia boss Jensen Huang. The charges were reported on Tuesday evening.",
-   "source": "Euronews",
-   "url": "https://www.euronews.com/2026/12/08/ceo-linked-to-megaspeed-charged-with-conspiring-to-divert-nvidia-chips-to-china",
+   "title": "Nvidia cuts boss's salary to $1",
+   "text": "Nvidia has cut the salary of its chief executive, Jensen Huang, to $1 a year. Reports say he is also giving up about $189m in stock awards. The company has acknowledged wider investigations and possible penalties linked to chip exports. Some outlets link the move to an alleged China spy scandal. Nvidia also said the events could hurt staff morale. The chip maker filed its delayed quarterly report on Wednesday after admitting weaknesses in its financial reporting controls.",
+   "source": "NBC News",
+   "url": "https://www.nbcnews.com/business/corporations/nvidia-cuts-jensen-huangs-salary-1-acknowledges-probes-rcna613779",
    "gloss": {
-    "chief executive": "the person with the highest job in a company",
-    "conspire": "to secretly plan something illegal with other people",
-    "divert": "to send something to a different place",
-    "prosecutor": "a lawyer who brings a criminal case against someone",
-    "tied to": "connected with"
+    "give up": "to stop having something",
+    "stock award": "shares given to an employee as payment",
+    "probe": "an official investigation",
+    "penalty": "a punishment, often a fine",
+    "morale": "how confident and happy a group of people feel",
+    "filed": "officially sent to a regulator"
    }
   },
   {
-   "id": "n2026-12-09-7",
+   "id": "n2026-12-10-6",
+   "cat": "Health",
+   "title": "Drug may help old skin heal",
+   "text": "Researchers say they have found a way to restore healing in ageing skin. The method works by clearing away old, damaged cells. The study was reported on 9 December. Skin heals more slowly as people get older, so the finding could one day help people with wounds that take a long time to close. The work has not yet led to a treatment that patients can use.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209014531.htm",
+   "gloss": {
+    "restore": "to bring something back to its earlier state",
+    "clear away": "to remove",
+    "damaged": "harmed or broken",
+    "wound": "an injury to the skin",
+    "finding": "a result of research"
+   }
+  },
+  {
+   "id": "n2026-12-10-7",
+   "cat": "Science",
+   "title": "Hidden waves may explain a solar mystery",
+   "text": "Astronomers may have solved a 50-year-old puzzle about the Sun. The Sun's outer atmosphere, the corona, gets hotter the further it is from the surface, which seems strange. New research suggests that hidden sound waves may help explain this. The study was reported on 8 December. Scientists have long looked for the energy source that heats the corona.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm",
+   "gloss": {
+    "puzzle": "a problem that is hard to explain",
+    "corona": "the hot outer layer of the Sun's atmosphere",
+    "surface": "the outside layer of something",
+    "sound wave": "a movement of air or gas that carries sound",
+    "look for": "to search for"
+   }
+  },
+  {
+   "id": "n2026-12-10-8",
    "cat": "Culture",
-   "title": "Kengo Kuma pool opens in Copenhagen",
-   "text": "KAI, a new swimming and wellness centre in Copenhagen, opened to the public on 5 December. Japanese architect Kengo Kuma designed it for Paper Island on the harbour. It has indoor and outdoor pools, Japanese-style hot baths, a gym and a yoga studio. All 600 tickets for opening day sold out in under a minute. The harbour was heavily polluted until a clean-up about 25 years ago, and it is now a popular place to swim.",
-   "source": "Euronews",
-   "url": "https://www.euronews.com/video/2026/12/08/denmark-architect-kengo-kuma-brings-japanese-bathing-culture-to-copenhagen",
+   "title": "Diana's 'revenge dress' sells in New York",
+   "text": "Princess Diana's famous \"revenge dress\" has been sold at auction by Sotheby's in New York. The black dress was expected to fetch about $300,000 before the sale. Reports have given different final prices, from about $5.8m to $8.8m. Several outlets described the sale as a record for a dress of hers. The sale was reported on 9 December.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/09/princess-diana-revenge-dress-auction",
    "gloss": {
-    "harbour": "a sheltered area of water where ships stay",
-    "polluted": "made dirty by harmful substances",
-    "clean-up": "the work of removing dirt or damage",
-    "sell out": "to sell all the tickets or items available",
-    "wellness": "good health of body and mind"
+    "auction": "a sale where people bid and the highest offer wins",
+    "fetch": "to be sold for a certain price",
+    "revenge dress": "a dress worn to make an ex-partner jealous",
+    "estimate": "a guess at a likely price",
+    "record": "the highest or best ever"
    }
   },
   {
-   "id": "n2026-12-09-8",
+   "id": "n2026-12-10-9",
    "cat": "Business",
-   "title": "Study: Russian oil reached EU after ban",
-   "text": "A study reported by Euronews says Russian oil still reached the European Union after the ban came into force. According to the headline, the oil earned about €500 million. The finding raises questions about how well the sanctions work. The full details of the study were not available when this issue was written.",
-   "source": "Euronews",
-   "url": "https://www.euronews.com/2026/12/08/exclusive-russian-oil-reached-eu-after-ban-earning-500mn-study-says",
+   "title": "US Fed raises rates for a second time",
+   "text": "The US Federal Reserve raised its main interest rate by a quarter of a point on Wednesday, to a range of 4% to 4.25%. It was the second rise this year and the vote was unanimous. Chair Kevin Warsh said inflation \"has remained too high\". The Fed's preferred measure was up 3.8% from a year earlier. President Donald Trump had emailed Fed governors the night before, saying another rise was \"not sustainable\". Warsh said he did not receive the email.",
+   "source": "News From The States",
+   "url": "https://www.newsfromthestates.com/article/fed-raises-interest-rates-second-time-year-despite-trump-pressure",
    "gloss": {
-    "ban": "an official order that stops something",
-    "come into force": "to start to apply as a rule or law",
-    "sanctions": "penalties that stop countries trading with another country",
-    "finding": "a result of a study",
-    "earn": "to receive money for work or sales"
+    "interest rate": "the cost of borrowing money, shown as a percentage",
+    "unanimous": "agreed by everyone",
+    "inflation": "a general rise in prices over time",
+    "governor": "a member of the Fed's decision-making board",
+    "not sustainable": "not possible to continue for long"
    }
   },
   {
-   "id": "n2026-12-09-9",
+   "id": "n2026-12-10-10",
    "cat": "Games",
-   "title": "GTA VI gets update 1.003.001",
-   "text": "Rockstar began rolling out update 1.003.001 for Grand Theft Auto VI on Tuesday. It is available on PlayStation 5 and Xbox Series X|S. The patch fixes three missions: Fully Catered, Power Play and The Cartel Heist. It also improves autosave reliability and fixes a heat haze effect. Tech Times says it does not fix missing outfits in the Ultimate Edition.",
-   "source": "Tech Times",
-   "url": "https://www.techtimes.com/articles/332363/20261208/gta-6-update-fixes-three-missions-while-outfit-weather-bugs-go-unlisted.htm",
+   "title": "GTA VI leads Game Awards nominations",
+   "text": "Grand Theft Auto VI has the most nominations at The Game Awards 2026, with eight, including Game of the Year. The game came out on 19 November, so it qualified for the awards by just one day. Other Game of the Year nominees include 007 First Light, Control Resonant and Resident Evil Requiem. Nintendo leads the publishers with 12 nominations. The winners are announced on 10 December at the Peacock Theatre in Los Angeles. Jury votes count for 90% of the result.",
+   "source": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/The-Game-Awards-2026-nominees-revealed-with-unreleased-GTA-6-leading-the-pack.1452803.0.html",
    "gloss": {
-    "roll out": "to release something gradually to users",
-    "patch": "a small update that fixes problems in a game",
-    "crash": "to stop working suddenly",
-    "autosave": "a feature that saves progress automatically",
-    "fix": "to repair a problem"
+    "nomination": "a choice as a possible winner of a prize",
+    "qualify": "to meet the rules to take part",
+    "lead": "to be in first place",
+    "jury": "a small group of experts who judge",
+    "come out": "to be released to the public"
    }
   }
  ]
