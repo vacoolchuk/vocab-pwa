@@ -1,156 +1,155 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "intro": "Ten stories from the last day, rewritten in plain British English. Tap any word you don't know.",
  "items": [
   {
-   "id": "n2026-12-10-1",
+   "id": "n2026-12-11-1",
    "cat": "World",
-   "title": "Colombia: drone attack near president",
-   "text": "Colombian President Abelardo de la Espriella said on Wednesday that a drone attack was aimed at his helicopter in Pasto, in the south of the country. The drone crashed a short distance from the helipad. One woman was killed and another person was seriously injured. He called the incident a terrorist attack and said, \"You do not intimidate me.\" De la Espriella took office in August and has led a hard crackdown on crime. Critics say the violence has not fallen.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him",
+   "title": "Israel: Eisenkot replaces Netanyahu",
+   "text": "Israel's parliament has approved a new government led by Gadi Eisenkot, a former army chief. The confidence vote passed by 58 votes to 50, so Benjamin Netanyahu is no longer prime minister. Netanyahu's right-wing and ultra-Orthodox alliance won 53 of the 120 seats in the election on 27 October. Eisenkot needed a deal with the United Torah Judaism party and the support of Arab-led parties. Earlier this week, lawmakers voted to repeal a key part of a 2025 judicial overhaul. Eisenkot has promised new elections if his government fails.",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu",
    "gloss": {
-    "helipad": "a small landing area for helicopters",
-    "crackdown": "strong official action against crime or a group",
-    "take office": "to start a job, usually a senior political one",
-    "aim at": "to point or direct something at a target",
-    "seriously injured": "badly hurt"
+    "confidence vote": "a vote in parliament that shows whether a government still has support",
+    "ultra-Orthodox": "belonging to a very strict branch of the Jewish religion",
+    "repeal": "to officially cancel a law",
+    "judicial overhaul": "a major change to how courts and judges work",
+    "seat": "a place in parliament won by a party in an election"
    }
   },
   {
-   "id": "n2026-12-10-2",
+   "id": "n2026-12-11-2",
+   "cat": "World",
+   "title": "EU budget talks delayed until January",
+   "text": "Hopes of a deal on the European Union's next long-term budget before Christmas have faded. European Council President António Costa has put off next week's summit negotiations until January. Spain's outgoing prime minister, Pedro Sánchez, wrote that his caretaker government does not have the constitutional power to commit Madrid to such decisions. Euronews reported that officials in Brussels were stunned by the delay. The talks are important because the budget decides how the bloc spends its money for several years.",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/10/europe-tonight-eu-budget-talks-delayed-transatlantic-war-of-words-over-ukraine-and-a-pivot",
+   "gloss": {
+    "put off": "to delay something until a later time",
+    "caretaker government": "a temporary government that runs the country until a new one is formed",
+    "outgoing": "about to leave a job or office",
+    "commit": "to promise officially to do something",
+    "bloc": "a group of countries that act together"
+   }
+  },
+  {
+   "id": "n2026-12-11-3",
+   "cat": "World",
+   "title": "Von der Leyen will not seek a third term",
+   "text": "Ursula von der Leyen has said that she will not seek re-election as president of the European Commission. Euronews reported the announcement on Thursday evening. She has led the Commission, the EU's main executive body, since 2019. Her decision opens the way for a new leader to be chosen when her current term ends. Separately, Vladimir Putin gave no end date for the war in Ukraine at his year-end news conference. He said that Russia's military presence in Kaliningrad will increase.",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/10/von-der-leyen-says-she-will-not-seek-re-election-as-european-commission-president",
+   "gloss": {
+    "seek re-election": "to try to be chosen again for the same job",
+    "executive body": "the part of an organisation that carries out decisions",
+    "term": "the fixed period someone stays in a job",
+    "open the way": "to make something possible",
+    "news conference": "a meeting where officials answer questions from journalists"
+   }
+  },
+  {
+   "id": "n2026-12-11-4",
    "cat": "UK",
-   "title": "Burnham's 10-year plan due on 17 December",
-   "text": "Prime Minister Andy Burnham's ten-year plan for Britain is due to be published on 17 December. A small group around Downing Street is writing it. Some lobbyists say they have found it hard to get meetings with the people drafting it. The government has held roundtables with think tanks and academics. Warnings from the government's AI Security Institute reportedly led to a late push to add more about artificial intelligence. The CBI business group does not expect any big surprises.",
-   "source": "Wisevoter",
-   "url": "https://wisevoter.com/world/uk/2026/12/10/burnham-10-year-plan-britain-publication",
+   "title": "Scottish police find 18 drugging assault cases",
+   "text": "Police in Scotland have uncovered 18 cases of drug-facilitated sexual assault. Three men have been charged in connection with the cases. Officers have warned that the real scale of the offending may be far larger than the cases found so far. Euronews reported the details on Thursday. Police have urged anyone who thinks they may have been a victim to come forward. They say that reports will be taken seriously and handled with care.",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/10/scottish-police-uncover-18-cases-drug-facilitated-sexual-assault",
    "gloss": {
-    "lobbyist": "a person paid to persuade politicians",
-    "draft": "to write a first version of a document",
-    "roundtable": "a meeting where people discuss a topic as equals",
-    "think tank": "a group of experts who study policy and give advice",
-    "last-minute": "done very late, just before a deadline"
+    "uncover": "to find something that was hidden",
+    "drug-facilitated": "made possible by giving someone a drug without their knowledge",
+    "charge": "to officially accuse someone of a crime",
+    "come forward": "to offer information to the police or other officials",
+    "scale": "the size or extent of something"
    }
   },
   {
-   "id": "n2026-12-10-3",
+   "id": "n2026-12-11-5",
    "cat": "Football",
-   "title": "Mbappe double sinks Arsenal",
-   "text": "Real Madrid beat Arsenal 4-2 at the Emirates on Wednesday and reached the last 16 of the Champions League. Kylian Mbappe scored after about 88 seconds and again in the 19th minute. Yan Diomande and Jude Bellingham also scored for Madrid. Martin Odegaard replied for Arsenal. Mbappe has now scored in eight Champions League games in a row, a record that passes Lionel Messi. According to Opta, Arsenal were the first team in the competition to be 2-0 down at home after less than four minutes.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/sports/2026/12/9/mbappe-breaks-messis-champions-league-record-as-real-madrid-beat-arsenal",
+   "title": "Arsenal lead the table before City v Chelsea",
+   "text": "Arsenal top the Premier League after 14 games, with 31 points. Manchester City are second on 27 points and Liverpool are third on 25. On Sunday, Everton and Fulham drew 2-2. This Saturday, City play Chelsea, while Liverpool face Leeds. Fulham will also play Brentford, and Ipswich will meet Newcastle. A win for City would cut the gap at the top to one point.",
+   "source": "Football Web Pages",
+   "url": "https://www.footballwebpages.co.uk/premier-league/20261212",
    "gloss": {
-    "last 16": "the knockout round with sixteen teams left",
-    "in a row": "one after another without a break",
-    "reply": "to score a goal after the other team has scored",
-    "reach": "to get to a place or stage",
-    "pass": "to go beyond a number or record"
+    "top the table": "to be in first place in a league",
+    "draw": "to finish a match with the same score for both teams",
+    "face": "to play against another team",
+    "cut the gap": "to reduce the difference in points between teams",
+    "fixture": "a sports match planned for a particular date"
    }
   },
   {
-   "id": "n2026-12-10-4",
-   "cat": "Football",
-   "title": "Eriksen retires at 34",
-   "text": "Christian Eriksen, the Denmark midfielder, has announced his retirement from football at the age of 34. He said: \"It's entirely my own decision. No doctor has told me I have to stop.\" The announcement came six months after he collapsed on the pitch for a second time while playing for Denmark against Ukraine. His first collapse was in June 2021 at Euro 2020, and he later had a defibrillator fitted. Eriksen won a record 151 caps for Denmark and played for Ajax, Tottenham, Inter Milan, Brentford, Manchester United and Wolfsburg.",
-   "source": "ESPN",
-   "url": "https://www.espn.com/soccer/story/_/id/50731010/christian-eriksen-retires-man-united-tottenham-denmark",
-   "gloss": {
-    "retirement": "the act of stopping work or a career",
-    "collapse": "to fall down suddenly because of illness",
-    "defibrillator": "a device that sends electric shocks to keep the heart beating normally",
-    "cap": "an appearance for a national team",
-    "announce": "to say something officially and publicly"
-   }
-  },
-  {
-   "id": "n2026-12-10-5",
+   "id": "n2026-12-11-6",
    "cat": "Tech",
-   "title": "Nvidia cuts boss's salary to $1",
-   "text": "Nvidia has cut the salary of its chief executive, Jensen Huang, to $1 a year. Reports say he is also giving up about $189m in stock awards. The company has acknowledged wider investigations and possible penalties linked to chip exports. Some outlets link the move to an alleged China spy scandal. Nvidia also said the events could hurt staff morale. The chip maker filed its delayed quarterly report on Wednesday after admitting weaknesses in its financial reporting controls.",
-   "source": "NBC News",
-   "url": "https://www.nbcnews.com/business/corporations/nvidia-cuts-jensen-huangs-salary-1-acknowledges-probes-rcna613779",
+   "title": "Google launches Nano Banana 3 image model",
+   "text": "Google DeepMind launched a new image model, Nano Banana 3, on 8 December. It can edit one object at a time and split a picture into editable layers. It also makes images with transparent backgrounds and can upscale them to 8K. Google shipped other tools at the same time, including Gemini 4 Live, which offers translation in 70 languages. A healthcare model called MedGemma 2 was also released.",
+   "source": "JournalArta",
+   "url": "https://journalarta.com/en/2026/12/09/ai-news-december-9-2026/",
    "gloss": {
-    "give up": "to stop having something",
-    "stock award": "shares given to an employee as payment",
-    "probe": "an official investigation",
-    "penalty": "a punishment, often a fine",
-    "morale": "how confident and happy a group of people feel",
-    "filed": "officially sent to a regulator"
+    "launch": "to introduce a new product to the public",
+    "layer": "one level of an image that can be changed separately",
+    "upscale": "to increase the size and detail of an image",
+    "transparent": "clear, so that you can see what is behind it",
+    "ship": "to release a product to users"
    }
   },
   {
-   "id": "n2026-12-10-6",
-   "cat": "Health",
-   "title": "Drug may help old skin heal",
-   "text": "Researchers say they have found a way to restore healing in ageing skin. The method works by clearing away old, damaged cells. The study was reported on 9 December. Skin heals more slowly as people get older, so the finding could one day help people with wounds that take a long time to close. The work has not yet led to a treatment that patients can use.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261209014531.htm",
-   "gloss": {
-    "restore": "to bring something back to its earlier state",
-    "clear away": "to remove",
-    "damaged": "harmed or broken",
-    "wound": "an injury to the skin",
-    "finding": "a result of research"
-   }
-  },
-  {
-   "id": "n2026-12-10-7",
+   "id": "n2026-12-11-7",
    "cat": "Science",
-   "title": "Hidden waves may explain a solar mystery",
-   "text": "Astronomers may have solved a 50-year-old puzzle about the Sun. The Sun's outer atmosphere, the corona, gets hotter the further it is from the surface, which seems strange. New research suggests that hidden sound waves may help explain this. The study was reported on 8 December. Scientists have long looked for the energy source that heats the corona.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm",
+   "title": "AI search finds a possible dwarf planet",
+   "text": "A student has used an AI tool to search public telescope data for a hypothetical Planet Nine. Nolan Koblischke, an astrophysics PhD student, used Claude for the search. Instead, it flagged a candidate dwarf planet beyond Neptune, about 700 to 900 kilometres wide. The team behind NASA's TESS telescope has logged it as TESS TNO-2. Confirmation is still pending, so astronomers will need more observations before they can be sure the object is real.",
+   "source": "JournalArta",
+   "url": "https://journalarta.com/en/2026/12/09/ai-news-december-9-2026/",
    "gloss": {
-    "puzzle": "a problem that is hard to explain",
-    "corona": "the hot outer layer of the Sun's atmosphere",
-    "surface": "the outside layer of something",
-    "sound wave": "a movement of air or gas that carries sound",
-    "look for": "to search for"
+    "dwarf planet": "a small round object that orbits the Sun but is not a full planet",
+    "hypothetical": "suggested as an idea but not yet proved",
+    "flag": "to mark something as important or worth checking",
+    "pending": "still waiting to be decided or confirmed",
+    "observation": "the careful watching of something to learn about it"
    }
   },
   {
-   "id": "n2026-12-10-8",
+   "id": "n2026-12-11-8",
    "cat": "Culture",
-   "title": "Diana's 'revenge dress' sells in New York",
-   "text": "Princess Diana's famous \"revenge dress\" has been sold at auction by Sotheby's in New York. The black dress was expected to fetch about $300,000 before the sale. Reports have given different final prices, from about $5.8m to $8.8m. Several outlets described the sale as a record for a dress of hers. The sale was reported on 9 December.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/09/princess-diana-revenge-dress-auction",
+   "title": "Simeon Barclay wins the Turner Prize",
+   "text": "Simeon Barclay has won the 2026 Turner Prize for The Ruin, an experimental spoken-word work about British identity, class, masculinity and race. The singer Skin, from Skunk Anansie, presented the award at the Middlesbrough Institute of Modern Art. The jury praised the work's distinctive language and immersive atmosphere. Barclay receives £25,000, and the three other shortlisted artists get £10,000 each. Work by all four artists is on show at the gallery until 29 March 2027.",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/10/simeon-barclay-wins-turner-prize-2026-for-work-exploring-british-identity",
    "gloss": {
-    "auction": "a sale where people bid and the highest offer wins",
-    "fetch": "to be sold for a certain price",
-    "revenge dress": "a dress worn to make an ex-partner jealous",
-    "estimate": "a guess at a likely price",
-    "record": "the highest or best ever"
+    "shortlisted": "chosen as one of the final few candidates for a prize",
+    "jury": "a group of people who judge a competition",
+    "immersive": "so involving that you feel completely inside it",
+    "on show": "displayed so that the public can see it",
+    "spoken-word": "a form of art based on performing words aloud"
    }
   },
   {
-   "id": "n2026-12-10-9",
+   "id": "n2026-12-11-9",
    "cat": "Business",
-   "title": "US Fed raises rates for a second time",
-   "text": "The US Federal Reserve raised its main interest rate by a quarter of a point on Wednesday, to a range of 4% to 4.25%. It was the second rise this year and the vote was unanimous. Chair Kevin Warsh said inflation \"has remained too high\". The Fed's preferred measure was up 3.8% from a year earlier. President Donald Trump had emailed Fed governors the night before, saying another rise was \"not sustainable\". Warsh said he did not receive the email.",
-   "source": "News From The States",
-   "url": "https://www.newsfromthestates.com/article/fed-raises-interest-rates-second-time-year-despite-trump-pressure",
+   "title": "EU agrees a plan for a digital euro",
+   "text": "European Union countries have agreed to create a digital euro. The plan is part of a push to reduce Europe's reliance on the American payment companies Visa and Mastercard. Testing of the new digital currency is due to begin next year. Euronews listed the story among its most read on Thursday.",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/10/eu-agrees-digital-euro-in-push-to-break-reliance-on-visa-and-mastercard",
    "gloss": {
-    "interest rate": "the cost of borrowing money, shown as a percentage",
-    "unanimous": "agreed by everyone",
-    "inflation": "a general rise in prices over time",
-    "governor": "a member of the Fed's decision-making board",
-    "not sustainable": "not possible to continue for long"
+    "reliance on": "the state of needing something and being unable to manage without it",
+    "push": "a strong effort to achieve something",
+    "currency": "the money used in a country or region",
+    "due to": "expected or planned to happen",
+    "euro area": "the group of EU countries that use the euro"
    }
   },
   {
-   "id": "n2026-12-10-10",
+   "id": "n2026-12-11-10",
    "cat": "Games",
-   "title": "GTA VI leads Game Awards nominations",
-   "text": "Grand Theft Auto VI has the most nominations at The Game Awards 2026, with eight, including Game of the Year. The game came out on 19 November, so it qualified for the awards by just one day. Other Game of the Year nominees include 007 First Light, Control Resonant and Resident Evil Requiem. Nintendo leads the publishers with 12 nominations. The winners are announced on 10 December at the Peacock Theatre in Los Angeles. Jury votes count for 90% of the result.",
-   "source": "Notebookcheck",
-   "url": "https://www.notebookcheck.net/The-Game-Awards-2026-nominees-revealed-with-unreleased-GTA-6-leading-the-pack.1452803.0.html",
+   "title": "GTA VI wins Game of the Year at Game Awards",
+   "text": "Grand Theft Auto VI has won Game of the Year at The Game Awards 2026, according to the Manila Times. Rockstar's game came into the ceremony as a leading contender, after it received eight nominations. The title was released only about three weeks ago. On Wednesday, PlayStation named it the winner of its Players' Choice vote for November. It also topped PlayStation's download charts for the month.",
+   "source": "Manila Times",
+   "url": "https://www.manilatimes.net/2026/12/11/news/megahit-grand-theft-auto-vi-wins-game-of-the-year-at-game-awards/2488327",
    "gloss": {
-    "nomination": "a choice as a possible winner of a prize",
-    "qualify": "to meet the rules to take part",
-    "lead": "to be in first place",
-    "jury": "a small group of experts who judge",
-    "come out": "to be released to the public"
+    "contender": "a person or thing with a good chance of winning",
+    "nomination": "an official suggestion that someone or something could win a prize",
+    "ceremony": "a formal event held to mark something",
+    "top the charts": "to be number one in a list of the most popular items",
+    "poll": "a vote or survey of people's opinions"
    }
   }
  ]
