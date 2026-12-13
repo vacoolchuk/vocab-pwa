@@ -1,158 +1,161 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "intro": "Ten stories from the last day, rewritten in plain British English. Tap any word you don't know.",
  "items": [
   {
-   "id": "n2026-12-12-1",
+   "id": "n2026-12-13-1",
    "cat": "World",
-   "title": "EU agrees new Russia sanctions package",
-   "text": "EU ambassadors reached a preliminary deal on Friday evening on a 22nd package of sanctions against Russia. It widens the blacklist of Russian banks, crypto platforms and shadow fleet ships, and it bans Russian soldiers who fought in Ukraine from entering the bloc. Russian teams and athletes will not be allowed to compete under their flag at European events. Bulgaria and Denmark had held up the package, but Bulgaria lifted its veto. Foreign ministers are due to approve the deal formally in Brussels on Monday.",
-   "source": "Euronews",
-   "url": "https://www.euronews.com/2026/12/11/eu-sanctions-russias-banks-soldiers-and-athletes-as-bulgaria-lifts-veto",
+   "title": "Eisenkot takes over as Israel's prime minister",
+   "text": "Gadi Eisenkot has become prime minister of Israel after Benjamin Netanyahu was ousted, and world leaders have welcomed his rise to power. Eisenkot has promised a new chapter for the country. After losing office, Netanyahu changed his profile on X to call himself chairman of the Likud and the next prime minister. Police have also arrested a woman who confessed to online threats against leaders of the new government. She was released to house arrest until Monday.",
+   "source": "The Times of Israel",
+   "url": "https://www.timesofisrael.com/liveblog-december-12-2026/",
    "gloss": {
-    "sanctions": "official penalties that a country or group uses to put pressure on another",
-    "blacklist": "an official list of people or groups that are punished or banned",
-    "shadow fleet": "ships that carry oil in secret to avoid sanctions",
-    "veto": "the power to stop a decision by voting against it",
-    "hold up": "to delay something",
-    "lift": "to remove a rule or ban"
+    "oust": "to force someone out of a job or position of power",
+    "rise to power": "the process of gaining an important political position",
+    "chairman": "the person who leads a group or organisation",
+    "confess": "to admit that you have done something wrong",
+    "house arrest": "a punishment in which a person must stay at home",
+    "threat": "a statement that someone may be hurt or harmed"
    }
   },
   {
-   "id": "n2026-12-12-2",
+   "id": "n2026-12-13-2",
    "cat": "World",
-   "title": "EU to test Israel's new government on ties",
-   "text": "Israel's new foreign minister, Yair Lapid, says he will meet the EU foreign policy chief, Kaja Kallas. The talks would follow months of diplomatic freeze between Brussels and Israel. The new government is led by Gadi Eisenkot, a former army chief, after parliament voted Benjamin Netanyahu out of office. Euronews reported that people in Tel Aviv celebrated with dancing and flares. The EU now has to decide whether to reset its relations with Israel.",
+   "title": "Deadly blast at explosives factory near Belgrade",
+   "text": "An explosion at an explosives factory near Belgrade, the Serbian capital, has killed at least 11 people. Euronews reported that more than 1,700 people were injured. A nearby village was evacuated after the blast.",
    "source": "Euronews",
-   "url": "https://www.euronews.com/video/2026/12/12/latest-news-bulletin-december-12th-2026-morning",
+   "url": "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated",
    "gloss": {
-    "diplomatic freeze": "a period when two governments hardly talk to each other",
-    "reset": "to start a relationship again from a new beginning",
-    "vote out": "to remove someone from power by voting",
-    "flare": "a bright burning light used as a signal or at a celebration",
-    "former": "in the past, but not now"
+    "explosion": "a sudden, violent burst of energy, often with a loud noise",
+    "explosives": "substances that can blow up",
+    "injure": "to hurt someone physically",
+    "evacuate": "to move people away from a dangerous place",
+    "blast": "a powerful explosion"
    }
   },
   {
-   "id": "n2026-12-12-3",
+   "id": "n2026-12-13-3",
    "cat": "UK",
-   "title": "UK economy stalls as car sales fall back",
-   "text": "Official figures show that the UK economy did not grow in the latest period. A boost from car sales faded, so growth came to a halt. At the same time, the Bank of England is weighing another increase in interest rates. A rise would make loans and mortgages more expensive for households. The Bank is trying to bring down inflation, but weak growth makes its job harder.",
-   "source": "Euronews",
-   "url": "https://www.euronews.com/2026/12/11/uk-economy-fails-to-grow-as-car-sales-fall-back-and-bank-of-england-weighs-another-rate-hi",
+   "title": "UK economy stalls in October",
+   "text": "The UK economy did not grow in October, according to the Office for National Statistics. Economists had expected growth of 0.1 per cent after a 0.2 per cent rise in September. Services fell by 0.1 per cent, and sales at car dealerships dropped by 4.6 per cent after a strong September linked to new number plates. Production rose by 0.3 per cent and construction by 0.7 per cent. Euronews reported that the Bank of England is weighing another rate rise.",
+   "source": "ITV News",
+   "url": "https://www.itv.com/news/2026-12-11/uk-economy-flatlines-with-no-growth-in-october-ons",
    "gloss": {
-    "stall": "to stop making progress",
-    "fade": "to become weaker slowly",
+    "economist": "an expert who studies how money and trade work",
+    "car dealership": "a business that sells cars",
+    "number plate": "the sign with letters and numbers on the front and back of a car",
     "weigh": "to think carefully about a choice",
-    "interest rate": "the cost of borrowing money, shown as a percentage",
-    "mortgage": "a loan used to buy a home",
-    "inflation": "a general rise in prices over time"
+    "rate rise": "an increase in interest rates",
+    "drop": "to fall to a lower level"
    }
   },
   {
-   "id": "n2026-12-12-4",
+   "id": "n2026-12-13-4",
    "cat": "Football",
-   "title": "Man City host Chelsea in a key league match",
-   "text": "Manchester City play Chelsea at the Etihad Stadium on Saturday at 5.30pm. City are second in the Premier League on 27 points after a 1-1 draw with Brentford. A win would cut Arsenal's lead at the top to one point. Chelsea are seventh on 22 points, two behind the top four, after a 3-0 win over Liverpool. The match is live on Sky Sports.",
-   "source": "World in Sport",
-   "url": "https://worldinsport.com/premier-league-weekend-preview-12-14-december-2026/",
+   "title": "City and Chelsea draw 3-3 in thriller",
+   "text": "Manchester City and Chelsea drew 3-3 in the Premier League on Saturday. Liverpool and Leeds United drew 0-0, while Newcastle United won 3-0 away at Ipswich Town. Brentford beat Fulham 2-0 on the road. In the Championship, Sheffield United beat Burnley 3-0 and Cardiff City won 4-1 against Southampton.",
+   "source": "Sky Sports",
+   "url": "https://www.skysports.com/football-scores-fixtures/2026-12-12",
    "gloss": {
-    "draw": "a game that ends with the same score for both teams",
-    "lead": "the position of being ahead of others",
-    "cut": "to make a gap smaller",
-    "top four": "the four highest places in the league table, which bring Champions League football",
-    "live": "shown as it happens"
+    "draw": "to finish a match with the same score for both teams",
+    "away": "playing at the other team's ground",
+    "on the road": "playing away from home",
+    "Championship": "the second level of English football, below the Premier League",
+    "beat": "to win against someone"
    }
   },
   {
-   "id": "n2026-12-12-5",
-   "cat": "Football",
-   "title": "Palace and Man United meet in a bottom-two clash",
-   "text": "Crystal Palace host Manchester United at Selhurst Park on Sunday at 7pm. Palace are bottom of the Premier League with only 8 points after 14 matches. United are 19th on 11 points, just above them. Sunderland are 18th on 12 points, so all three clubs are in the relegation zone. Arsenal lead the table on 31 points, but they have drawn four league games in a row.",
-   "source": "World in Sport",
-   "url": "https://worldinsport.com/premier-league-weekend-preview-12-14-december-2026/",
+   "id": "n2026-12-13-5",
+   "cat": "Tennis",
+   "title": "Sinner pulls out of the Australian Open",
+   "text": "Jannik Sinner has pulled out of the 2027 Australian Open with a knee injury. The world No 2 has not played since Wimbledon in July and has had minor surgery on his iliotibial band. Marin Cilic will take his place in the draw. Madison Keys, Hailey Baptiste and Alina Korneeva have also withdrawn, so four players have dropped out so far. The tournament runs from 17 to 31 January.",
+   "source": "Tennis365",
+   "url": "https://www.tennis365.com/australian-open/2027-australian-open-withdrawals-jannik-sinner-madison-four-strong-list",
    "gloss": {
-    "relegation zone": "the bottom places in a league, where clubs drop to a lower division",
-    "host": "to play a home match",
-    "clash": "a match between two teams, often an important one",
-    "in a row": "one after another without a break",
-    "table": "the list showing where each team stands in a league"
+    "pull out": "to decide not to take part in an event",
+    "withdraw": "to leave a competition before it starts or ends",
+    "surgery": "a medical operation",
+    "draw": "the list of who plays whom in a tournament",
+    "take someone's place": "to replace someone",
+    "drop out": "to stop taking part"
    }
   },
   {
-   "id": "n2026-12-12-6",
+   "id": "n2026-12-13-6",
    "cat": "Tech",
-   "title": "Google launches two new speech-to-text models",
-   "text": "Google has released two new speech-to-text models called Gemini Transcribe 1 and Transcribe Live 1. The first turns recorded audio into text in 93 languages. The second works in real time and supports 88 languages. Google says the models reach a word error rate of 2.2 per cent. The company has not announced any prices.",
-   "source": "Google",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "title": "Maryland declares emergency after AI cyberattack",
+   "text": "The governor of Maryland has declared a state of emergency after cyberattacks driven by artificial intelligence disabled the state's unemployment system. Wes Moore signed the order on Friday. The Maryland National Guard is helping with cybersecurity, and the Department of Labor will backdate claims. About 90 per cent of claimants had finished their recertifications before the outage.",
+   "source": "The New York Times",
+   "url": "https://nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html",
    "gloss": {
-    "speech-to-text": "software that turns spoken words into written words",
-    "real time": "happening at the same moment, without delay",
-    "word error rate": "the share of words that a system gets wrong",
-    "release": "to make something available to the public",
-    "announce": "to say something officially and publicly"
+    "state of emergency": "an official declaration that a serious situation needs special action",
+    "cyberattack": "an attempt to damage or break into computer systems",
+    "backdate": "to make something count from an earlier date",
+    "claimant": "a person who asks for money or benefits they have a right to",
+    "outage": "a period when a service does not work",
+    "disable": "to stop something from working"
    }
   },
   {
-   "id": "n2026-12-12-7",
-   "cat": "Science",
-   "title": "Study: mosquitoes may prefer people who drank beer",
-   "text": "Researchers at Radboud University Medical Center tested 465 volunteers at the Lowlands Festival in the Netherlands. Each person held an arm against a cage of mosquitoes, which could choose between the arm and a sugar feeder. The insects repeatedly chose people who had drunk beer in the previous hours. Recent sunscreen use seemed to keep them away. The study found no evidence that blood type affects bites, but the authors said the sample was small and the findings may not apply everywhere.",
-   "source": "Euronews",
-   "url": "https://www.euronews.com/2026/12/11/does-drinking-beer-make-you-more-attractive-to-mosquitoes-new-study-suggests-yes",
+   "id": "n2026-12-13-7",
+   "cat": "Health",
+   "title": "A pill may help people recover after stroke",
+   "text": "A large clinical trial has found that a pill may improve recovery after a stroke. The drug, edaravone, is taken by mouth and protects the brain from oxidative damage. Nearly two thirds of the treated patients improved. Another study published this week linked cooking at home at least once a week to about a 25 per cent lower risk of dementia.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209060232.htm",
    "gloss": {
-    "volunteer": "a person who does something without being paid",
-    "cage": "a box with bars or a net that keeps animals inside",
-    "repel": "to push away or keep away",
-    "keep away": "to stay at a distance from something",
-    "sample": "a small group chosen to represent a bigger one",
-    "evidence": "facts that show something is true"
+    "stroke": "a sudden problem with blood flow to the brain that can cause serious damage",
+    "clinical trial": "a medical test of a treatment on patients",
+    "oxidative damage": "harm to body cells caused by certain chemical reactions",
+    "dementia": "an illness that makes people lose memory and thinking skills",
+    "link": "to show a connection between two things"
    }
   },
   {
-   "id": "n2026-12-12-8",
+   "id": "n2026-12-13-8",
+   "cat": "Culture",
+   "title": "Three films and shows to stream this weekend",
+   "text": "In Waves, a Netflix film, stars Will Sharpe as a young man who falls for a woman played by Stephanie Hsu, who is then diagnosed with cancer. Sense and Sensibility, with Daisy Edgar-Jones as Elinor and George MacKay as Edward, has reached Peacock after a theatrical run in the autumn. The sixth season of Only Murders in the Building on Hulu is set in London, and Tina Fey plays a rival podcaster who is the murder victim.",
+   "source": "Boston.com",
+   "url": "https://www.boston.com/culture/streaming/2026/12/11/5-must-watch-movies-tv-shows-streaming-right-now-december-11-2026/",
+   "gloss": {
+    "fall for": "to start to love someone",
+    "diagnose": "to say what illness a person has",
+    "theatrical run": "the period when a film is shown in cinemas",
+    "rival": "a person who competes with another",
+    "podcaster": "a person who makes audio shows to download or stream",
+    "victim": "a person who is harmed or killed"
+   }
+  },
+  {
+   "id": "n2026-12-13-9",
    "cat": "Business",
-   "title": "Nestle investigates data breach and $80m ransom demand",
-   "text": "Nestle says it is investigating a data breach after hackers demanded a ransom of $80m in cryptocurrency. The company said that data on employees, consumers and business partners may have been accessed. The hacking group has threatened to publish the files within weeks if it is not paid. Nestle has not said whether it will pay.",
-   "source": "Euronews",
-   "url": "https://www.euronews.com/2026/12/10/nestle-probes-data-breach-as-hackers-demand-80m-ransom-in-crypto",
+   "title": "OpenAI misses its revenue targets",
+   "text": "The Wall Street Journal reported on Friday that OpenAI fell short of its fourth-quarter revenue targets in nearly every part of its business in November. Its business product was 42 per cent below its quarterly goal. The newspaper pointed to lower customer spending and earlier price cuts. CNBC noted that annualised revenue was about $50 billion at the end of November.",
+   "source": "The Wall Street Journal",
+   "url": "https://wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
    "gloss": {
-    "data breach": "an event when private information is seen or stolen by people who should not have it",
-    "ransom": "money demanded in return for not causing harm",
-    "cryptocurrency": "digital money that exists only online",
-    "investigate": "to try to find out the facts about something",
-    "access": "to get into a system or file"
+    "fall short of": "to fail to reach a goal or amount",
+    "revenue": "the money a company earns",
+    "target": "a number or goal that you try to reach",
+    "price cut": "a reduction in price",
+    "annualised": "calculated as if the same rate continued for a whole year"
    }
   },
   {
-   "id": "n2026-12-12-9",
+   "id": "n2026-12-13-10",
    "cat": "Games",
-   "title": "GTA VI wins Game of the Year at The Game Awards",
-   "text": "Rockstar's Grand Theft Auto VI won Game of the Year at The Game Awards on 10 December. It took eight awards from nine nominations, including Best Game Direction, Best Narrative and Best Action/Adventure. Manni L. Perez won Best Performance for playing Lucia Caminos. CD Projekt Red's The Witcher 4 won Most Anticipated Game. GTA VI came out on 19 November on PlayStation 5 and Xbox Series X and S.",
-   "source": "Kursiv Media",
-   "url": "https://kz.kursiv.media/en/2026-12-11/engk-nknk-grand-theft-auto-vi-claims-game-of-the-year-at-the-game-awards-2026/",
+   "title": "GTA VI wins Game of the Year",
+   "text": "Grand Theft Auto VI has won Game of the Year at the Game Awards in Los Angeles, less than a month after its release. The game swept the show with ten awards in total. Rockstar Games delayed it twice, first in May 2025 and again in November 2025, and gameplay footage leaked online in August. Take-Two chief executive Strauss Zelnick has said he was confident the company would deliver an unrivalled blockbuster.",
+   "source": "Meridian News",
+   "url": "https://meridian.news/p/3301431382682813258/",
    "gloss": {
-    "nomination": "the act of choosing someone or something as a possible winner",
-    "narrative": "the story told in a book, film or game",
-    "anticipated": "looked forward to with excitement",
-    "come out": "to be released to the public",
-    "performance": "the way an actor plays a role"
-   }
-  },
-  {
-   "id": "n2026-12-12-10",
-   "cat": "Games",
-   "title": "Rockstar fixes crashes and bugs in GTA VI update",
-   "text": "Rockstar Games released a new update for Grand Theft Auto VI on PlayStation 5 and Xbox Series X and S on 8 December. It fixes a mission called Fully Catered that could crash the game when players finished it. Other fixes cover autosave problems, characters that merged or disappeared, and wrong Wanted Levels. The download is 600 MB on PS5 and 1.77 GB on Xbox.",
-   "source": "Vice",
-   "url": "https://www.vice.com/en/article/gta-6-update-1-003-001-patch-notes/",
-   "gloss": {
-    "update": "a new version of software that fixes problems or adds features",
-    "crash": "when a program suddenly stops working",
-    "autosave": "a feature that saves your progress without you doing anything",
-    "merge": "to join together into one",
-    "bug": "a mistake in a computer program"
+    "sweep": "to win almost everything at an event",
+    "delay": "to make something happen later than planned",
+    "leak": "to let secret information become public",
+    "footage": "video material that has been filmed",
+    "unrivalled": "better than all others",
+    "blockbuster": "a very successful and popular film or game"
    }
   }
  ]
