@@ -1,161 +1,159 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "intro": "Ten stories from the last day, rewritten in plain British English. Tap any word you don't know.",
  "items": [
   {
-   "id": "n2026-12-13-1",
+   "id": "n2026-12-14-1",
    "cat": "World",
-   "title": "Eisenkot takes over as Israel's prime minister",
-   "text": "Gadi Eisenkot has become prime minister of Israel after Benjamin Netanyahu was ousted, and world leaders have welcomed his rise to power. Eisenkot has promised a new chapter for the country. After losing office, Netanyahu changed his profile on X to call himself chairman of the Likud and the next prime minister. Police have also arrested a woman who confessed to online threats against leaders of the new government. She was released to house arrest until Monday.",
-   "source": "The Times of Israel",
-   "url": "https://www.timesofisrael.com/liveblog-december-12-2026/",
-   "gloss": {
-    "oust": "to force someone out of a job or position of power",
-    "rise to power": "the process of gaining an important political position",
-    "chairman": "the person who leads a group or organisation",
-    "confess": "to admit that you have done something wrong",
-    "house arrest": "a punishment in which a person must stay at home",
-    "threat": "a statement that someone may be hurt or harmed"
-   }
-  },
-  {
-   "id": "n2026-12-13-2",
-   "cat": "World",
-   "title": "Deadly blast at explosives factory near Belgrade",
-   "text": "An explosion at an explosives factory near Belgrade, the Serbian capital, has killed at least 11 people. Euronews reported that more than 1,700 people were injured. A nearby village was evacuated after the blast.",
+   "title": "Belgian government collapses after resignation",
+   "text": "Belgium's government has collapsed after the king accepted the resignation of Prime Minister Bart de Wever. The collapse has left the country without a working government. Euronews reported the news in its morning bulletin on Monday. In other European news, the EU has backed an initiative for a ceasefire in the Ukraine war over Christmas and New Year. Russian strikes also hit a hospital in Zaporizhzhia, according to the same bulletin.",
    "source": "Euronews",
-   "url": "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated",
+   "url": "https://www.euronews.com/video/2026/12/14/latest-news-bulletin-december-14th-2026-morning",
    "gloss": {
-    "explosion": "a sudden, violent burst of energy, often with a loud noise",
-    "explosives": "substances that can blow up",
-    "injure": "to hurt someone physically",
-    "evacuate": "to move people away from a dangerous place",
-    "blast": "a powerful explosion"
+    "collapse": "to fail suddenly and completely",
+    "resignation": "the act of formally leaving a job or position",
+    "back": "to support an idea or plan",
+    "ceasefire": "an agreement to stop fighting for a period",
+    "strike": "an attack, often from the air",
+    "bulletin": "a short news report on TV or radio"
    }
   },
   {
-   "id": "n2026-12-13-3",
+   "id": "n2026-12-14-2",
+   "cat": "World",
+   "title": "Xi Jinping arrives in Miami for G20 summit",
+   "text": "Chinese President Xi Jinping has arrived in Miami for the G20 leaders' summit, which the United States is hosting. Attention is on whether the US and China will extend their trade truce. Donald Trump has said he will meet South Korean President Lee Jae-myung. However, it is not yet clear if a formal summit between the two countries will take place. Elsewhere, the Euronews bulletin said the US is preparing to host the leaders this week.",
+   "source": "SBS News",
+   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008890994",
+   "gloss": {
+    "summit": "an important meeting between leaders of countries",
+    "host": "to organise and provide the place for an event",
+    "trade truce": "a pause in a trade dispute",
+    "extend": "to make something last longer",
+    "formal": "official and following set rules",
+    "take place": "to happen"
+   }
+  },
+  {
+   "id": "n2026-12-14-3",
    "cat": "UK",
-   "title": "UK economy stalls in October",
-   "text": "The UK economy did not grow in October, according to the Office for National Statistics. Economists had expected growth of 0.1 per cent after a 0.2 per cent rise in September. Services fell by 0.1 per cent, and sales at car dealerships dropped by 4.6 per cent after a strong September linked to new number plates. Production rose by 0.3 per cent and construction by 0.7 per cent. Euronews reported that the Bank of England is weighing another rate rise.",
-   "source": "ITV News",
-   "url": "https://www.itv.com/news/2026-12-11/uk-economy-flatlines-with-no-growth-in-october-ons",
+   "title": "Bank of England expected to raise rates on Thursday",
+   "text": "The Bank of England is due to announce its interest rate decision on Thursday. Analysts at TD Securities expect a 25 basis point rise, from 4% to 4.25%. They predict a 6-3 vote among the Monetary Policy Committee, with three members preferring to hold rates. The forecast says a weak labour market report on Tuesday could push some swing voters towards no change. The pound traded flat against the dollar at the start of an event-packed week.",
+   "source": "FXStreet",
+   "url": "https://www.fxstreet.com/news/british-pound-trades-flat-against-us-dollar-at-start-of-uk-event-packed-week-202612140555",
    "gloss": {
-    "economist": "an expert who studies how money and trade work",
-    "car dealership": "a business that sells cars",
-    "number plate": "the sign with letters and numbers on the front and back of a car",
-    "weigh": "to think carefully about a choice",
-    "rate rise": "an increase in interest rates",
-    "drop": "to fall to a lower level"
+    "interest rate": "the cost of borrowing money, shown as a percentage",
+    "basis point": "one hundredth of one per cent",
+    "vote split": "the number of people voting each way",
+    "hold": "to keep something the same",
+    "swing voter": "a person who may change which side they support",
+    "flat": "showing little or no change"
    }
   },
   {
-   "id": "n2026-12-13-4",
+   "id": "n2026-12-14-4",
    "cat": "Football",
-   "title": "City and Chelsea draw 3-3 in thriller",
-   "text": "Manchester City and Chelsea drew 3-3 in the Premier League on Saturday. Liverpool and Leeds United drew 0-0, while Newcastle United won 3-0 away at Ipswich Town. Brentford beat Fulham 2-0 on the road. In the Championship, Sheffield United beat Burnley 3-0 and Cardiff City won 4-1 against Southampton.",
-   "source": "Sky Sports",
-   "url": "https://www.skysports.com/football-scores-fixtures/2026-12-12",
+   "title": "Arsenal beat Bournemouth to extend Premier League lead",
+   "text": "Arsenal beat Bournemouth 4-1 on Sunday to stay top of the Premier League. They now have 34 points, six more than second-placed Manchester City. Brighton won 2-1 against Everton and are third on 27 points. Crystal Palace also beat Manchester United 2-1, while Coventry City lost 6-0 at home to Aston Villa. Tottenham play Hull City on Monday.",
+   "source": "Nigfooty",
+   "url": "https://www.nigfooty.com/2026/12/premier-league-matchday-15-results-and.html",
    "gloss": {
-    "draw": "to finish a match with the same score for both teams",
-    "away": "playing at the other team's ground",
-    "on the road": "playing away from home",
-    "Championship": "the second level of English football, below the Premier League",
-    "beat": "to win against someone"
+    "extend": "to make something bigger or longer",
+    "stay top": "to remain in first place",
+    "second-placed": "in second position in a table",
+    "lose at home": "to be beaten in your own stadium",
+    "points": "the score in a league table, three for a win"
    }
   },
   {
-   "id": "n2026-12-13-5",
-   "cat": "Tennis",
-   "title": "Sinner pulls out of the Australian Open",
-   "text": "Jannik Sinner has pulled out of the 2027 Australian Open with a knee injury. The world No 2 has not played since Wimbledon in July and has had minor surgery on his iliotibial band. Marin Cilic will take his place in the draw. Madison Keys, Hailey Baptiste and Alina Korneeva have also withdrawn, so four players have dropped out so far. The tournament runs from 17 to 31 January.",
-   "source": "Tennis365",
-   "url": "https://www.tennis365.com/australian-open/2027-australian-open-withdrawals-jannik-sinner-madison-four-strong-list",
+   "id": "n2026-12-14-5",
+   "cat": "Football",
+   "title": "Manchester City and Chelsea draw 3-3 in thriller",
+   "text": "Manchester City and Chelsea drew 3-3 on Saturday in a game with six goals. Colwill, Haaland, Ndiaye, Rogers and Palmer all scored, and Colwill also put the ball into his own net in the 84th minute. Elsewhere, Liverpool and Leeds drew 0-0, and Brentford won 2-0 at Fulham. The result left City on 28 points from 15 games.",
+   "source": "Hey Natively",
+   "url": "https://heynatively.com/news/table-premier-league-2026-12-13",
    "gloss": {
-    "pull out": "to decide not to take part in an event",
-    "withdraw": "to leave a competition before it starts or ends",
-    "surgery": "a medical operation",
-    "draw": "the list of who plays whom in a tournament",
-    "take someone's place": "to replace someone",
-    "drop out": "to stop taking part"
+    "draw": "to finish a game with the same score",
+    "own goal": "a goal scored by mistake against your own team",
+    "scorer": "a player who scores a goal",
+    "thriller": "an exciting game full of action",
+    "late on": "near the end of a match"
    }
   },
   {
-   "id": "n2026-12-13-6",
+   "id": "n2026-12-14-6",
    "cat": "Tech",
-   "title": "Maryland declares emergency after AI cyberattack",
-   "text": "The governor of Maryland has declared a state of emergency after cyberattacks driven by artificial intelligence disabled the state's unemployment system. Wes Moore signed the order on Friday. The Maryland National Guard is helping with cybersecurity, and the Department of Labor will backdate claims. About 90 per cent of claimants had finished their recertifications before the outage.",
-   "source": "The New York Times",
-   "url": "https://nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html",
+   "title": "DeepMind releases AlphaFold Kinome predictions",
+   "text": "Google DeepMind has released AlphaFold Kinome, a model based on AlphaFold 3. It predicts which kinase, a type of protein, switches on a given protein site. The release includes 154.7 million predictions across six species. The predictions have been added to the AlphaFold Database. MarkTechPost reported the news on Sunday.",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/",
    "gloss": {
-    "state of emergency": "an official declaration that a serious situation needs special action",
-    "cyberattack": "an attempt to damage or break into computer systems",
-    "backdate": "to make something count from an earlier date",
-    "claimant": "a person who asks for money or benefits they have a right to",
-    "outage": "a period when a service does not work",
-    "disable": "to stop something from working"
+    "release": "to make something available to the public",
+    "based on": "built using something as a starting point",
+    "switch on": "to make something start working",
+    "species": "a group of living things of the same kind",
+    "database": "a large organised collection of information"
    }
   },
   {
-   "id": "n2026-12-13-7",
+   "id": "n2026-12-14-7",
    "cat": "Health",
-   "title": "A pill may help people recover after stroke",
-   "text": "A large clinical trial has found that a pill may improve recovery after a stroke. The drug, edaravone, is taken by mouth and protects the brain from oxidative damage. Nearly two thirds of the treated patients improved. Another study published this week linked cooking at home at least once a week to about a 25 per cent lower risk of dementia.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261209060232.htm",
+   "title": "Ultraprocessed food linked to heart failure risk",
+   "text": "Researchers at UTHealth Houston say eating more ultraprocessed food raises the risk of heart failure. The link was strongest for the type of heart failure tied to obesity and metabolic problems. Soda, crisps, processed meats and sugary foods were among the products linked to higher risk. The findings were published in the journal JACC Heart Failure.",
+   "source": "BrightSurf",
+   "url": "https://www.brightsurf.com/news/8X5REEM1/ultraprocessed-food-consumption-associated-with-risk-of-heart-failure-study-finds.html",
    "gloss": {
-    "stroke": "a sudden problem with blood flow to the brain that can cause serious damage",
-    "clinical trial": "a medical test of a treatment on patients",
-    "oxidative damage": "harm to body cells caused by certain chemical reactions",
-    "dementia": "an illness that makes people lose memory and thinking skills",
-    "link": "to show a connection between two things"
+    "ultraprocessed": "made mostly from industrial ingredients, not whole foods",
+    "heart failure": "a condition in which the heart cannot pump blood well",
+    "be tied to": "to be connected with",
+    "metabolic": "related to how the body uses food for energy",
+    "findings": "the results of research"
    }
   },
   {
-   "id": "n2026-12-13-8",
-   "cat": "Culture",
-   "title": "Three films and shows to stream this weekend",
-   "text": "In Waves, a Netflix film, stars Will Sharpe as a young man who falls for a woman played by Stephanie Hsu, who is then diagnosed with cancer. Sense and Sensibility, with Daisy Edgar-Jones as Elinor and George MacKay as Edward, has reached Peacock after a theatrical run in the autumn. The sixth season of Only Murders in the Building on Hulu is set in London, and Tina Fey plays a rival podcaster who is the murder victim.",
-   "source": "Boston.com",
-   "url": "https://www.boston.com/culture/streaming/2026/12/11/5-must-watch-movies-tv-shows-streaming-right-now-december-11-2026/",
+   "id": "n2026-12-14-8",
+   "cat": "Science",
+   "title": "Bennu sample shows chemistry needed for life",
+   "text": "Scientists at the University of Arizona say a sample from the asteroid Bennu contains phosphorus compounds linked to life. They found triphosphate and organic molecules with phosphoester links. Together these provide the chemistry needed to make RNA and proteins. The researchers have pursued the question for nearly 30 years. The work was published in Nature Astronomy.",
+   "source": "BrightSurf",
+   "url": "https://www.brightsurf.com/news/8Y4GOX6L/bennu-sample-reveals-lifes-phosphorus-chemistry-answering-a-question-u-of-a-scientists-have-pursued-for-nearly-30-years.html",
    "gloss": {
-    "fall for": "to start to love someone",
-    "diagnose": "to say what illness a person has",
-    "theatrical run": "the period when a film is shown in cinemas",
-    "rival": "a person who competes with another",
-    "podcaster": "a person who makes audio shows to download or stream",
-    "victim": "a person who is harmed or killed"
+    "asteroid": "a small rocky object that moves around the Sun",
+    "sample": "a small piece taken for study",
+    "compound": "a substance made of two or more elements",
+    "organic": "containing carbon and related to living things",
+    "pursue": "to try to find or achieve something over a long time"
    }
   },
   {
-   "id": "n2026-12-13-9",
-   "cat": "Business",
-   "title": "OpenAI misses its revenue targets",
-   "text": "The Wall Street Journal reported on Friday that OpenAI fell short of its fourth-quarter revenue targets in nearly every part of its business in November. Its business product was 42 per cent below its quarterly goal. The newspaper pointed to lower customer spending and earlier price cuts. CNBC noted that annualised revenue was about $50 billion at the end of November.",
-   "source": "The Wall Street Journal",
-   "url": "https://wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-   "gloss": {
-    "fall short of": "to fail to reach a goal or amount",
-    "revenue": "the money a company earns",
-    "target": "a number or goal that you try to reach",
-    "price cut": "a reduction in price",
-    "annualised": "calculated as if the same rate continued for a whole year"
-   }
-  },
-  {
-   "id": "n2026-12-13-10",
+   "id": "n2026-12-14-9",
    "cat": "Games",
-   "title": "GTA VI wins Game of the Year",
-   "text": "Grand Theft Auto VI has won Game of the Year at the Game Awards in Los Angeles, less than a month after its release. The game swept the show with ten awards in total. Rockstar Games delayed it twice, first in May 2025 and again in November 2025, and gameplay footage leaked online in August. Take-Two chief executive Strauss Zelnick has said he was confident the company would deliver an unrivalled blockbuster.",
-   "source": "Meridian News",
-   "url": "https://meridian.news/p/3301431382682813258/",
+   "title": "GTA VI wins Game of the Year at The Game Awards",
+   "text": "Grand Theft Auto VI won Game of the Year at The Game Awards in Los Angeles on 10 December, and eight awards in total, according to reports. Rob Nelson accepted for Rockstar Games. He said that people still want great single-player experiences and that developers need time and resources to make them. He also thanked fans for their patience and the team for getting through hard periods of development.",
+   "source": "Shattered",
+   "url": "https://shattered.io/gta-vi-game-of-the-year-rockstar-speech-rob-nelson-three-messages-eight-awards-dec-13/",
    "gloss": {
-    "sweep": "to win almost everything at an event",
-    "delay": "to make something happen later than planned",
-    "leak": "to let secret information become public",
-    "footage": "video material that has been filmed",
-    "unrivalled": "better than all others",
-    "blockbuster": "a very successful and popular film or game"
+    "accept an award": "to receive a prize officially",
+    "single-player": "designed for one person, not online play",
+    "resources": "money, staff and equipment needed for a job",
+    "patience": "the ability to wait calmly",
+    "get through": "to survive a difficult time"
+   }
+  },
+  {
+   "id": "n2026-12-14-10",
+   "cat": "Games",
+   "title": "Rockstar launched GTA VI with a rating and an album",
+   "text": "Rockstar Games released Grand Theft Auto VI on 19 November on PlayStation 5 and Xbox Series X|S. The launch announcement called it the highest rated game of all time on those consoles and quoted reviews from the New York Times and IGN. Rockstar also released a 34-track album, Grand Theft Auto VI: The Album, on streaming services, vinyl and CD. The game is set in Vice City, in the state of Leonida, and follows two characters, Jason and Lucia.",
+   "source": "Take-Two Interactive",
+   "url": "https://www.take2games.com/ir/news/rockstar-games-announces-grand-theft-auto-vi-now-available",
+   "gloss": {
+    "launch": "the time when a product first goes on sale",
+    "rated": "given a score or age category",
+    "quote": "to repeat the exact words of someone",
+    "track": "one song on an album",
+    "set in": "with a story that takes place in a particular place",
+    "follow": "to tell the story of someone"
    }
   }
  ]
