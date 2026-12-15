@@ -1,159 +1,165 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "intro": "Ten stories from the last day, rewritten in plain British English. Tap any word you don't know.",
  "items": [
   {
-   "id": "n2026-12-14-1",
+   "id": "n2026-12-15-1",
    "cat": "World",
-   "title": "Belgian government collapses after resignation",
-   "text": "Belgium's government has collapsed after the king accepted the resignation of Prime Minister Bart de Wever. The collapse has left the country without a working government. Euronews reported the news in its morning bulletin on Monday. In other European news, the EU has backed an initiative for a ceasefire in the Ukraine war over Christmas and New Year. Russian strikes also hit a hospital in Zaporizhzhia, according to the same bulletin.",
+   "title": "Earthquake in China leaves at least 62 dead",
+   "text": "At least 62 people have died after an earthquake in China, according to Euronews. Hundreds of rescuers are searching the rubble for survivors. They are working in freezing conditions, which makes the search harder and more dangerous. Elsewhere in Europe, residents of the village of Barič in Serbia have started to return to badly damaged homes after a factory blast. Rescue teams say that continuing explosions at the site have made it difficult for emergency crews to get close.",
    "source": "Euronews",
-   "url": "https://www.euronews.com/video/2026/12/14/latest-news-bulletin-december-14th-2026-morning",
+   "url": "https://www.euronews.com/video/2026/12/15/latest-news-bulletin-december-15th-2026-morning",
    "gloss": {
-    "collapse": "to fail suddenly and completely",
-    "resignation": "the act of formally leaving a job or position",
-    "back": "to support an idea or plan",
-    "ceasefire": "an agreement to stop fighting for a period",
-    "strike": "an attack, often from the air",
-    "bulletin": "a short news report on TV or radio"
+    "rubble": "broken pieces of buildings after they fall down",
+    "rescuer": "a person who saves people from danger",
+    "survivor": "a person who is still alive after a disaster",
+    "blast": "a big explosion",
+    "emergency crew": "a team that responds to accidents and disasters",
+    "freezing": "extremely cold, below zero degrees"
    }
   },
   {
-   "id": "n2026-12-14-2",
+   "id": "n2026-12-15-2",
    "cat": "World",
-   "title": "Xi Jinping arrives in Miami for G20 summit",
-   "text": "Chinese President Xi Jinping has arrived in Miami for the G20 leaders' summit, which the United States is hosting. Attention is on whether the US and China will extend their trade truce. Donald Trump has said he will meet South Korean President Lee Jae-myung. However, it is not yet clear if a formal summit between the two countries will take place. Elsewhere, the Euronews bulletin said the US is preparing to host the leaders this week.",
-   "source": "SBS News",
-   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008890994",
+   "title": "Ecuador declares 90-day state of emergency",
+   "text": "President Daniel Noboa has declared a 90-day national state of emergency in Ecuador. The decision frees about $980 million to deal with floods linked to El Niño. The World Meteorological Organization says this is the strongest El Niño since records began in 1950. Sixty-three deaths have been recorded since August, and floods have destroyed 281 homes, 89 km of roads and 17 bridges. The school year will now finish on 8 January instead of in February.",
+   "source": "Taipei Times",
+   "url": "https://www.taipeitimes.com/News/world/archives/2026/12/15/2003869511",
    "gloss": {
-    "summit": "an important meeting between leaders of countries",
-    "host": "to organise and provide the place for an event",
-    "trade truce": "a pause in a trade dispute",
-    "extend": "to make something last longer",
-    "formal": "official and following set rules",
-    "take place": "to happen"
+    "state of emergency": "a special government order used during a crisis",
+    "free up": "to make money available to use",
+    "El Niño": "a warming of Pacific Ocean waters that changes weather worldwide",
+    "flood": "a large amount of water covering dry land",
+    "record": "an official written measurement kept over time",
+    "destroy": "to damage something so badly that it cannot be used"
    }
   },
   {
-   "id": "n2026-12-14-3",
-   "cat": "UK",
-   "title": "Bank of England expected to raise rates on Thursday",
-   "text": "The Bank of England is due to announce its interest rate decision on Thursday. Analysts at TD Securities expect a 25 basis point rise, from 4% to 4.25%. They predict a 6-3 vote among the Monetary Policy Committee, with three members preferring to hold rates. The forecast says a weak labour market report on Tuesday could push some swing voters towards no change. The pound traded flat against the dollar at the start of an event-packed week.",
-   "source": "FXStreet",
-   "url": "https://www.fxstreet.com/news/british-pound-trades-flat-against-us-dollar-at-start-of-uk-event-packed-week-202612140555",
-   "gloss": {
-    "interest rate": "the cost of borrowing money, shown as a percentage",
-    "basis point": "one hundredth of one per cent",
-    "vote split": "the number of people voting each way",
-    "hold": "to keep something the same",
-    "swing voter": "a person who may change which side they support",
-    "flat": "showing little or no change"
-   }
-  },
-  {
-   "id": "n2026-12-14-4",
-   "cat": "Football",
-   "title": "Arsenal beat Bournemouth to extend Premier League lead",
-   "text": "Arsenal beat Bournemouth 4-1 on Sunday to stay top of the Premier League. They now have 34 points, six more than second-placed Manchester City. Brighton won 2-1 against Everton and are third on 27 points. Crystal Palace also beat Manchester United 2-1, while Coventry City lost 6-0 at home to Aston Villa. Tottenham play Hull City on Monday.",
-   "source": "Nigfooty",
-   "url": "https://www.nigfooty.com/2026/12/premier-league-matchday-15-results-and.html",
-   "gloss": {
-    "extend": "to make something bigger or longer",
-    "stay top": "to remain in first place",
-    "second-placed": "in second position in a table",
-    "lose at home": "to be beaten in your own stadium",
-    "points": "the score in a league table, three for a win"
-   }
-  },
-  {
-   "id": "n2026-12-14-5",
-   "cat": "Football",
-   "title": "Manchester City and Chelsea draw 3-3 in thriller",
-   "text": "Manchester City and Chelsea drew 3-3 on Saturday in a game with six goals. Colwill, Haaland, Ndiaye, Rogers and Palmer all scored, and Colwill also put the ball into his own net in the 84th minute. Elsewhere, Liverpool and Leeds drew 0-0, and Brentford won 2-0 at Fulham. The result left City on 28 points from 15 games.",
-   "source": "Hey Natively",
-   "url": "https://heynatively.com/news/table-premier-league-2026-12-13",
-   "gloss": {
-    "draw": "to finish a game with the same score",
-    "own goal": "a goal scored by mistake against your own team",
-    "scorer": "a player who scores a goal",
-    "thriller": "an exciting game full of action",
-    "late on": "near the end of a match"
-   }
-  },
-  {
-   "id": "n2026-12-14-6",
+   "id": "n2026-12-15-3",
    "cat": "Tech",
-   "title": "DeepMind releases AlphaFold Kinome predictions",
-   "text": "Google DeepMind has released AlphaFold Kinome, a model based on AlphaFold 3. It predicts which kinase, a type of protein, switches on a given protein site. The release includes 154.7 million predictions across six species. The predictions have been added to the AlphaFold Database. MarkTechPost reported the news on Sunday.",
-   "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/",
+   "title": "EU clears France to ban under-15s from social media",
+   "text": "The European Union has cleared France to ban children under 15 from social media, Euronews reported on Tuesday morning. The decision means French authorities can now go ahead with the rule. France passed its law on the subject earlier this year. The French parliament approved the law in July. The same news bulletin also said that the ECB plans to put rivers and birds on new euro banknotes instead of bridges and windows.",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/video/2026/12/15/latest-news-bulletin-december-15th-2026-morning",
    "gloss": {
-    "release": "to make something available to the public",
-    "based on": "built using something as a starting point",
-    "switch on": "to make something start working",
-    "species": "a group of living things of the same kind",
-    "database": "a large organised collection of information"
+    "clear": "to give official permission for something",
+    "ban": "to say officially that something is not allowed",
+    "go ahead with": "to start doing something that was planned",
+    "pass a law": "to approve a new law in parliament",
+    "authorities": "the officials who run a country or area",
+    "banknote": "a piece of paper money"
    }
   },
   {
-   "id": "n2026-12-14-7",
-   "cat": "Health",
-   "title": "Ultraprocessed food linked to heart failure risk",
-   "text": "Researchers at UTHealth Houston say eating more ultraprocessed food raises the risk of heart failure. The link was strongest for the type of heart failure tied to obesity and metabolic problems. Soda, crisps, processed meats and sugary foods were among the products linked to higher risk. The findings were published in the journal JACC Heart Failure.",
-   "source": "BrightSurf",
-   "url": "https://www.brightsurf.com/news/8X5REEM1/ultraprocessed-food-consumption-associated-with-risk-of-heart-failure-study-finds.html",
+   "id": "n2026-12-15-4",
+   "cat": "Football",
+   "title": "Palace beat Manchester United 2-1",
+   "text": "Crystal Palace beat Manchester United 2-1 in the Premier League. Jean-Philippe Mateta scored in both halves to end Palace's eight-game winless run in the league. The result leaves the two teams level on points near the bottom of the table, with United ahead only on goal difference. United have now gone 18 matches without keeping a clean sheet. The game was part of match-week 15 of the Premier League season, and it was one of the results reported in a round-up published on Monday.",
+   "source": "NZCity",
+   "url": "https://home.nzcity.co.nz/news/article.aspx?id=459835&fm=psp%2Ctsf",
    "gloss": {
-    "ultraprocessed": "made mostly from industrial ingredients, not whole foods",
-    "heart failure": "a condition in which the heart cannot pump blood well",
-    "be tied to": "to be connected with",
-    "metabolic": "related to how the body uses food for energy",
-    "findings": "the results of research"
+    "winless run": "a series of games without a win",
+    "level on points": "having exactly the same number of points",
+    "goal difference": "goals scored minus goals conceded, used to separate teams",
+    "clean sheet": "a match in which a team lets in no goals",
+    "struggle": "to have difficulty and not do well",
+    "end a run": "to stop a series of results"
    }
   },
   {
-   "id": "n2026-12-14-8",
+   "id": "n2026-12-15-5",
+   "cat": "World",
+   "title": "Former Canadian PM Paul Martin dies aged 88",
+   "text": "Paul Martin, a former prime minister of Canada, has died at the age of 88. His sons announced the news on Sunday evening, but the cause was not given. As finance minister, he removed a federal deficit that had been almost 6% of GDP in 1993, and Canada recorded its first surplus in 1997-98. He took over from Jean Chrétien in December 2003 and served for just over two years. His government made same-sex marriage legal across the country in 2005.",
+   "source": "Taipei Times",
+   "url": "https://www.taipeitimes.com/News/world/archives/2026/12/15/2003869511",
+   "gloss": {
+    "deficit": "the amount by which spending is higher than income",
+    "surplus": "money left over when income is higher than spending",
+    "take over from": "to replace someone in a job",
+    "same-sex marriage": "marriage between two people of the same sex",
+    "legal": "allowed by the law",
+    "federal": "relating to the central government of a country"
+   }
+  },
+  {
+   "id": "n2026-12-15-6",
    "cat": "Science",
-   "title": "Bennu sample shows chemistry needed for life",
-   "text": "Scientists at the University of Arizona say a sample from the asteroid Bennu contains phosphorus compounds linked to life. They found triphosphate and organic molecules with phosphoester links. Together these provide the chemistry needed to make RNA and proteins. The researchers have pursued the question for nearly 30 years. The work was published in Nature Astronomy.",
-   "source": "BrightSurf",
-   "url": "https://www.brightsurf.com/news/8Y4GOX6L/bennu-sample-reveals-lifes-phosphorus-chemistry-answering-a-question-u-of-a-scientists-have-pursued-for-nearly-30-years.html",
+   "title": "NASA shares first images from Roman telescope",
+   "text": "NASA has released the first seven images from its Nancy Grace Roman Space Telescope. One picture shows the centre of the Milky Way, with about 300 million stars in 10 billion pixels. Another shows the Carina Nebula, with around 2.5 million stars. The telescope launched on 30 August and will begin formal science work in January 2027. NASA Administrator Jared Isaacman called the pictures \"nothing short of magical\". An experimental instrument also blocked the glare of a bright star as a test for future missions.",
+   "source": "Popular Science",
+   "url": "https://popsci.com/science/first-images-roman-space-telescope",
    "gloss": {
-    "asteroid": "a small rocky object that moves around the Sun",
-    "sample": "a small piece taken for study",
-    "compound": "a substance made of two or more elements",
-    "organic": "containing carbon and related to living things",
-    "pursue": "to try to find or achieve something over a long time"
+    "nebula": "a huge cloud of gas and dust in space",
+    "pixel": "one tiny dot that forms part of a digital image",
+    "launch": "to send a rocket or spacecraft into space",
+    "glare": "strong, unpleasant bright light",
+    "experimental": "new and still being tested",
+    "mission": "an important journey or task, especially in space"
    }
   },
   {
-   "id": "n2026-12-14-9",
-   "cat": "Games",
-   "title": "GTA VI wins Game of the Year at The Game Awards",
-   "text": "Grand Theft Auto VI won Game of the Year at The Game Awards in Los Angeles on 10 December, and eight awards in total, according to reports. Rob Nelson accepted for Rockstar Games. He said that people still want great single-player experiences and that developers need time and resources to make them. He also thanked fans for their patience and the team for getting through hard periods of development.",
-   "source": "Shattered",
-   "url": "https://shattered.io/gta-vi-game-of-the-year-rockstar-speech-rob-nelson-three-messages-eight-awards-dec-13/",
+   "id": "n2026-12-15-7",
+   "cat": "Culture",
+   "title": "Avengers and Dune films set for huge cinema weekend",
+   "text": "Two big films open in cinemas this Friday. Disney's Avengers: Doomsday will play in about 4,000 US theatres, while Warner Bros.' Dune: Part Three will open in about 3,600. According to The Numbers, the coming weekend is expected to be the biggest in box office history, although it did not give a figure. Last weekend, The Hunger Games: Sunrise on the Reaping was back at the top of the theatre-count chart, and its US total has reached $274.88 million after four weekends.",
+   "source": "The Numbers",
+   "url": "https://www.the-numbers.com/news/261900830-Sunrise-on-the-Reaping-takes-back-the-top-spot-as-the-widest-release",
    "gloss": {
-    "accept an award": "to receive a prize officially",
-    "single-player": "designed for one person, not online play",
-    "resources": "money, staff and equipment needed for a job",
-    "patience": "the ability to wait calmly",
-    "get through": "to survive a difficult time"
+    "box office": "the money a film earns from ticket sales",
+    "open": "to start being shown to the public",
+    "theatre": "a cinema (US usage)",
+    "release": "a film that is made available to the public",
+    "coming": "about to happen soon",
+    "figure": "a number, especially an amount of money"
    }
   },
   {
-   "id": "n2026-12-14-10",
-   "cat": "Games",
-   "title": "Rockstar launched GTA VI with a rating and an album",
-   "text": "Rockstar Games released Grand Theft Auto VI on 19 November on PlayStation 5 and Xbox Series X|S. The launch announcement called it the highest rated game of all time on those consoles and quoted reviews from the New York Times and IGN. Rockstar also released a 34-track album, Grand Theft Auto VI: The Album, on streaming services, vinyl and CD. The game is set in Vice City, in the state of Leonida, and follows two characters, Jason and Lucia.",
-   "source": "Take-Two Interactive",
-   "url": "https://www.take2games.com/ir/news/rockstar-games-announces-grand-theft-auto-vi-now-available",
+   "id": "n2026-12-15-8",
+   "cat": "Business",
+   "title": "Oracle shares fall 14% after earnings",
+   "text": "Oracle shares fell 14% after the company reported results for the three months to November. Revenue was $16.1bn, slightly below the $16.2bn analysts had expected. Sales at Oracle Cloud Infrastructure, its AI business, rose 68%. The fall also pulled down other chip firms, with Nvidia losing more than 3.5% and AMD nearly 4%. Oracle shares have lost 40% since their peak three months ago. In September, OpenAI agreed to buy $300bn of computing power from Oracle over five years.",
+   "source": "AOL",
+   "url": "https://www.aol.com/articles/shares-ai-giant-oracle-fall-001924984.html",
    "gloss": {
-    "launch": "the time when a product first goes on sale",
-    "rated": "given a score or age category",
-    "quote": "to repeat the exact words of someone",
-    "track": "one song on an album",
-    "set in": "with a story that takes place in a particular place",
-    "follow": "to tell the story of someone"
+    "shares": "the small parts of a company that investors can buy",
+    "revenue": "the total money a company earns from sales",
+    "analyst": "an expert who studies companies and markets",
+    "pull down": "to cause something to fall in value",
+    "peak": "the highest point",
+    "computing power": "the ability of computers to process data"
+   }
+  },
+  {
+   "id": "n2026-12-15-9",
+   "cat": "Games",
+   "title": "Game Awards: 32 new games coming to PlayStation",
+   "text": "PlayStation has published its highlights from The Game Awards 2026, with 32 games coming to PS5. Dated titles include Until Dawn 2 on 28 January 2027, Tomb Raider: Legacy of Atlantis on 12 February, and God of War Laufey on 20 May. Final Fantasy VII Revelation arrives on 8 April, and Resident Evil Veronica is due in autumn 2027. The Witcher IV and a BioShock remake are listed for 2028, while a Star Wars: Knights of the Old Republic remake has no date yet.",
+   "source": "PlayStation Blog",
+   "url": "https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/",
+   "gloss": {
+    "highlights": "the most important or interesting parts",
+    "title": "the name of a game, film or book",
+    "be due": "to be expected to happen or arrive at a certain time",
+    "remake": "a new version of an older game or film",
+    "dated": "having a fixed release day",
+    "arrive": "to be released or to come"
+   }
+  },
+  {
+   "id": "n2026-12-15-10",
+   "cat": "World",
+   "title": "Moldova: pro-Russian region elects new leader",
+   "text": "Vitalie Neagu has won the leadership election in Transdniestria, the breakaway region of Moldova. He took 72.8% of the vote, against 22.3% for his rival Vadim Kravchuk. Neagu, who is also a deputy prime minister of Moldova, will be the first leader of the region to hold Moldovan citizenship. However, the Moldovan authorities have said they will not recognise the result of the vote. The election was reported by the Taipei Times on Tuesday.",
+   "source": "Taipei Times",
+   "url": "https://www.taipeitimes.com/News/world/archives/2026/12/15/2003869511",
+   "gloss": {
+    "breakaway": "having separated from a larger country or group",
+    "deputy prime minister": "the second most senior minister in a government",
+    "citizenship": "the legal right to belong to a country",
+    "recognise": "to officially accept that something is real or valid",
+    "rival": "a person who competes against another",
+    "leadership": "the position of being in charge"
    }
   }
  ]
