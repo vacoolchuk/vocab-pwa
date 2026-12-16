@@ -1,165 +1,165 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "intro": "Ten stories from the last day, rewritten in plain British English. Tap any word you don't know.",
  "items": [
   {
-   "id": "n2026-12-15-1",
+   "id": "n2026-12-16-1",
    "cat": "World",
-   "title": "Earthquake in China leaves at least 62 dead",
-   "text": "At least 62 people have died after an earthquake in China, according to Euronews. Hundreds of rescuers are searching the rubble for survivors. They are working in freezing conditions, which makes the search harder and more dangerous. Elsewhere in Europe, residents of the village of Barič in Serbia have started to return to badly damaged homes after a factory blast. Rescue teams say that continuing explosions at the site have made it difficult for emergency crews to get close.",
-   "source": "Euronews",
-   "url": "https://www.euronews.com/video/2026/12/15/latest-news-bulletin-december-15th-2026-morning",
+   "title": "G20 leaders back declaration without Brazil",
+   "text": "The G20 summit in Miami has adopted the Doral Declaration without the support of Brazil. China signed after the words \"most favoured nation\" were removed from the text. Brazil objected to parts of the document on tariffs, energy and labour standards. South Africa, which was excluded from the summit, was also absent from the list of endorsements. The declaration does not mention Russia's invasion of Ukraine or climate change, and one Hong Kong newspaper said the meeting exposed deep divisions over trade, debt and artificial intelligence.",
+   "source": "SCMP",
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3378226/g20-adopts-doral-declaration-without-brazil-china-signs-after-us-trade-fight",
    "gloss": {
-    "rubble": "broken pieces of buildings after they fall down",
-    "rescuer": "a person who saves people from danger",
-    "survivor": "a person who is still alive after a disaster",
-    "blast": "a big explosion",
-    "emergency crew": "a team that responds to accidents and disasters",
-    "freezing": "extremely cold, below zero degrees"
+    "declaration": "an official statement of agreement or intention",
+    "endorse": "to say publicly that you support something",
+    "tariff": "a tax on goods that come into a country",
+    "labour standards": "rules about how workers should be treated",
+    "exclude": "to not allow someone to take part",
+    "sign": "to agree to a document officially by writing your name or giving approval"
    }
   },
   {
-   "id": "n2026-12-15-2",
+   "id": "n2026-12-16-2",
    "cat": "World",
-   "title": "Ecuador declares 90-day state of emergency",
-   "text": "President Daniel Noboa has declared a 90-day national state of emergency in Ecuador. The decision frees about $980 million to deal with floods linked to El Niño. The World Meteorological Organization says this is the strongest El Niño since records began in 1950. Sixty-three deaths have been recorded since August, and floods have destroyed 281 homes, 89 km of roads and 17 bridges. The school year will now finish on 8 January instead of in February.",
-   "source": "Taipei Times",
-   "url": "https://www.taipeitimes.com/News/world/archives/2026/12/15/2003869511",
+   "title": "Zelenskyy offers to step down if war ends",
+   "text": "Ukraine's President Volodymyr Zelenskyy has said he would step down and not seek re-election if that would end the war with Russia. His term officially expired in 2024, but martial law bars elections in wartime. He said any vote would need a ceasefire of at least 60 to 90 days. He also said he would meet President Putin in a neutral country, not in Moscow. Russia and Ukraine exchanged 500 prisoners each in Belarus on Tuesday, and more releases are planned for Wednesday.",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/europe/zelenskiy-says-he-is-ready-step-aside-if-russia-stops-war-2026-12-15/",
    "gloss": {
-    "state of emergency": "a special government order used during a crisis",
-    "free up": "to make money available to use",
-    "El Niño": "a warming of Pacific Ocean waters that changes weather worldwide",
-    "flood": "a large amount of water covering dry land",
-    "record": "an official written measurement kept over time",
-    "destroy": "to damage something so badly that it cannot be used"
+    "step down": "to leave an important job or position",
+    "seek re-election": "to try to win an election again",
+    "martial law": "rule by the army instead of normal courts and government",
+    "ceasefire": "an agreement to stop fighting for a period of time",
+    "neutral": "not supporting either side in a disagreement",
+    "term": "the period of time a person holds a political job"
    }
   },
   {
-   "id": "n2026-12-15-3",
-   "cat": "Tech",
-   "title": "EU clears France to ban under-15s from social media",
-   "text": "The European Union has cleared France to ban children under 15 from social media, Euronews reported on Tuesday morning. The decision means French authorities can now go ahead with the rule. France passed its law on the subject earlier this year. The French parliament approved the law in July. The same news bulletin also said that the ECB plans to put rivers and birds on new euro banknotes instead of bridges and windows.",
-   "source": "Euronews",
-   "url": "https://www.euronews.com/video/2026/12/15/latest-news-bulletin-december-15th-2026-morning",
+   "id": "n2026-12-16-3",
+   "cat": "UK",
+   "title": "Spy agencies warn of Russian sabotage in Europe",
+   "text": "European spy agencies believe Russia is stepping up sabotage, cyberattacks and disinformation across the continent. They say Moscow is unlikely to seek a conventional war with NATO. British intelligence has warned that such operations could increase over the next year. Prime Minister Andy Burnham has accused Russia's FSB of attacking the UK energy sector in June. Finland's President Alexander Stubb urged calm while saying his country will keep supporting Ukraine.",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-15/spies-across-europe-see-russia-wanting-chaos-without-wider-war",
    "gloss": {
-    "clear": "to give official permission for something",
-    "ban": "to say officially that something is not allowed",
-    "go ahead with": "to start doing something that was planned",
-    "pass a law": "to approve a new law in parliament",
-    "authorities": "the officials who run a country or area",
-    "banknote": "a piece of paper money"
+    "step up": "to increase the amount or level of something",
+    "sabotage": "deliberate damage to equipment or systems to cause problems",
+    "disinformation": "false information spread to mislead people",
+    "intelligence": "secret information about enemies or other countries",
+    "accuse": "to say that someone has done something wrong",
+    "urge": "to strongly encourage someone to do something"
    }
   },
   {
-   "id": "n2026-12-15-4",
+   "id": "n2026-12-16-4",
    "cat": "Football",
-   "title": "Palace beat Manchester United 2-1",
-   "text": "Crystal Palace beat Manchester United 2-1 in the Premier League. Jean-Philippe Mateta scored in both halves to end Palace's eight-game winless run in the league. The result leaves the two teams level on points near the bottom of the table, with United ahead only on goal difference. United have now gone 18 matches without keeping a clean sheet. The game was part of match-week 15 of the Premier League season, and it was one of the results reported in a round-up published on Monday.",
-   "source": "NZCity",
-   "url": "https://home.nzcity.co.nz/news/article.aspx?id=459835&fm=psp%2Ctsf",
+   "title": "Liverpool and Man City face a packed December",
+   "text": "Liverpool and Manchester City each play seven matches in about 25 days across the Premier League, the Carabao Cup and the FA Cup. Liverpool meet Bournemouth in a Carabao Cup quarter-final on Wednesday evening, and Man City host Bradford in theirs. If either club wins, two-legged semi-finals in mid-January 2027 would give them extra games. Arsenal were knocked out of the Carabao Cup, so they have more time to focus on the league.",
+   "source": "All Football",
+   "url": "https://m.dongqiudi.com/en/news/429013",
    "gloss": {
-    "winless run": "a series of games without a win",
-    "level on points": "having exactly the same number of points",
-    "goal difference": "goals scored minus goals conceded, used to separate teams",
-    "clean sheet": "a match in which a team lets in no goals",
-    "struggle": "to have difficulty and not do well",
-    "end a run": "to stop a series of results"
+    "quarter-final": "a match played to decide which four teams stay in a competition",
+    "two-legged": "played as two matches, one at each team's ground",
+    "knock out": "to remove a team from a competition by beating it",
+    "fixture": "a sports match planned for a particular date",
+    "title": "the top prize in a league, awarded to the champion",
+    "focus on": "to give all your attention to one thing"
    }
   },
   {
-   "id": "n2026-12-15-5",
-   "cat": "World",
-   "title": "Former Canadian PM Paul Martin dies aged 88",
-   "text": "Paul Martin, a former prime minister of Canada, has died at the age of 88. His sons announced the news on Sunday evening, but the cause was not given. As finance minister, he removed a federal deficit that had been almost 6% of GDP in 1993, and Canada recorded its first surplus in 1997-98. He took over from Jean Chrétien in December 2003 and served for just over two years. His government made same-sex marriage legal across the country in 2005.",
-   "source": "Taipei Times",
-   "url": "https://www.taipeitimes.com/News/world/archives/2026/12/15/2003869511",
+   "id": "n2026-12-16-5",
+   "cat": "Tech",
+   "title": "OpenAI launches Skydive for Mac",
+   "text": "OpenAI has released Skydive, a new part of the ChatGPT desktop app for macOS. It lets users control their Mac by voice or text, and it can draw graphics over apps while it works. OpenAI says it runs more than ten times faster than the company's existing computer-use feature. On the OSWorld 2.1 test, it finished tasks in about two minutes, compared with eleven minutes before. It is rolling out to Pro users outside the EEA, the UK and Switzerland, and to Business Premium users worldwide.",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/meet-skydive",
    "gloss": {
-    "deficit": "the amount by which spending is higher than income",
-    "surplus": "money left over when income is higher than spending",
-    "take over from": "to replace someone in a job",
-    "same-sex marriage": "marriage between two people of the same sex",
-    "legal": "allowed by the law",
-    "federal": "relating to the central government of a country"
+    "roll out": "to make something available to people step by step",
+    "benchmark": "a test used to compare how well things perform",
+    "overlay": "to place something on top of something else",
+    "annotate": "to add notes or marks to something",
+    "existing": "already available or in use",
+    "computer use": "an AI feature that lets software operate a computer like a person"
    }
   },
   {
-   "id": "n2026-12-15-6",
-   "cat": "Science",
-   "title": "NASA shares first images from Roman telescope",
-   "text": "NASA has released the first seven images from its Nancy Grace Roman Space Telescope. One picture shows the centre of the Milky Way, with about 300 million stars in 10 billion pixels. Another shows the Carina Nebula, with around 2.5 million stars. The telescope launched on 30 August and will begin formal science work in January 2027. NASA Administrator Jared Isaacman called the pictures \"nothing short of magical\". An experimental instrument also blocked the glare of a bright star as a test for future missions.",
-   "source": "Popular Science",
-   "url": "https://popsci.com/science/first-images-roman-space-telescope",
+   "id": "n2026-12-16-6",
+   "cat": "Health",
+   "title": "Uganda launches six home-made malaria drugs",
+   "text": "President Yoweri Museveni has launched six anti-malarial medicines made in Uganda by Dei Biopharma. They were produced at the company's plant in Matugga, in Wakiso District. The company says three of them are new combinations that no other African firm has made locally. The drugs are meant to give doctors more treatment options as drug resistance grows. Dei Biopharma says it could supply more than 40 African countries once the final regulatory approvals arrive.",
+   "source": "Sabasaba Updates",
+   "url": "https://sabasabaupdates.com/2026/12/15/president-museveni-launches-six-locally-made-anti-malarial-drugs/",
    "gloss": {
-    "nebula": "a huge cloud of gas and dust in space",
-    "pixel": "one tiny dot that forms part of a digital image",
-    "launch": "to send a rocket or spacecraft into space",
-    "glare": "strong, unpleasant bright light",
-    "experimental": "new and still being tested",
-    "mission": "an important journey or task, especially in space"
+    "malaria": "a serious disease spread by mosquito bites",
+    "drug resistance": "when germs stop being killed by a medicine",
+    "locally": "in the same country or area",
+    "regulatory approval": "official permission from a government health body",
+    "plant": "a factory",
+    "supply": "to provide something that people need"
    }
   },
   {
-   "id": "n2026-12-15-7",
-   "cat": "Culture",
-   "title": "Avengers and Dune films set for huge cinema weekend",
-   "text": "Two big films open in cinemas this Friday. Disney's Avengers: Doomsday will play in about 4,000 US theatres, while Warner Bros.' Dune: Part Three will open in about 3,600. According to The Numbers, the coming weekend is expected to be the biggest in box office history, although it did not give a figure. Last weekend, The Hunger Games: Sunrise on the Reaping was back at the top of the theatre-count chart, and its US total has reached $274.88 million after four weekends.",
-   "source": "The Numbers",
-   "url": "https://www.the-numbers.com/news/261900830-Sunrise-on-the-Reaping-takes-back-the-top-spot-as-the-widest-release",
-   "gloss": {
-    "box office": "the money a film earns from ticket sales",
-    "open": "to start being shown to the public",
-    "theatre": "a cinema (US usage)",
-    "release": "a film that is made available to the public",
-    "coming": "about to happen soon",
-    "figure": "a number, especially an amount of money"
-   }
-  },
-  {
-   "id": "n2026-12-15-8",
+   "id": "n2026-12-16-7",
    "cat": "Business",
-   "title": "Oracle shares fall 14% after earnings",
-   "text": "Oracle shares fell 14% after the company reported results for the three months to November. Revenue was $16.1bn, slightly below the $16.2bn analysts had expected. Sales at Oracle Cloud Infrastructure, its AI business, rose 68%. The fall also pulled down other chip firms, with Nvidia losing more than 3.5% and AMD nearly 4%. Oracle shares have lost 40% since their peak three months ago. In September, OpenAI agreed to buy $300bn of computing power from Oracle over five years.",
-   "source": "AOL",
-   "url": "https://www.aol.com/articles/shares-ai-giant-oracle-fall-001924984.html",
+   "title": "Wall Street falls as oil prices drop",
+   "text": "US shares closed lower on Tuesday. The Dow Jones fell 1.62% to 47,713.51, the S&P 500 lost 1.30% to 6,893.46, and the Nasdaq dropped 0.87% to 23,106.43. Falling oil prices weighed on energy stocks. Oracle was one of the few winners, rising 9.9% after it gave a stronger forecast for its revenue. The moves came while G20 leaders were meeting in Florida.",
+   "source": "The Standard (Hong Kong)",
+   "url": "https://www.thestandard.com.hk/news/article/351508/Morning-Recap-December-16-2026",
    "gloss": {
-    "shares": "the small parts of a company that investors can buy",
-    "revenue": "the total money a company earns from sales",
-    "analyst": "an expert who studies companies and markets",
-    "pull down": "to cause something to fall in value",
-    "peak": "the highest point",
-    "computing power": "the ability of computers to process data"
+    "close": "to finish trading for the day",
+    "weigh on": "to have a negative effect on something",
+    "energy stocks": "shares in oil, gas and power companies",
+    "forecast": "a statement about what is expected to happen",
+    "revenue": "the money a company earns from sales",
+    "drop": "to fall in value or amount"
    }
   },
   {
-   "id": "n2026-12-15-9",
+   "id": "n2026-12-16-8",
+   "cat": "Travel",
+   "title": "Thailand approves entry fee for tourists",
+   "text": "Thailand's cabinet has approved a flat fee of 450 baht, about HK$110, for foreign tourists. The fee applies to people arriving by air, land or sea. It includes 30-day multiple-entry validity and travel insurance. The rule takes effect 180 days after it appears in the Royal Gazette. Air arrivals will pay first, and land and sea arrivals will follow one year later.",
+   "source": "The Standard (Hong Kong)",
+   "url": "https://www.thestandard.com.hk/news/article/351508/Morning-Recap-December-16-2026",
+   "gloss": {
+    "flat fee": "one fixed price that is the same for everyone",
+    "cabinet": "the group of senior ministers who run a government",
+    "take effect": "to start to be official or to apply",
+    "arrival": "a person who comes to a place",
+    "insurance": "an agreement to be paid money if something bad happens",
+    "validity": "the length of time something can be legally used"
+   }
+  },
+  {
+   "id": "n2026-12-16-9",
    "cat": "Games",
-   "title": "Game Awards: 32 new games coming to PlayStation",
-   "text": "PlayStation has published its highlights from The Game Awards 2026, with 32 games coming to PS5. Dated titles include Until Dawn 2 on 28 January 2027, Tomb Raider: Legacy of Atlantis on 12 February, and God of War Laufey on 20 May. Final Fantasy VII Revelation arrives on 8 April, and Resident Evil Veronica is due in autumn 2027. The Witcher IV and a BioShock remake are listed for 2028, while a Star Wars: Knights of the Old Republic remake has no date yet.",
-   "source": "PlayStation Blog",
-   "url": "https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/",
+   "title": "GTA VI wins PlayStation Players' Choice",
+   "text": "Sony has confirmed that Grand Theft Auto VI won PlayStation Blog's Players' Choice vote for November. The game launched on 19 November on PS5 and Xbox Series X and S. PlayStation Blog also ranked it first for PS5 downloads in November. GTA VI has nine nominations in PlayStation Blog's Game of the Year vote and eight in The Game Awards. Sony did not publish vote totals, and Rockstar has not announced a PC version.",
+   "source": "stupidDOPE",
+   "url": "https://stupiddope.com/2026/12/gta-vi-wins-playstation-players-choice-for-november-2026-1-day-before-the-game-awards/",
    "gloss": {
-    "highlights": "the most important or interesting parts",
-    "title": "the name of a game, film or book",
-    "be due": "to be expected to happen or arrive at a certain time",
-    "remake": "a new version of an older game or film",
-    "dated": "having a fixed release day",
-    "arrive": "to be released or to come"
+    "nomination": "an official suggestion that someone or something could win a prize",
+    "launch": "to release a product to the public",
+    "vote": "a choice made by a group of people, often counted to find a winner",
+    "totals": "the full numbers added together",
+    "confirm": "to say that something is definitely true",
+    "jury": "a group of experts who judge a competition"
    }
   },
   {
-   "id": "n2026-12-15-10",
+   "id": "n2026-12-16-10",
    "cat": "World",
-   "title": "Moldova: pro-Russian region elects new leader",
-   "text": "Vitalie Neagu has won the leadership election in Transdniestria, the breakaway region of Moldova. He took 72.8% of the vote, against 22.3% for his rival Vadim Kravchuk. Neagu, who is also a deputy prime minister of Moldova, will be the first leader of the region to hold Moldovan citizenship. However, the Moldovan authorities have said they will not recognise the result of the vote. The election was reported by the Taipei Times on Tuesday.",
-   "source": "Taipei Times",
-   "url": "https://www.taipeitimes.com/News/world/archives/2026/12/15/2003869511",
+   "title": "UN: nearly 300 killed in Haiti anti-gang raid",
+   "text": "The UN human rights office says 297 people died and 150 were injured in Carrefour, Haiti, between 2 and 10 December. The figures do not separate civilians, gang members and security staff, and the real toll could be higher. Haitian police carried out the operation with Salvadoran troops and private contractors. More than 16,000 people have been displaced. UN rights chief Volker Türk has called for an investigation.",
+   "source": "The Haitian Times",
+   "url": "https://haitiantimes.com/2026/12/15/un-reports-nearly-300-killed-anti-gang-operation-in-haiti-carrefour/",
    "gloss": {
-    "breakaway": "having separated from a larger country or group",
-    "deputy prime minister": "the second most senior minister in a government",
-    "citizenship": "the legal right to belong to a country",
-    "recognise": "to officially accept that something is real or valid",
-    "rival": "a person who competes against another",
-    "leadership": "the position of being in charge"
+    "toll": "the number of people killed or hurt in an event",
+    "displace": "to force people to leave their homes",
+    "contractor": "a person or company hired to do a job",
+    "anti-gang": "aimed at stopping criminal groups",
+    "investigation": "an official effort to find out what happened",
+    "injured": "hurt in an accident or attack"
    }
   }
  ]
