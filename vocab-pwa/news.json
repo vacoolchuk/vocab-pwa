@@ -1,165 +1,155 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "intro": "Ten stories from the last day, rewritten in plain British English. Tap any word you don't know.",
  "items": [
   {
-   "id": "n2026-12-16-1",
+   "id": "n2026-12-17-1",
    "cat": "World",
-   "title": "G20 leaders back declaration without Brazil",
-   "text": "The G20 summit in Miami has adopted the Doral Declaration without the support of Brazil. China signed after the words \"most favoured nation\" were removed from the text. Brazil objected to parts of the document on tariffs, energy and labour standards. South Africa, which was excluded from the summit, was also absent from the list of endorsements. The declaration does not mention Russia's invasion of Ukraine or climate change, and one Hong Kong newspaper said the meeting exposed deep divisions over trade, debt and artificial intelligence.",
-   "source": "SCMP",
-   "url": "https://www.scmp.com/news/china/diplomacy/article/3378226/g20-adopts-doral-declaration-without-brazil-china-signs-after-us-trade-fight",
+   "title": "Russia and Ukraine swap 500 prisoners each",
+   "text": "Russia and Ukraine have each freed 500 prisoners of war in an exchange that lasted several days. Mediators from the United States and the United Arab Emirates helped to arrange the deal. It is expected to be the largest swap since the war began. President Vladimir Putin has said he is open to peace under certain conditions. Ukrainian President Volodymyr Zelensky has said he would step down if Russia ends the war.",
+   "source": "Havana Times",
+   "url": "https://havanatimes.org/news/international-news-briefs-for-wednesday-december-16-2026/",
    "gloss": {
-    "declaration": "an official statement of agreement or intention",
-    "endorse": "to say publicly that you support something",
-    "tariff": "a tax on goods that come into a country",
-    "labour standards": "rules about how workers should be treated",
-    "exclude": "to not allow someone to take part",
-    "sign": "to agree to a document officially by writing your name or giving approval"
+    "prisoner of war": "a soldier who is captured and held by the enemy",
+    "exchange": "an arrangement in which each side gives something to the other",
+    "mediate": "to help two sides to reach an agreement",
+    "swap": "an exchange of one thing for another",
+    "step down": "to leave an important job or position"
    }
   },
   {
-   "id": "n2026-12-16-2",
+   "id": "n2026-12-17-2",
    "cat": "World",
-   "title": "Zelenskyy offers to step down if war ends",
-   "text": "Ukraine's President Volodymyr Zelenskyy has said he would step down and not seek re-election if that would end the war with Russia. His term officially expired in 2024, but martial law bars elections in wartime. He said any vote would need a ceasefire of at least 60 to 90 days. He also said he would meet President Putin in a neutral country, not in Moscow. Russia and Ukraine exchanged 500 prisoners each in Belarus on Tuesday, and more releases are planned for Wednesday.",
-   "source": "Reuters",
-   "url": "https://www.reuters.com/world/europe/zelenskiy-says-he-is-ready-step-aside-if-russia-stops-war-2026-12-15/",
+   "title": "North Korea fires ballistic missile towards the sea",
+   "text": "South Korea's military said North Korea fired a ballistic missile towards the sea on Wednesday. It also detected several launches from a site in the north-west of the country. The day before, North Korea promised to strengthen its nuclear forces in response to what it called threats led by the United States. South Korean officials have not yet given further details of the launches on Wednesday, and the claim of strength by Pyongyang remains a worry for its neighbours.",
+   "source": "Morning Star",
+   "url": "https://morningstaronline.co.uk/article/world-brief-79",
    "gloss": {
-    "step down": "to leave an important job or position",
-    "seek re-election": "to try to win an election again",
-    "martial law": "rule by the army instead of normal courts and government",
-    "ceasefire": "an agreement to stop fighting for a period of time",
-    "neutral": "not supporting either side in a disagreement",
-    "term": "the period of time a person holds a political job"
+    "ballistic missile": "a missile that is fired high into the air and then falls onto its target",
+    "detect": "to notice or find something that is not easy to see",
+    "launch": "the firing of a missile or rocket into the air",
+    "strengthen": "to make something stronger",
+    "nuclear forces": "a country's military units and weapons that use nuclear power"
    }
   },
   {
-   "id": "n2026-12-16-3",
+   "id": "n2026-12-17-3",
+   "cat": "World",
+   "title": "UN Security Council may vote on UNIFIL withdrawal",
+   "text": "France has circulated a revised draft resolution on the final stages of the UN mission in Lebanon, known as UNIFIL. The Security Council could vote on it on Thursday. The current mandate of the mission ends on 31 December. The United States and Israel oppose extending it, and no replacement force has been approved. Profile News also reported artillery shelling at 10 locations and explosions at four sites in southern Lebanon on Wednesday.",
+   "source": "Profile News",
+   "url": "https://profilenews.com/en/daily-report-december-16-2026",
+   "gloss": {
+    "draft resolution": "a first written version of a formal decision that is voted on",
+    "circulate": "to send something around to a group of people",
+    "mandate": "official permission and authority to do a job",
+    "oppose": "to disagree with something and try to stop it",
+    "withdrawal": "the act of leaving a place and taking people away"
+   }
+  },
+  {
+   "id": "n2026-12-17-4",
    "cat": "UK",
-   "title": "Spy agencies warn of Russian sabotage in Europe",
-   "text": "European spy agencies believe Russia is stepping up sabotage, cyberattacks and disinformation across the continent. They say Moscow is unlikely to seek a conventional war with NATO. British intelligence has warned that such operations could increase over the next year. Prime Minister Andy Burnham has accused Russia's FSB of attacking the UK energy sector in June. Finland's President Alexander Stubb urged calm while saying his country will keep supporting Ukraine.",
-   "source": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-15/spies-across-europe-see-russia-wanting-chaos-without-wider-war",
+   "title": "Burnham to launch a 10-year plan for Britain",
+   "text": "Prime Minister Andy Burnham will set out a 10-year plan called Hope for Britain on Thursday. He says it will make the country fairer, more secure and more hopeful. The plan aims to rebuild industry, improve care for older people and give more power to local communities. It will also look at closer ties with the European Union, including several options but no firm choice. Burnham has admitted that the room for manoeuvre is not what it once was.",
+   "source": "ITV News",
+   "url": "https://www.itv.com/news/2026-12-16/prime-minister-andy-burnham-announces-a-10-year-plan-for-britain",
    "gloss": {
-    "step up": "to increase the amount or level of something",
-    "sabotage": "deliberate damage to equipment or systems to cause problems",
-    "disinformation": "false information spread to mislead people",
-    "intelligence": "secret information about enemies or other countries",
-    "accuse": "to say that someone has done something wrong",
-    "urge": "to strongly encourage someone to do something"
+    "set out": "to explain something clearly and in detail",
+    "care": "help and support for people who cannot look after themselves",
+    "local communities": "groups of people who live in the same area",
+    "closer ties": "a stronger and more friendly relationship",
+    "room for manoeuvre": "freedom to choose what to do"
    }
   },
   {
-   "id": "n2026-12-16-4",
-   "cat": "Football",
-   "title": "Liverpool and Man City face a packed December",
-   "text": "Liverpool and Manchester City each play seven matches in about 25 days across the Premier League, the Carabao Cup and the FA Cup. Liverpool meet Bournemouth in a Carabao Cup quarter-final on Wednesday evening, and Man City host Bradford in theirs. If either club wins, two-legged semi-finals in mid-January 2027 would give them extra games. Arsenal were knocked out of the Carabao Cup, so they have more time to focus on the league.",
-   "source": "All Football",
-   "url": "https://m.dongqiudi.com/en/news/429013",
-   "gloss": {
-    "quarter-final": "a match played to decide which four teams stay in a competition",
-    "two-legged": "played as two matches, one at each team's ground",
-    "knock out": "to remove a team from a competition by beating it",
-    "fixture": "a sports match planned for a particular date",
-    "title": "the top prize in a league, awarded to the champion",
-    "focus on": "to give all your attention to one thing"
-   }
-  },
-  {
-   "id": "n2026-12-16-5",
+   "id": "n2026-12-17-5",
    "cat": "Tech",
-   "title": "OpenAI launches Skydive for Mac",
-   "text": "OpenAI has released Skydive, a new part of the ChatGPT desktop app for macOS. It lets users control their Mac by voice or text, and it can draw graphics over apps while it works. OpenAI says it runs more than ten times faster than the company's existing computer-use feature. On the OSWorld 2.1 test, it finished tasks in about two minutes, compared with eleven minutes before. It is rolling out to Pro users outside the EEA, the UK and Switzerland, and to Business Premium users worldwide.",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/meet-skydive",
+   "title": "Burnham warns a dangerous AI incident could be weeks away",
+   "text": "Prime Minister Andy Burnham has warned that a dangerous incident involving artificial intelligence could be months, possibly weeks, away. He spoke after a 90-minute meeting in Miami with industry leaders, including Sam Altman of OpenAI and Tim Cook of Apple. Burnham said humans must be in control and that breaches should be reported quickly. He wants Britain to use its G20 presidency to push for agreement on trusted AI.",
+   "source": "The Irish News (PA)",
+   "url": "https://www.irishnews.com/news/uk/burnham-warns-dangerous-ai-incident-could-be-weeks-away-GGK54V53OZN4JAXYHMAJWF6X2Q/",
    "gloss": {
-    "roll out": "to make something available to people step by step",
-    "benchmark": "a test used to compare how well things perform",
-    "overlay": "to place something on top of something else",
-    "annotate": "to add notes or marks to something",
-    "existing": "already available or in use",
-    "computer use": "an AI feature that lets software operate a computer like a person"
+    "incident": "something that happens, especially something bad",
+    "breach": "a failure to follow a rule or agreement",
+    "artificial intelligence": "computer systems that can do tasks that usually need human thinking",
+    "presidency": "the period when a country leads an international group",
+    "push for": "to try hard to make something happen"
    }
   },
   {
-   "id": "n2026-12-16-6",
+   "id": "n2026-12-17-6",
    "cat": "Health",
-   "title": "Uganda launches six home-made malaria drugs",
-   "text": "President Yoweri Museveni has launched six anti-malarial medicines made in Uganda by Dei Biopharma. They were produced at the company's plant in Matugga, in Wakiso District. The company says three of them are new combinations that no other African firm has made locally. The drugs are meant to give doctors more treatment options as drug resistance grows. Dei Biopharma says it could supply more than 40 African countries once the final regulatory approvals arrive.",
-   "source": "Sabasaba Updates",
-   "url": "https://sabasabaupdates.com/2026/12/15/president-museveni-launches-six-locally-made-anti-malarial-drugs/",
+   "title": "US approves Galleri blood test for cancer screening",
+   "text": "The US Food and Drug Administration has approved Galleri, a blood test that screens for several types of cancer. Cedars-Sinai reported the news on Wednesday. The test is for adults aged 50 and over who are not already being checked for suspected cancer. The announcement came on 16 December in a release from the hospital. Doctors use screening tests to look for disease in people who have no symptoms.",
+   "source": "Newswise (Cedars-Sinai)",
+   "url": "https://www.newswise.com/articles/online-age-checks-create-a-pointless-privacy-risk/?sc=top",
    "gloss": {
-    "malaria": "a serious disease spread by mosquito bites",
-    "drug resistance": "when germs stop being killed by a medicine",
-    "locally": "in the same country or area",
-    "regulatory approval": "official permission from a government health body",
-    "plant": "a factory",
-    "supply": "to provide something that people need"
+    "approve": "to officially say that something is good enough to be used",
+    "screen for": "to test people for a disease before they show signs of it",
+    "suspected": "thought to be possible but not yet proved",
+    "detection": "the act of finding something that is hidden",
+    "aim to": "to have a particular purpose"
    }
   },
   {
-   "id": "n2026-12-16-7",
+   "id": "n2026-12-17-7",
+   "cat": "Culture",
+   "title": "Oscars shortlists: Filipiñana makes history",
+   "text": "The Oscars shortlist for Documentary Feature now has 15 films. The Philippine film Filipiñana has become the first from the Philippines to reach the International Feature shortlist. These lists show which films remain in the race before the final nominations are announced. The nominations will be revealed on 21 January. Several of the documentary titles are linked to the news programme Democracy Now.",
+   "source": "Havana Times (Democracy Now)",
+   "url": "https://havanatimes.org/news/international-news-briefs-for-wednesday-december-16-2026/",
+   "gloss": {
+    "shortlist": "a short list of the best people or things chosen from a longer list",
+    "feature": "a full-length film",
+    "nomination": "the act of officially suggesting someone or something for a prize",
+    "reveal": "to make something known",
+    "remain in the race": "to still have a chance to win"
+   }
+  },
+  {
+   "id": "n2026-12-17-8",
    "cat": "Business",
-   "title": "Wall Street falls as oil prices drop",
-   "text": "US shares closed lower on Tuesday. The Dow Jones fell 1.62% to 47,713.51, the S&P 500 lost 1.30% to 6,893.46, and the Nasdaq dropped 0.87% to 23,106.43. Falling oil prices weighed on energy stocks. Oracle was one of the few winners, rising 9.9% after it gave a stronger forecast for its revenue. The moves came while G20 leaders were meeting in Florida.",
-   "source": "The Standard (Hong Kong)",
-   "url": "https://www.thestandard.com.hk/news/article/351508/Morning-Recap-December-16-2026",
+   "title": "Oil jumps as Wall Street rises",
+   "text": "Brent crude settled at $86.18 a barrel on Wednesday, up 3.62 per cent, while US crude rose 2.97 per cent to $78.34. Iran's navy claimed that four oil tankers were on fire in the Strait of Hormuz, although that claim has not been independently confirmed. On Wall Street, the S&P 500 rose 1.17 per cent and the Nasdaq gained 1.48 per cent, led by technology shares. US homebuilders reported their lowest confidence in 15 years.",
+   "source": "Profile News",
+   "url": "https://profilenews.com/en/daily-report-december-16-2026",
    "gloss": {
-    "close": "to finish trading for the day",
-    "weigh on": "to have a negative effect on something",
-    "energy stocks": "shares in oil, gas and power companies",
-    "forecast": "a statement about what is expected to happen",
-    "revenue": "the money a company earns from sales",
-    "drop": "to fall in value or amount"
+    "crude": "oil in its natural state, before it is refined",
+    "settle": "to finish a day of trading at a certain price",
+    "tanker": "a large ship that carries oil",
+    "confirm": "to show that something is true",
+    "confidence": "a feeling that things will go well"
    }
   },
   {
-   "id": "n2026-12-16-8",
-   "cat": "Travel",
-   "title": "Thailand approves entry fee for tourists",
-   "text": "Thailand's cabinet has approved a flat fee of 450 baht, about HK$110, for foreign tourists. The fee applies to people arriving by air, land or sea. It includes 30-day multiple-entry validity and travel insurance. The rule takes effect 180 days after it appears in the Royal Gazette. Air arrivals will pay first, and land and sea arrivals will follow one year later.",
-   "source": "The Standard (Hong Kong)",
-   "url": "https://www.thestandard.com.hk/news/article/351508/Morning-Recap-December-16-2026",
-   "gloss": {
-    "flat fee": "one fixed price that is the same for everyone",
-    "cabinet": "the group of senior ministers who run a government",
-    "take effect": "to start to be official or to apply",
-    "arrival": "a person who comes to a place",
-    "insurance": "an agreement to be paid money if something bad happens",
-    "validity": "the length of time something can be legally used"
-   }
-  },
-  {
-   "id": "n2026-12-16-9",
+   "id": "n2026-12-17-9",
    "cat": "Games",
-   "title": "GTA VI wins PlayStation Players' Choice",
-   "text": "Sony has confirmed that Grand Theft Auto VI won PlayStation Blog's Players' Choice vote for November. The game launched on 19 November on PS5 and Xbox Series X and S. PlayStation Blog also ranked it first for PS5 downloads in November. GTA VI has nine nominations in PlayStation Blog's Game of the Year vote and eight in The Game Awards. Sony did not publish vote totals, and Rockstar has not announced a PC version.",
-   "source": "stupidDOPE",
-   "url": "https://stupiddope.com/2026/12/gta-vi-wins-playstation-players-choice-for-november-2026-1-day-before-the-game-awards/",
+   "title": "GTA VI wins big at The Game Awards",
+   "text": "Grand Theft Auto VI won Game of the Year at The Game Awards 2026 on 10 December. It took eight awards from nine nominations, losing only Best Art Direction. The game, which Rockstar released on 19 November for PS5 and Xbox Series X and S, has also appeared in 11 of 17 categories on the BAFTA Games Awards longlist. The final BAFTA nominations are due on 11 March, and the ceremony is on 14 April in London.",
+   "source": "Quartz",
+   "url": "https://qz.com/gta-6s-road-from-first-trailer-to-11-bafta-longlist-categories",
    "gloss": {
-    "nomination": "an official suggestion that someone or something could win a prize",
-    "launch": "to release a product to the public",
-    "vote": "a choice made by a group of people, often counted to find a winner",
-    "totals": "the full numbers added together",
-    "confirm": "to say that something is definitely true",
-    "jury": "a group of experts who judge a competition"
+    "nomination": "the act of officially suggesting someone or something for a prize",
+    "longlist": "a long list of candidates that will later be cut to a shorter list",
+    "category": "a group of things of the same type",
+    "ceremony": "a formal public event",
+    "take": "to win a prize or award"
    }
   },
   {
-   "id": "n2026-12-16-10",
-   "cat": "World",
-   "title": "UN: nearly 300 killed in Haiti anti-gang raid",
-   "text": "The UN human rights office says 297 people died and 150 were injured in Carrefour, Haiti, between 2 and 10 December. The figures do not separate civilians, gang members and security staff, and the real toll could be higher. Haitian police carried out the operation with Salvadoran troops and private contractors. More than 16,000 people have been displaced. UN rights chief Volker Türk has called for an investigation.",
-   "source": "The Haitian Times",
-   "url": "https://haitiantimes.com/2026/12/15/un-reports-nearly-300-killed-anti-gang-operation-in-haiti-carrefour/",
+   "id": "n2026-12-17-10",
+   "cat": "Business",
+   "title": "Woolworths online services stay down into 2027",
+   "text": "Woolworths says its online services will not return before 2027 after a cyberattack. The retailer operates in Australia and New Zealand, according to the report. Its stores remain open, so customers can still shop in person. The company said that credit card data was not accessed during the attack. The return of its online shopping is therefore still weeks away at the very least.",
+   "source": "Profile News",
+   "url": "https://profilenews.com/en/daily-report-december-16-2026",
    "gloss": {
-    "toll": "the number of people killed or hurt in an event",
-    "displace": "to force people to leave their homes",
-    "contractor": "a person or company hired to do a job",
-    "anti-gang": "aimed at stopping criminal groups",
-    "investigation": "an official effort to find out what happened",
-    "injured": "hurt in an accident or attack"
+    "cyberattack": "an attempt to damage or break into computer systems",
+    "retailer": "a business that sells goods to the public",
+    "access": "to get into a computer system or find information",
+    "remain": "to stay in the same state",
+    "exact": "completely correct and clear"
    }
   }
  ]
