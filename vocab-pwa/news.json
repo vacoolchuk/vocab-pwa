@@ -1,155 +1,155 @@
 {
- "date": "2026-12-17",
- "intro": "Ten stories from the last day, rewritten in plain British English. Tap any word you don't know.",
+ "date": "2026-12-18",
+ "intro": "Ten stories from the last few days, rewritten in plain British English. Tap any word you don't know.",
  "items": [
   {
-   "id": "n2026-12-17-1",
+   "id": "n2026-12-18-1",
    "cat": "World",
-   "title": "Russia and Ukraine swap 500 prisoners each",
-   "text": "Russia and Ukraine have each freed 500 prisoners of war in an exchange that lasted several days. Mediators from the United States and the United Arab Emirates helped to arrange the deal. It is expected to be the largest swap since the war began. President Vladimir Putin has said he is open to peace under certain conditions. Ukrainian President Volodymyr Zelensky has said he would step down if Russia ends the war.",
-   "source": "Havana Times",
-   "url": "https://havanatimes.org/news/international-news-briefs-for-wednesday-december-16-2026/",
+   "title": "EU and India sign a major trade deal",
+   "text": "The European Union and India have signed a free trade agreement in Brussels, ending nearly two decades of talks. The European Commission says EU exports to India could rise by 54% by 2037. It also expects about $4.3 billion a year in savings on tariffs. India's tariff on wine would fall from 140% to no more than 30%. The deal still needs the approval of the European Parliament before it can take effect.",
+   "source": "The Wall Street Journal",
+   "url": "https://www.wsj.com/world/europe/eu-india-sign-mother-of-all-deals-to-boost-trade-f3f5fda5",
    "gloss": {
-    "prisoner of war": "a soldier who is captured and held by the enemy",
-    "exchange": "an arrangement in which each side gives something to the other",
-    "mediate": "to help two sides to reach an agreement",
-    "swap": "an exchange of one thing for another",
-    "step down": "to leave an important job or position"
+    "free trade agreement": "a deal between countries to buy and sell goods with few or no taxes",
+    "tariff": "a tax on goods that come into a country",
+    "export": "a product that is sold to another country",
+    "take effect": "to start to be in force or to begin to work",
+    "talks": "formal discussions to reach an agreement"
    }
   },
   {
-   "id": "n2026-12-17-2",
+   "id": "n2026-12-18-2",
    "cat": "World",
-   "title": "North Korea fires ballistic missile towards the sea",
-   "text": "South Korea's military said North Korea fired a ballistic missile towards the sea on Wednesday. It also detected several launches from a site in the north-west of the country. The day before, North Korea promised to strengthen its nuclear forces in response to what it called threats led by the United States. South Korea's military made the announcement.",
-   "source": "Morning Star",
-   "url": "https://morningstaronline.co.uk/article/world-brief-79",
+   "title": "UN fails to agree on next secretary-general",
+   "text": "The UN Security Council has failed to break a deadlock over who should lead the organisation next. In an indicative vote, Rebeca Grynspan received 10 votes with two discouragements. Lana Nusseibeh received 8 votes with one discouragement. A candidate needs at least nine votes and no veto from a permanent member. Antonio Guterres leaves office on 31 December, so an interim appointment is possible.",
+   "source": "Arab News",
+   "url": "https://www.arabnews.com/world/departing-un-chief-guterres-blames-big-powers-for-war-ridden-world-3016753",
    "gloss": {
-    "ballistic missile": "a missile that is fired high into the air and then falls onto its target",
-    "detect": "to notice or find something that is not easy to see",
-    "launch": "the firing of a missile or rocket into the air",
-    "strengthen": "to make something stronger",
-    "nuclear forces": "a country's military units and weapons that use nuclear power"
+    "deadlock": "a situation in which no side can make progress",
+    "indicative vote": "an unofficial vote that shows how much support each person has",
+    "veto": "the right to stop a decision by voting against it",
+    "permanent member": "one of the five countries that always have a seat on the UN Security Council",
+    "interim": "temporary, until a permanent solution is found"
    }
   },
   {
-   "id": "n2026-12-17-3",
-   "cat": "World",
-   "title": "UN Security Council may vote on UNIFIL withdrawal",
-   "text": "France has circulated a revised draft resolution on the final stages of the UN mission in Lebanon, known as UNIFIL. The Security Council could vote on it on Thursday. The current mandate of the mission ends on 31 December. The United States and Israel oppose extending it, and no replacement force has been approved. Profile News also reported artillery shelling at 10 locations and explosions at four sites in southern Lebanon on Wednesday.",
-   "source": "Profile News",
-   "url": "https://profilenews.com/en/daily-report-december-16-2026",
-   "gloss": {
-    "draft resolution": "a first written version of a formal decision that is voted on",
-    "circulate": "to send something around to a group of people",
-    "mandate": "official permission and authority to do a job",
-    "oppose": "to disagree with something and try to stop it",
-    "withdrawal": "the act of leaving a place and taking people away"
-   }
-  },
-  {
-   "id": "n2026-12-17-4",
+   "id": "n2026-12-18-3",
    "cat": "UK",
-   "title": "Burnham to launch a 10-year plan for Britain",
-   "text": "Prime Minister Andy Burnham will set out a 10-year plan called Hope for Britain on Thursday. He says it will make the country fairer, more secure and more hopeful. The plan aims to rebuild industry, improve care for older people and give more power to local communities. It will also look at closer ties with the European Union, including several options but no firm choice. Burnham has admitted that the room for manoeuvre is not what it once was.",
-   "source": "ITV News",
-   "url": "https://www.itv.com/news/2026-12-16/prime-minister-andy-burnham-announces-a-10-year-plan-for-britain",
+   "title": "Burnham plans an elected senate for the UK",
+   "text": "Burnham has announced a plan to replace the House of Lords with an elected senate. The House of Lords is the unelected upper chamber of the UK Parliament. Its members are mostly appointed rather than chosen by voters. The announcement was reported on Thursday by Al Jazeera. No details of a timetable were given in the report.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate",
    "gloss": {
-    "set out": "to explain something clearly and in detail",
-    "care": "help and support for people who cannot look after themselves",
-    "local communities": "groups of people who live in the same area",
-    "closer ties": "a stronger and more friendly relationship",
-    "room for manoeuvre": "freedom to choose what to do"
+    "upper chamber": "the second house of a parliament, which checks laws made by the first",
+    "unelected": "not chosen by voters in an election",
+    "senate": "a group of people who make laws, often chosen by voters",
+    "replace": "to take the place of something else",
+    "appoint": "to choose someone for a job or position"
    }
   },
   {
-   "id": "n2026-12-17-5",
+   "id": "n2026-12-18-4",
+   "cat": "Football",
+   "title": "Mateta scores twice as Palace beat Man United",
+   "text": "Crystal Palace have beaten Manchester United 2-1 in the Premier League, and Jean-Philippe Mateta scored both goals. United now play Arsenal in their next league match. Harry Maguire's shot choices drew criticism after the defeat. Mateta's contract with Palace ends next June, and the club have not agreed an extension with him. United also have a busy January ahead, because the transfer window opens on 28 December.",
+   "source": "World Soccer Talk",
+   "url": "https://worldsoccertalk.com/news/manchester-united-news-and-rumors-today-december-17-2026/",
+   "gloss": {
+    "extension": "an agreement to make a contract longer",
+    "transfer window": "the period when clubs are allowed to buy and sell players",
+    "draw criticism": "to be criticised by people",
+    "defeat": "a loss in a game or match",
+    "contract": "a legal agreement, for example between a player and a club"
+   }
+  },
+  {
+   "id": "n2026-12-18-5",
+   "cat": "Football",
+   "title": "Man United linked with Simakan and Mateta",
+   "text": "Manchester United are reported to be looking at defender Mohamed Simakan of Al Nassr. Sky Sports says the club have made first contact about a loan with an option to buy, worth around £45 million. A source close to Al Nassr told Arriyadiyah that no contact had been made. Palace say striker Jean-Philippe Mateta is not for sale, even though United and Juventus are reportedly interested. His contract expires next June, and he has refused to sign a new one.",
+   "source": "World Soccer Talk",
+   "url": "https://worldsoccertalk.com/news/manchester-united-news-and-rumors-today-december-17-2026/",
+   "gloss": {
+    "loan": "a deal in which a player plays for another club for a time",
+    "option to buy": "the right to make a loan permanent by paying a fee",
+    "made contact": "spoken to someone for the first time about a deal",
+    "expire": "to come to an end",
+    "refuse": "to say no to something"
+   }
+  },
+  {
+   "id": "n2026-12-18-6",
    "cat": "Tech",
-   "title": "Burnham warns a dangerous AI incident could be weeks away",
-   "text": "Prime Minister Andy Burnham has warned that a dangerous incident involving artificial intelligence could be months, possibly weeks, away. He spoke after a 90-minute meeting in Miami with industry leaders, including Sam Altman of OpenAI and Tim Cook of Apple. Burnham said humans must be in control and that breaches should be reported quickly. He wants Britain to use its G20 presidency to push for agreement on trusted AI.",
-   "source": "The Irish News (PA)",
-   "url": "https://www.irishnews.com/news/uk/burnham-warns-dangerous-ai-incident-could-be-weeks-away-GGK54V53OZN4JAXYHMAJWF6X2Q/",
+   "title": "Google lets schools switch off its AI search",
+   "text": "Google has agreed to pay $1 billion to settle claims from the US Federal Trade Commission. The regulator said the company gave AI tools, including Gemini, to children under 13 without proper parental consent. As part of the settlement, schools will be able to turn off AI Overviews and AI Mode in Google Search for students. Google will roll out the change over the coming months. Earlier, the company had said schools that rejected AI would lose student access altogether.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
    "gloss": {
-    "incident": "something that happens, especially something bad",
-    "breach": "a failure to follow a rule or agreement",
-    "artificial intelligence": "computer systems that can do tasks that usually need human thinking",
-    "presidency": "the period when a country leads an international group",
-    "push for": "to try hard to make something happen"
+    "settle": "to end a legal dispute by agreeing on a solution",
+    "regulator": "an official body that checks that companies follow the rules",
+    "consent": "permission to do something",
+    "turn off": "to stop a feature or machine from working",
+    "roll out": "to make something available gradually"
    }
   },
   {
-   "id": "n2026-12-17-6",
-   "cat": "Health",
-   "title": "US approves Galleri blood test for cancer screening",
-   "text": "The US Food and Drug Administration has approved Galleri, a blood test that screens for several types of cancer. Cedars-Sinai reported the news on Wednesday. The test is for adults aged 50 and over who are not already being checked for suspected cancer. The announcement came on 16 December in a release from the hospital, Cedars-Sinai, in the United States. Doctors use screening tests to look for disease in people who have no symptoms.",
-   "source": "Newswise (Cedars-Sinai)",
-   "url": "https://www.newswise.com/articles/online-age-checks-create-a-pointless-privacy-risk/?sc=top",
+   "id": "n2026-12-18-7",
+   "cat": "Science",
+   "title": "Scientists warn of mass coral bleaching",
+   "text": "A new forecast warns that a mass coral bleaching event is likely between December 2026 and May 2027. The report says 77% of reefs in the Indian Ocean, the Great Barrier Reef and the Coral Triangle face severe risk. Researchers expect catastrophic bleaching, affecting more than half of the corals, in many parts of the Great Barrier Reef. Climate change is the main cause, although El Niño may make it worse. The findings have not yet been published in a scientific journal.",
+   "source": "Carbon Brief",
+   "url": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months",
    "gloss": {
-    "approve": "to officially say that something is good enough to be used",
-    "screen for": "to test people for a disease before they show signs of it",
-    "suspected": "thought to be possible but not yet proved",
-    "detection": "the act of finding something that is hidden",
-    "aim to": "to have a particular purpose"
+    "coral bleaching": "when corals lose their colour because the water is too warm",
+    "reef": "a line of rock, sand or coral near the surface of the sea",
+    "catastrophic": "causing very great damage",
+    "El Niño": "a natural warming of the Pacific Ocean that changes weather around the world",
+    "peer reviewed": "checked by other experts before being published"
    }
   },
   {
-   "id": "n2026-12-17-7",
-   "cat": "Culture",
-   "title": "Oscars shortlists: Filipiñana makes history",
-   "text": "The Oscars shortlist for Documentary Feature now has 15 films. The Philippine film Filipiñana has become the first from the Philippines to reach the International Feature shortlist. These lists show which films remain in the race before the final nominations are announced later this winter. The nominations will be revealed on 21 January. Several of the documentary titles are linked to the news programme Democracy Now.",
-   "source": "Havana Times (Democracy Now)",
-   "url": "https://havanatimes.org/news/international-news-briefs-for-wednesday-december-16-2026/",
-   "gloss": {
-    "shortlist": "a short list of the best people or things chosen from a longer list",
-    "feature": "a full-length film",
-    "nomination": "the act of officially suggesting someone or something for a prize",
-    "reveal": "to make something known",
-    "remain in the race": "to still have a chance to win"
-   }
-  },
-  {
-   "id": "n2026-12-17-8",
+   "id": "n2026-12-18-8",
    "cat": "Business",
-   "title": "Oil jumps as Wall Street rises",
-   "text": "Brent crude settled at $86.18 a barrel on Wednesday, up 3.62 per cent, while US crude rose 2.97 per cent to $78.34. Iran's navy claimed that four oil tankers were on fire in the Strait of Hormuz, although that claim has not been independently confirmed. On Wall Street, the S&P 500 rose 1.17 per cent and the Nasdaq gained 1.48 per cent, led by technology shares. US homebuilders reported their lowest confidence in 15 years.",
-   "source": "Profile News",
-   "url": "https://profilenews.com/en/daily-report-december-16-2026",
+   "title": "Bank of England holds rates at 4%",
+   "text": "The Bank of England has narrowly voted to keep interest rates at 4%, according to Investing.com, but it has hinted at a rise in February. The bank raised rates to 4% in November. UK inflation was 3.6% in October, well above the 2% target. Many economists had expected the bank to hold rates or to raise them by a quarter of a percentage point. Higher rates make borrowing more expensive for households and businesses.",
+   "source": "Investing.com",
+   "url": "https://www.investing.com/news/economy-news/bank-of-england-narrowly-votes-to-leave-interest-rates-unchanged-5092308",
    "gloss": {
-    "crude": "oil in its natural state, before it is refined",
-    "settle": "to finish a day of trading at a certain price",
-    "tanker": "a large ship that carries oil",
-    "confirm": "to show that something is true",
-    "confidence": "a feeling that things will go well"
+    "interest rate": "the cost of borrowing money, shown as a percentage",
+    "inflation": "a general rise in prices over time",
+    "narrowly": "by a very small amount",
+    "hint at": "to suggest something without saying it directly",
+    "borrowing": "taking money that you must pay back later"
    }
   },
   {
-   "id": "n2026-12-17-9",
+   "id": "n2026-12-18-9",
+   "cat": "World",
+   "title": "French court clears Le Pen appeal to go ahead",
+   "text": "France's top court has rejected Marine Le Pen's constitutional challenges, so her appeal against her embezzlement conviction will go ahead. The hearing is set for 4 March. A decision is expected about a month later. That would be before the first round of the presidential election on 18 April. The ruling will decide whether she can stand as a candidate in the election.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge",
+   "gloss": {
+    "embezzlement": "stealing money that you were trusted to look after",
+    "appeal": "a request for a higher court to change a decision",
+    "conviction": "an official decision that someone is guilty of a crime",
+    "constitutional challenge": "a legal argument that a law or decision breaks a country's basic rules",
+    "stand as a candidate": "to take part in an election as someone people can vote for"
+   }
+  },
+  {
+   "id": "n2026-12-18-10",
    "cat": "Games",
-   "title": "GTA VI wins big at The Game Awards",
-   "text": "Grand Theft Auto VI won Game of the Year at The Game Awards 2026 on 10 December. It took eight awards from nine nominations, losing only Best Art Direction. The game, which Rockstar released on 19 November for PS5 and Xbox Series X and S, has also appeared in 11 of 17 categories on the BAFTA Games Awards longlist. The final BAFTA nominations are due on 11 March, and the ceremony is on 14 April in London.",
-   "source": "Quartz",
-   "url": "https://qz.com/gta-6s-road-from-first-trailer-to-11-bafta-longlist-categories",
+   "title": "GTA 6 wins Game of the Year at The Game Awards",
+   "text": "Rockstar's Grand Theft Auto VI won Game of the Year at The Game Awards on 10 December. Host Geoff Keighley also showed new footage of The Witcher IV, with Lady Gaga and Travis Fimmel among the cast. FromSoftware revealed Armored Core: Prisoner's Vigil, with online co-op and cross-platform play. A full BioShock remake was announced for 2028. Capcom showed a Resident Evil: Code Veronica remake trailer.",
+   "source": "Android Headlines",
+   "url": "https://www.androidheadlines.com/2026/12/the-game-awards-2026-had-some-big-reveals-but-armored-core-stole-the-show.html",
    "gloss": {
-    "nomination": "the act of officially suggesting someone or something for a prize",
-    "longlist": "a long list of candidates that will later be cut to a shorter list",
-    "category": "a group of things of the same type",
-    "ceremony": "a formal public event",
-    "take": "to win a prize or award"
-   }
-  },
-  {
-   "id": "n2026-12-17-10",
-   "cat": "Business",
-   "title": "Woolworths online services stay down into 2027",
-   "text": "Woolworths says its online services will not return before 2027 after a cyberattack. The retailer operates in Australia and New Zealand, according to the report. Its stores remain open, so customers can still shop in person. The company said that credit card data was not accessed during the attack. The return of its online shopping is therefore still weeks away at the very least, and the company has not named a firm date.",
-   "source": "Profile News",
-   "url": "https://profilenews.com/en/daily-report-december-16-2026",
-   "gloss": {
-    "cyberattack": "an attempt to damage or break into computer systems",
-    "retailer": "a business that sells goods to the public",
-    "access": "to get into a computer system or find information",
-    "remain": "to stay in the same state",
-    "exact": "completely correct and clear"
+    "remake": "a new version of an older game",
+    "footage": "video that has been recorded",
+    "cast": "the actors or voice actors in a film or game",
+    "co-op": "short for cooperative, when players work together",
+    "cross-platform play": "playing with people who use different consoles or devices"
    }
   }
  ]
