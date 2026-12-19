@@ -1,155 +1,155 @@
 {
- "date": "2026-12-18",
- "intro": "Ten stories from the last few days, rewritten in plain British English. Tap any word you don't know.",
+ "date": "2026-12-19",
+ "intro": "Ten stories from the last day or two, rewritten in plain British English. Tap any word you don't know.",
  "items": [
   {
-   "id": "n2026-12-18-1",
+   "id": "n2026-12-19-1",
    "cat": "World",
-   "title": "EU and India sign a major trade deal",
-   "text": "The European Union and India have signed a free trade agreement in Brussels, ending nearly two decades of talks. The European Commission says EU exports to India could rise by 54% by 2037. It also expects about $4.3 billion a year in savings on tariffs. India's tariff on wine would fall from 140% to no more than 30%. The deal still needs the approval of the European Parliament before it can take effect.",
-   "source": "The Wall Street Journal",
-   "url": "https://www.wsj.com/world/europe/eu-india-sign-mother-of-all-deals-to-boost-trade-f3f5fda5",
+   "title": "Mangione sentenced to 35 years in prison",
+   "text": "A US judge has sentenced Luigi Mangione to 35 years and five months in prison for the 2024 stalking and killing of UnitedHealthcare chief executive Brian Thompson. Mangione pleaded guilty in August. Prosecutors had asked for a life sentence, while his lawyers had asked for 25 years. He will also face five years of supervised release and must receive mental health treatment. Thompson's family has said it hopes a separate state trial will end in a life sentence.",
+   "source": "GlobeTV",
+   "url": "https://globetv.app/news/world-news-24-hours-december-19-2026",
    "gloss": {
-    "free trade agreement": "a deal between countries to buy and sell goods with few or no taxes",
-    "tariff": "a tax on goods that come into a country",
-    "export": "a product that is sold to another country",
-    "take effect": "to start to be in force or to begin to work",
-    "talks": "formal discussions to reach an agreement"
+    "sentence": "a punishment given by a court, such as time in prison",
+    "plead guilty": "to say officially in court that you did the crime",
+    "prosecutor": "a lawyer who argues that someone is guilty of a crime",
+    "supervised release": "a period after prison when a person must follow rules and report to officials",
+    "stalking": "following or watching someone in a way that frightens them"
    }
   },
   {
-   "id": "n2026-12-18-2",
+   "id": "n2026-12-19-2",
    "cat": "World",
-   "title": "UN fails to agree on next secretary-general",
-   "text": "The UN Security Council has failed to break a deadlock over who should lead the organisation next. In an indicative vote, Rebeca Grynspan received 10 votes with two discouragements. Lana Nusseibeh received 8 votes with one discouragement. A candidate needs at least nine votes and no veto from a permanent member. Antonio Guterres leaves office on 31 December, so an interim appointment is possible.",
-   "source": "Arab News",
-   "url": "https://www.arabnews.com/world/departing-un-chief-guterres-blames-big-powers-for-war-ridden-world-3016753",
+   "title": "Congress overrides Trump veto on Epstein files",
+   "text": "The US Congress has overridden President Donald Trump's veto of a bill about the release of files linked to Jeffrey Epstein. The House voted 415 to 5 and the Senate voted 98 to 1. Trump had argued that the bill could put the privacy of victims at risk. Survivors have also filed lawsuits asking for the files to be published in a searchable format by 24 December.",
+   "source": "GlobeTV",
+   "url": "https://globetv.app/news/world-news-24-hours-december-19-2026",
    "gloss": {
-    "deadlock": "a situation in which no side can make progress",
-    "indicative vote": "an unofficial vote that shows how much support each person has",
-    "veto": "the right to stop a decision by voting against it",
-    "permanent member": "one of the five countries that always have a seat on the UN Security Council",
-    "interim": "temporary, until a permanent solution is found"
+    "override": "to use a vote to cancel a decision made by someone with more power",
+    "veto": "the right to officially refuse to approve a law",
+    "bill": "a proposed law that is being discussed",
+    "survivor": "a person who has lived through a terrible event",
+    "lawsuit": "a case brought to a court by a person or group"
    }
   },
   {
-   "id": "n2026-12-18-3",
+   "id": "n2026-12-19-3",
+   "cat": "World",
+   "title": "Ukraine strikes Kerch bridge, ships hit in Black Sea",
+   "text": "Ukraine struck the Kerch rail bridge overnight, which briefly stopped trains, according to reports. Russia's transport ministry said services had resumed and that there was no critical damage. Kyiv has not said it was responsible. Separately, drones hit three merchant ships off Romania's Black Sea coast. A Panama-flagged tanker caught fire, its captain is missing and 14 crew members were rescued.",
+   "source": "GlobeTV",
+   "url": "https://globetv.app/news/world-news-24-hours-december-19-2026",
+   "gloss": {
+    "strike": "a military attack, usually from the air",
+    "merchant ship": "a ship that carries goods or passengers for business",
+    "crew": "all the people who work on a ship",
+    "claim responsibility": "to say officially that you did something",
+    "off the coast": "in the sea not far from the land"
+   }
+  },
+  {
+   "id": "n2026-12-19-4",
    "cat": "UK",
-   "title": "Burnham plans an elected senate for the UK",
-   "text": "Burnham has announced a plan to replace the House of Lords with an elected senate. The House of Lords is the unelected upper chamber of the UK Parliament. Its members are mostly appointed rather than chosen by voters. The announcement was reported on Thursday by Al Jazeera. No details of a timetable were given in the report.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate",
+   "title": "Burnham plans to replace the House of Lords",
+   "text": "Prime Minister Andy Burnham has proposed abolishing the House of Lords and replacing it with a senate of the nations and regions. He said he would pass the law before the next election and that the new chamber would be indirectly elected. Buckingham Palace said it was discussing the practicalities with the government. Lord Forsyth, the Lord Speaker, warned of \"dangerously flawed legislation\", while Lord True called the plan \"constitutional vandalism\".",
+   "source": "ITV News",
+   "url": "https://www.itv.com/news/2026-12-17/lords-abolition-plan-draws-rare-palace-intervention",
    "gloss": {
-    "upper chamber": "the second house of a parliament, which checks laws made by the first",
-    "unelected": "not chosen by voters in an election",
-    "senate": "a group of people who make laws, often chosen by voters",
-    "replace": "to take the place of something else",
-    "appoint": "to choose someone for a job or position"
+    "abolish": "to officially end a system or institution",
+    "legislation": "laws, or the process of making them",
+    "indirectly elected": "chosen by other representatives, not directly by voters",
+    "mandate": "the right to act that comes from winning an election",
+    "upper chamber": "the second house of a parliament, such as the Lords"
    }
   },
   {
-   "id": "n2026-12-18-4",
+   "id": "n2026-12-19-5",
    "cat": "Football",
-   "title": "Mateta scores twice as Palace beat Man United",
-   "text": "Crystal Palace have beaten Manchester United 2-1 in the Premier League, and Jean-Philippe Mateta scored both goals. United now play Arsenal in their next league match. Harry Maguire's shot choices drew criticism after the defeat. Mateta's contract with Palace ends next June, and the club have not agreed an extension with him. United also have a busy January ahead, because the transfer window opens on 28 December.",
-   "source": "World Soccer Talk",
-   "url": "https://worldsoccertalk.com/news/manchester-united-news-and-rumors-today-december-17-2026/",
+   "title": "Liverpool host Tottenham at Anfield",
+   "text": "Liverpool play Tottenham at Anfield on Saturday at 5.30pm. Liverpool are fourth with 26 points, while Spurs are 12th with 20. Liverpool have not won in their last two league games, losing 3-0 at Chelsea and drawing 0-0 with Leeds. Tottenham have gone three league games without a win, most recently losing 2-0 at Hull City. Virgil van Dijk is a doubt for the hosts with a knee problem.",
+   "source": "Squawka",
+   "url": "https://www.squawka.com/en/news/liverpool-vs-tottenham-team-news-predicted-lineups-19-12-26/",
    "gloss": {
-    "extension": "an agreement to make a contract longer",
-    "transfer window": "the period when clubs are allowed to buy and sell players",
-    "draw criticism": "to be criticised by people",
-    "defeat": "a loss in a game or match",
-    "contract": "a legal agreement, for example between a player and a club"
+    "host": "to be the team that plays at its own ground",
+    "doubt": "a player who may not be fit enough to play",
+    "draw": "a game that ends with the same score for both teams",
+    "lose at": "to be beaten when playing at the other team's ground",
+    "unbeaten run": "a series of games without a defeat"
    }
   },
   {
-   "id": "n2026-12-18-5",
-   "cat": "Football",
-   "title": "Man United linked with Simakan and Mateta",
-   "text": "Manchester United are reported to be looking at defender Mohamed Simakan of Al Nassr. Sky Sports says the club have made first contact about a loan with an option to buy, worth around £45 million. A source close to Al Nassr told Arriyadiyah that no contact had been made. Palace say striker Jean-Philippe Mateta is not for sale, even though United and Juventus are reportedly interested. His contract expires next June, and he has refused to sign a new one.",
-   "source": "World Soccer Talk",
-   "url": "https://worldsoccertalk.com/news/manchester-united-news-and-rumors-today-december-17-2026/",
-   "gloss": {
-    "loan": "a deal in which a player plays for another club for a time",
-    "option to buy": "the right to make a loan permanent by paying a fee",
-    "made contact": "spoken to someone for the first time about a deal",
-    "expire": "to come to an end",
-    "refuse": "to say no to something"
-   }
-  },
-  {
-   "id": "n2026-12-18-6",
+   "id": "n2026-12-19-6",
    "cat": "Tech",
-   "title": "Google lets schools switch off its AI search",
-   "text": "Google has agreed to pay $1 billion to settle claims from the US Federal Trade Commission. The regulator said the company gave AI tools, including Gemini, to children under 13 without proper parental consent. As part of the settlement, schools will be able to turn off AI Overviews and AI Mode in Google Search for students. Google will roll out the change over the coming months. Earlier, the company had said schools that rejected AI would lose student access altogether.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
-   "gloss": {
-    "settle": "to end a legal dispute by agreeing on a solution",
-    "regulator": "an official body that checks that companies follow the rules",
-    "consent": "permission to do something",
-    "turn off": "to stop a feature or machine from working",
-    "roll out": "to make something available gradually"
-   }
-  },
-  {
-   "id": "n2026-12-18-7",
-   "cat": "Science",
-   "title": "Scientists warn of mass coral bleaching",
-   "text": "A new forecast warns that a mass coral bleaching event is likely between December 2026 and May 2027. The report says 77% of reefs in the Indian Ocean, the Great Barrier Reef and the Coral Triangle face severe risk. Researchers expect catastrophic bleaching, affecting more than half of the corals, in many parts of the Great Barrier Reef. Climate change is the main cause, although El Niño may make it worse. The findings have not yet been published in a scientific journal.",
-   "source": "Carbon Brief",
-   "url": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months",
-   "gloss": {
-    "coral bleaching": "when corals lose their colour because the water is too warm",
-    "reef": "a line of rock, sand or coral near the surface of the sea",
-    "catastrophic": "causing very great damage",
-    "El Niño": "a natural warming of the Pacific Ocean that changes weather around the world",
-    "peer reviewed": "checked by other experts before being published"
-   }
-  },
-  {
-   "id": "n2026-12-18-8",
-   "cat": "Business",
-   "title": "Bank of England holds rates at 4%",
-   "text": "The Bank of England has narrowly voted to keep interest rates at 4%, according to Investing.com, but it has hinted at a rise in February. The bank raised rates to 4% in November. UK inflation was 3.6% in October, well above the 2% target. Many economists had expected the bank to hold rates or to raise them by a quarter of a percentage point. Higher rates make borrowing more expensive for households and businesses.",
-   "source": "Investing.com",
-   "url": "https://www.investing.com/news/economy-news/bank-of-england-narrowly-votes-to-leave-interest-rates-unchanged-5092308",
-   "gloss": {
-    "interest rate": "the cost of borrowing money, shown as a percentage",
-    "inflation": "a general rise in prices over time",
-    "narrowly": "by a very small amount",
-    "hint at": "to suggest something without saying it directly",
-    "borrowing": "taking money that you must pay back later"
-   }
-  },
-  {
-   "id": "n2026-12-18-9",
-   "cat": "World",
-   "title": "French court clears Le Pen appeal to go ahead",
-   "text": "France's top court has rejected Marine Le Pen's constitutional challenges, so her appeal against her embezzlement conviction will go ahead. The hearing is set for 4 March. A decision is expected about a month later. That would be before the first round of the presidential election on 18 April. The ruling will decide whether she can stand as a candidate in the election.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge",
-   "gloss": {
-    "embezzlement": "stealing money that you were trusted to look after",
-    "appeal": "a request for a higher court to change a decision",
-    "conviction": "an official decision that someone is guilty of a crime",
-    "constitutional challenge": "a legal argument that a law or decision breaks a country's basic rules",
-    "stand as a candidate": "to take part in an election as someone people can vote for"
-   }
-  },
-  {
-   "id": "n2026-12-18-10",
-   "cat": "Games",
-   "title": "GTA 6 wins Game of the Year at The Game Awards",
-   "text": "Rockstar's Grand Theft Auto VI won Game of the Year at The Game Awards on 10 December. Host Geoff Keighley also showed new footage of The Witcher IV, with Lady Gaga and Travis Fimmel among the cast. FromSoftware revealed Armored Core: Prisoner's Vigil, with online co-op and cross-platform play. A full BioShock remake was announced for 2028. Capcom showed a Resident Evil: Code Veronica remake trailer.",
+   "title": "Meta brings its Muse AI agent to Messenger",
+   "text": "Meta has said its Muse AI agent is arriving in Messenger chats on Facebook and in the standalone Messenger app. Muse already works in WhatsApp, Instagram messages and Apple CarPlay. More than 10 million people use it, and online shopping is its most popular feature. Meta says Muse asks for approval before it sends emails or buys anything, and that private messages are not used to train its AI. Mark Zuckerberg told investors that Meta wants to reach over a billion users.",
    "source": "Android Headlines",
-   "url": "https://www.androidheadlines.com/2026/12/the-game-awards-2026-had-some-big-reveals-but-armored-core-stole-the-show.html",
+   "url": "https://www.androidheadlines.com/2026/12/meta-muse-ai-agent-facebook-messenger-chats.html",
    "gloss": {
-    "remake": "a new version of an older game",
-    "footage": "video that has been recorded",
-    "cast": "the actors or voice actors in a film or game",
-    "co-op": "short for cooperative, when players work together",
-    "cross-platform play": "playing with people who use different consoles or devices"
+    "AI agent": "a computer program that can do tasks for you",
+    "roll out": "to make something available to people step by step",
+    "standalone": "able to be used on its own, without other products",
+    "approval": "permission to go ahead",
+    "investor": "a person or company that puts money into a business"
+   }
+  },
+  {
+   "id": "n2026-12-19-7",
+   "cat": "Culture",
+   "title": "First Zelda film trailer due before Christmas",
+   "text": "The first full trailer for the live-action film The Legend of Zelda will be shown during a Nintendo livestream on 22 December. The stream starts at 2pm GMT on YouTube. The film is made by Sony's Columbia Pictures with producer Avi Arad. Benjamin Evan Ainsworth plays Link and Bo Bragason plays Zelda. It is due to open in cinemas on 30 April 2027.",
+   "source": "Push Square",
+   "url": "https://www.pushsquare.com/news/2026/12/sonys-live-action-zelda-movie-to-get-first-trailer-before-xmas",
+   "gloss": {
+    "livestream": "a video broadcast over the internet as it happens",
+    "live-action": "made with real actors, not animation",
+    "trailer": "a short video that advertises a film",
+    "producer": "the person who organises and pays for a film",
+    "be due to": "to be expected to happen at a planned time"
+   }
+  },
+  {
+   "id": "n2026-12-19-8",
+   "cat": "Business",
+   "title": "UK retail sales edge up in November",
+   "text": "UK retail sales volumes rose by 0.3% in November, according to a roundup of the latest figures. Food sales fell by 1.1% over the same period. The figures cover the weeks around Black Friday, one of the busiest shopping periods of the year.",
+   "source": "GlobeTV",
+   "url": "https://globetv.app/news/world-news-24-hours-december-19-2026",
+   "gloss": {
+    "retail sales": "the value or amount of goods sold in shops and online",
+    "volume": "the amount of something, not its price",
+    "edge up": "to rise by a very small amount",
+    "figures": "official numbers or statistics",
+    "roundup": "a short report that gathers the main news together"
+   }
+  },
+  {
+   "id": "n2026-12-19-9",
+   "cat": "Games",
+   "title": "GTA VI wins nine PlayStation Blog awards",
+   "text": "Grand Theft Auto VI has won nine awards in the player-voted PlayStation Blog Game of the Year poll. It took Best PS5 Game, Best Story and Best Use of DualSense, among others. Rockstar Games won Studio of the Year, and GTA Online won Best Ongoing Game. Sony Interactive Entertainment said GTA VI was the biggest launch in PlayStation history. Fans also voted The Witcher 4 the most anticipated game of 2027 and beyond.",
+   "source": "Inven Global",
+   "url": "https://www.invenglobal.com/articles/30225/grand-theft-auto-vi-sweeps-playstation-blog-game-of-the-year-2026-awards-with-nine-platinum-trophies",
+   "gloss": {
+    "player-voted": "chosen by the people who play the games",
+    "poll": "a vote to find out what people think",
+    "launch": "the first time a product is sold to the public",
+    "ongoing": "still continuing, with no end",
+    "anticipated": "looked forward to with excitement"
+   }
+  },
+  {
+   "id": "n2026-12-19-10",
+   "cat": "Games",
+   "title": "Sony boss says PS6 in 2027 looks unlikely",
+   "text": "Sony chief executive Hiroki Totoki has made comments to investors that suggest a PlayStation 6 launch in 2027 is unlikely. Push Square reported his words as \"we don't need to push a generational transition\". Circana data shows that Grand Theft Auto VI is already the best-selling PS5 game in the US. Sony has also released a two-minute trailer that previews its 2027 PS5 lineup.",
+   "source": "Push Square",
+   "url": "https://www.pushsquare.com/news/2026/12/we-dont-need-to-push-a-generational-transition-ps6-in-2027-looking-unlikely-as-sony-ceo-speaks",
+   "gloss": {
+    "generational transition": "the move from one console generation to the next",
+    "chief executive": "the person with the most senior job in a company",
+    "lineup": "the list of products or games on offer",
+    "best-selling": "sold in larger numbers than any other",
+    "preview": "to show something before it is released"
    }
   }
  ]
