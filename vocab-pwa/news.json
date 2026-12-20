@@ -1,155 +1,163 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "intro": "Ten stories from the last day or two, rewritten in plain British English. Tap any word you don't know.",
  "items": [
   {
-   "id": "n2026-12-19-1",
+   "id": "n2026-12-20-1",
    "cat": "World",
-   "title": "Mangione sentenced to 35 years in prison",
-   "text": "A US judge has sentenced Luigi Mangione to 35 years and five months in prison for the 2024 stalking and killing of UnitedHealthcare chief executive Brian Thompson. Mangione pleaded guilty in August. Prosecutors had asked for a life sentence, while his lawyers had asked for 25 years. He will also face five years of supervised release and must receive mental health treatment. Thompson's family has said it hopes a separate state trial will end in a life sentence.",
-   "source": "GlobeTV",
-   "url": "https://globetv.app/news/world-news-24-hours-december-19-2026",
+   "title": "Hungary lifts veto on Ukraine joining the EU",
+   "text": "Hungary has lifted its veto on Ukraine's accession to the European Union, according to Euronews. The decision removes one of the biggest obstacles to opening formal talks with Kyiv. Euronews reports that Moldova may be the bigger winner, because its own application had been held up by the same dispute. Ukraine has been fighting a full-scale Russian invasion since 2022 and has asked to join the bloc for years. Even so, membership could still take a long time, because every candidate country must meet strict rules first.",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/video/2026/12/20/latest-news-bulletin-december-20th-2026-morning",
    "gloss": {
-    "sentence": "a punishment given by a court, such as time in prison",
-    "plead guilty": "to say officially in court that you did the crime",
-    "prosecutor": "a lawyer who argues that someone is guilty of a crime",
-    "supervised release": "a period after prison when a person must follow rules and report to officials",
-    "stalking": "following or watching someone in a way that frightens them"
+    "veto": "the power to officially block a decision",
+    "accession": "the process of joining an organisation",
+    "obstacle": "something that makes progress difficult",
+    "full-scale": "complete and involving all available forces",
+    "bloc": "a group of countries that work together",
+    "candidate country": "a country that has applied to join and is being considered"
    }
   },
   {
-   "id": "n2026-12-19-2",
+   "id": "n2026-12-20-2",
    "cat": "World",
-   "title": "Congress overrides Trump veto on Epstein files",
-   "text": "The US Congress has overridden President Donald Trump's veto of a bill about the release of files linked to Jeffrey Epstein. The House voted 415 to 5 and the Senate voted 98 to 1. Trump had argued that the bill could put the privacy of victims at risk. Survivors have also filed lawsuits asking for the files to be published in a searchable format by 24 December.",
-   "source": "GlobeTV",
-   "url": "https://globetv.app/news/world-news-24-hours-december-19-2026",
+   "title": "Migrant boat disaster off Lampedusa kills 19",
+   "text": "The number of people who died after a migrant boat hit rocks off the Italian island of Lampedusa has risen to 19, Euronews has reported. Lampedusa lies in the Mediterranean Sea, and it is often the first European land that migrants reach after crossing from North Africa. The bulletin did not give details about where the passengers came from. Separately, Portugal has unveiled a National Integration Plan for migrants, which includes medical tests and a voluntary return option.",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/video/2026/12/20/latest-news-bulletin-december-20th-2026-morning",
    "gloss": {
-    "override": "to use a vote to cancel a decision made by someone with more power",
-    "veto": "the right to officially refuse to approve a law",
-    "bill": "a proposed law that is being discussed",
-    "survivor": "a person who has lived through a terrible event",
-    "lawsuit": "a case brought to a court by a person or group"
+    "death toll": "the number of people killed in an event",
+    "migrant": "a person who moves to another country to live or work",
+    "rise to": "to increase and reach a certain number",
+    "unveil": "to show or announce something for the first time",
+    "voluntary return": "going back to your home country by choice",
+    "integration": "the process of becoming part of a society"
    }
   },
   {
-   "id": "n2026-12-19-3",
-   "cat": "World",
-   "title": "Ukraine strikes Kerch bridge, ships hit in Black Sea",
-   "text": "Ukraine struck the Kerch rail bridge overnight, which briefly stopped trains, according to reports. Russia's transport ministry said services had resumed and that there was no critical damage. Kyiv has not said it was responsible. Separately, drones hit three merchant ships off Romania's Black Sea coast. A Panama-flagged tanker caught fire, its captain is missing and 14 crew members were rescued.",
-   "source": "GlobeTV",
-   "url": "https://globetv.app/news/world-news-24-hours-december-19-2026",
-   "gloss": {
-    "strike": "a military attack, usually from the air",
-    "merchant ship": "a ship that carries goods or passengers for business",
-    "crew": "all the people who work on a ship",
-    "claim responsibility": "to say officially that you did something",
-    "off the coast": "in the sea not far from the land"
-   }
-  },
-  {
-   "id": "n2026-12-19-4",
+   "id": "n2026-12-20-3",
    "cat": "UK",
-   "title": "Burnham plans to replace the House of Lords",
-   "text": "Prime Minister Andy Burnham has proposed abolishing the House of Lords and replacing it with a senate of the nations and regions. He said he would pass the law before the next election and that the new chamber would be indirectly elected. Buckingham Palace said it was discussing the practicalities with the government. Lord Forsyth, the Lord Speaker, warned of \"dangerously flawed legislation\", while Lord True called the plan \"constitutional vandalism\".",
-   "source": "ITV News",
-   "url": "https://www.itv.com/news/2026-12-17/lords-abolition-plan-draws-rare-palace-intervention",
+   "title": "PM sets out ten-year plan called Hope for Britain",
+   "text": "The prime minister has set out a ten-year plan called Hope for Britain in a statement to the House of Commons. The government said it would remove VAT from electricity and pay a one-off £100 energy payment to 20 million households next month. It also promised to reinstate a £2 bus fare cap and to create a Great British Railways body next year. Another proposal would replace the House of Lords with a Senate of the Nations and Regions. The statement was published on the government website on 17 December.",
+   "source": "GOV.UK",
+   "url": "https://www.gov.uk/government/news/pm-statement-to-the-house-of-commons-17-december-2026",
    "gloss": {
-    "abolish": "to officially end a system or institution",
-    "legislation": "laws, or the process of making them",
-    "indirectly elected": "chosen by other representatives, not directly by voters",
-    "mandate": "the right to act that comes from winning an election",
-    "upper chamber": "the second house of a parliament, such as the Lords"
+    "VAT": "value added tax, a tax added to the price of goods and services",
+    "one-off": "happening only once",
+    "reinstate": "to bring back something that was removed",
+    "fare cap": "a limit on the price of a ticket",
+    "House of Lords": "the second chamber of the UK Parliament",
+    "set out": "to explain something clearly and in detail"
    }
   },
   {
-   "id": "n2026-12-19-5",
+   "id": "n2026-12-20-4",
    "cat": "Football",
-   "title": "Liverpool host Tottenham at Anfield",
-   "text": "Liverpool play Tottenham at Anfield on Saturday at 5.30pm. Liverpool are fourth with 26 points, while Spurs are 12th with 20. Liverpool have not won in their last two league games, losing 3-0 at Chelsea and drawing 0-0 with Leeds. Tottenham have gone three league games without a win, most recently losing 2-0 at Hull City. Virgil van Dijk is a doubt for the hosts with a knee problem.",
-   "source": "Squawka",
-   "url": "https://www.squawka.com/en/news/liverpool-vs-tottenham-team-news-predicted-lineups-19-12-26/",
+   "title": "Liverpool beat Spurs and City win at home",
+   "text": "Liverpool beat Tottenham 2-1 at Anfield on Saturday in the Premier League. Manchester City also won by the same score, beating Hull at home. Bournemouth and Coventry drew 1-1. The weekend's action continues on Sunday, with four more games, including Arsenal against Manchester United. On Monday, Chelsea will play Aston Villa. Goalscorers and the league table were not included in the report.",
+   "source": "Xinhua",
+   "url": "https://english.news.cn/20261220/1cf49c7555184af187d8768a79eab55a/c.html",
    "gloss": {
-    "host": "to be the team that plays at its own ground",
-    "doubt": "a player who may not be fit enough to play",
-    "draw": "a game that ends with the same score for both teams",
-    "lose at": "to be beaten when playing at the other team's ground",
-    "unbeaten run": "a series of games without a defeat"
+    "draw": "to finish a game with the same score for both teams",
+    "fixture": "a sports match planned for a particular date",
+    "goalscorer": "a player who scores a goal",
+    "league table": "a list showing how teams rank in a competition",
+    "continue": "to go on happening"
    }
   },
   {
-   "id": "n2026-12-19-6",
+   "id": "n2026-12-20-5",
+   "cat": "Football",
+   "title": "Newcastle thrash Brentford and Leeds beat Fulham",
+   "text": "Newcastle won 4-1 away at Brentford in the Premier League on Saturday. Leeds also had a comfortable day, beating Fulham 3-0 at home. Both results came in a full programme of five Saturday matches. Sunday's fixtures include Brighton against Ipswich, Nottingham Forest against Everton, and Sunderland against Crystal Palace. Details of the goals were not available in the report, but the scores show a day of clear wins for the winning sides.",
+   "source": "Xinhua",
+   "url": "https://english.news.cn/20261220/1cf49c7555184af187d8768a79eab55a/c.html",
+   "gloss": {
+    "thrash": "to beat someone very easily",
+    "away": "played at the opponent's ground",
+    "comfortable": "easy, with little danger of losing",
+    "programme": "a planned list of events",
+    "fixture": "a sports match planned for a particular date"
+   }
+  },
+  {
+   "id": "n2026-12-20-6",
    "cat": "Tech",
-   "title": "Meta brings its Muse AI agent to Messenger",
-   "text": "Meta has said its Muse AI agent is arriving in Messenger chats on Facebook and in the standalone Messenger app. Muse already works in WhatsApp, Instagram messages and Apple CarPlay. More than 10 million people use it, and online shopping is its most popular feature. Meta says Muse asks for approval before it sends emails or buys anything, and that private messages are not used to train its AI. Mark Zuckerberg told investors that Meta wants to reach over a billion users.",
-   "source": "Android Headlines",
-   "url": "https://www.androidheadlines.com/2026/12/meta-muse-ai-agent-facebook-messenger-chats.html",
+   "title": "Microsoft speeds up its quantum security plan",
+   "text": "Microsoft has moved its target for post-quantum cryptography in critical products and services from 2029 to the end of 2027. The company said threats made faster by artificial intelligence were the reason. Post-quantum cryptography means security methods designed to protect data from future quantum computers. Microsoft has also joined an alliance run by the Linux Foundation to work on the problem. The news was reported by CyberScoop on 18 December.",
+   "source": "CyberScoop",
+   "url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/",
    "gloss": {
-    "AI agent": "a computer program that can do tasks for you",
-    "roll out": "to make something available to people step by step",
-    "standalone": "able to be used on its own, without other products",
-    "approval": "permission to go ahead",
-    "investor": "a person or company that puts money into a business"
+    "cryptography": "the science of keeping information secret using codes",
+    "quantum computer": "a very powerful type of computer that uses the laws of quantum physics",
+    "speed up": "to make something happen faster",
+    "alliance": "a group that joins together for a shared aim",
+    "critical": "extremely important",
+    "threat": "something that could cause harm"
    }
   },
   {
-   "id": "n2026-12-19-7",
+   "id": "n2026-12-20-7",
+   "cat": "Science",
+   "title": "Your voice may show how fast your brain ages",
+   "text": "Researchers have built an AI-powered \"speech clock\" that links the way people speak to their biological ageing. The team, led by Agustin Ibanez at Trinity College Dublin, studied 2,928 Spanish-speaking people in five Latin American countries. The model looked at speaking speed, pauses, pitch and vocabulary. A bigger gap between speech age and real age was linked to older brain age and, in Alzheimer's patients, to a key blood marker. The authors said more research is needed before doctors can use it.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+   "gloss": {
+    "biological ageing": "how old your body seems, rather than your age in years",
+    "pitch": "how high or low a voice sounds",
+    "vocabulary": "the words a person knows and uses",
+    "marker": "a measurable sign of a condition in the body",
+    "link to": "to show a connection with something",
+    "dementia": "an illness that affects memory and thinking, often in older people"
+   }
+  },
+  {
+   "id": "n2026-12-20-8",
    "cat": "Culture",
-   "title": "First Zelda film trailer due before Christmas",
-   "text": "The first full trailer for the live-action film The Legend of Zelda will be shown during a Nintendo livestream on 22 December. The stream starts at 2pm GMT on YouTube. The film is made by Sony's Columbia Pictures with producer Avi Arad. Benjamin Evan Ainsworth plays Link and Bo Bragason plays Zelda. It is due to open in cinemas on 30 April 2027.",
-   "source": "Push Square",
-   "url": "https://www.pushsquare.com/news/2026/12/sonys-live-action-zelda-movie-to-get-first-trailer-before-xmas",
+   "title": "Cinema had a strong comeback year in 2026",
+   "text": "US and Canadian box office takings reached $9.44 billion by 13 December, about $500 million short of $10 billion. That would be the best year since the pandemic. Low-budget films did very well, and Obsession earned $521.3 million worldwide from a budget of about $750,000. Cinema visits in the US rose 13.4% in the first 11 months, but they are still 22% below 2019. Avengers: Doomsday and Dune: Part Three are expected to bring in nearly $500 million in their opening weekend.",
+   "source": "BNN Bloomberg",
+   "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/17/us-canadian-box-office-roared-back-in-2026-as-media-underwent-transformation/",
    "gloss": {
-    "livestream": "a video broadcast over the internet as it happens",
-    "live-action": "made with real actors, not animation",
-    "trailer": "a short video that advertises a film",
-    "producer": "the person who organises and pays for a film",
-    "be due to": "to be expected to happen at a planned time"
+    "box office": "the money a film earns from ticket sales",
+    "takings": "the money received from sales",
+    "short of": "less than a target or amount",
+    "low-budget": "made with very little money",
+    "worldwide": "in every part of the world",
+    "bring in": "to earn money"
    }
   },
   {
-   "id": "n2026-12-19-8",
+   "id": "n2026-12-20-9",
    "cat": "Business",
-   "title": "UK retail sales edge up in November",
-   "text": "UK retail sales volumes rose by 0.3% in November, according to a roundup of the latest figures. Food sales fell by 1.1% over the same period. The figures cover the weeks around Black Friday, one of the busiest shopping periods of the year.",
-   "source": "GlobeTV",
-   "url": "https://globetv.app/news/world-news-24-hours-december-19-2026",
+   "title": "Bank of England holds rates at 4% in a close vote",
+   "text": "The Bank of England has kept interest rates at 4% after a 5-4 vote on Thursday. Many investors had expected a rise, so the pound fell by more than half a cent against the dollar. The bank said the evidence since its November increase did not justify another one yet, but a rise in February is possible. It now expects inflation to peak at 4% by mid-2027, down from an earlier forecast of about 5%. Chief economist Huw Pill called the decision a \"missed opportunity\".",
+   "source": "Reuters via Khaleej Times",
+   "url": "https://www.khaleejtimes.com/business/bank-of-england-wrong-foots-investors-by-holding-rates-but-could-move-in-february-2",
    "gloss": {
-    "retail sales": "the value or amount of goods sold in shops and online",
-    "volume": "the amount of something, not its price",
-    "edge up": "to rise by a very small amount",
-    "figures": "official numbers or statistics",
-    "roundup": "a short report that gathers the main news together"
+    "interest rate": "the cost of borrowing money, shown as a percentage",
+    "inflation": "the rate at which prices rise over time",
+    "peak": "to reach the highest point",
+    "investor": "a person who puts money into something to make a profit",
+    "hold off": "to wait before doing something",
+    "forecast": "a statement about what will probably happen"
    }
   },
   {
-   "id": "n2026-12-19-9",
+   "id": "n2026-12-20-10",
    "cat": "Games",
    "title": "GTA VI wins nine PlayStation Blog awards",
-   "text": "Grand Theft Auto VI has won nine awards in the player-voted PlayStation Blog Game of the Year poll. It took Best PS5 Game, Best Story and Best Use of DualSense, among others. Rockstar Games won Studio of the Year, and GTA Online won Best Ongoing Game. Sony Interactive Entertainment said GTA VI was the biggest launch in PlayStation history. Fans also voted The Witcher 4 the most anticipated game of 2027 and beyond.",
-   "source": "Inven Global",
-   "url": "https://www.invenglobal.com/articles/30225/grand-theft-auto-vi-sweeps-playstation-blog-game-of-the-year-2026-awards-with-nine-platinum-trophies",
+   "text": "Grand Theft Auto VI has won nine categories in the 2026 PlayStation Blog Game of the Year awards, including Best PS5 Game. Fans voted for the winners. The game also took the prizes for best story, graphics and soundtrack, and Lucia Caminos was named Best New Character. Rockstar Games was named Studio of the Year, and GTA Online won Best Ongoing Game. Resident Evil Requiem finished second for Best PS5 Game. These fan awards are separate from The Game Awards, where GTA VI won eight awards.",
+   "source": "iPhone in Canada",
+   "url": "https://www.iphoneincanada.ca/2026/12/18/playstation-blog-game-of-the-year-2026-winners/",
    "gloss": {
-    "player-voted": "chosen by the people who play the games",
-    "poll": "a vote to find out what people think",
-    "launch": "the first time a product is sold to the public",
-    "ongoing": "still continuing, with no end",
-    "anticipated": "looked forward to with excitement"
-   }
-  },
-  {
-   "id": "n2026-12-19-10",
-   "cat": "Games",
-   "title": "Sony boss says PS6 in 2027 looks unlikely",
-   "text": "Sony chief executive Hiroki Totoki has made comments to investors that suggest a PlayStation 6 launch in 2027 is unlikely. Push Square reported his words as \"we don't need to push a generational transition\". Circana data shows that Grand Theft Auto VI is already the best-selling PS5 game in the US. Sony has also released a two-minute trailer that previews its 2027 PS5 lineup.",
-   "source": "Push Square",
-   "url": "https://www.pushsquare.com/news/2026/12/we-dont-need-to-push-a-generational-transition-ps6-in-2027-looking-unlikely-as-sony-ceo-speaks",
-   "gloss": {
-    "generational transition": "the move from one console generation to the next",
-    "chief executive": "the person with the most senior job in a company",
-    "lineup": "the list of products or games on offer",
-    "best-selling": "sold in larger numbers than any other",
-    "preview": "to show something before it is released"
+    "category": "a group of things of the same type, such as an award type",
+    "soundtrack": "the music in a game or film",
+    "ongoing": "still continuing",
+    "finish second": "to come in second place",
+    "separate from": "different from and not connected to",
+    "take the prize": "to win an award"
    }
   }
  ]
