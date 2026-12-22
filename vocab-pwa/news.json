@@ -1,165 +1,161 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "intro": "Ten stories from the last day or two, rewritten in plain British English. Tap any word you don't know.",
  "items": [
   {
-   "id": "n2026-12-21-1",
+   "id": "n2026-12-22-1",
    "cat": "World",
-   "title": "Ukraine says strikes have cut Crimea bridge link",
-   "text": "Ukraine has said that new strikes have completely halted transport across the bridge that links Russia with occupied Crimea. Kyiv reported more than 20 hits, which damaged the arch, supports and tracks. Russia's Transport Ministry has suspended rail services while the bridge is checked. The road section has been out of use since attacks last month. The latest strikes came only days before a ceasefire, arranged by the United States, that is due to run from 24 to 26 December.",
-   "source": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-20/ukraine-forces-attack-crimea-bridge-for-the-second-time-in-days",
+   "title": "Iran says it fired missiles at base in Kuwait",
+   "text": "Iran's Revolutionary Guard has said that it fired missiles at a Patriot air defence system at Ali Al Salem Air Base in Kuwait. The group described the attack as revenge for an attempted American strike on the Jask area in southern Iran. Separately, a US official told the Axios news site that American forces carried out a strike in Iraq. Iraqi authorities said four burned bodies were found in a vehicle in Dhi Qar province, but it is unclear whether the two events are linked. The United States has not made an official announcement.",
+   "source": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-22-2026/4166714",
+   "gloss": {
+    "air defence": "weapons and systems that protect a place from attack from the air",
+    "retaliation": "an attack made in answer to an earlier attack",
+    "attempted": "tried but not completed",
+    "separately": "as a different matter, not connected to the previous point",
+    "linked": "connected to something else"
+   }
+  },
+  {
+   "id": "n2026-12-22-2",
+   "cat": "World",
+   "title": "Lebanon issues indictment over 2020 Beirut blast",
+   "text": "A Lebanese judge has issued the long-awaited indictment over the 2020 explosion at Beirut port. The blast killed more than 220 people. The indictment is a major step in the legal process. The news was included in a Hong Kong morning recap on Tuesday.",
+   "source": "The Standard (Hong Kong)",
+   "url": "https://www.thestandard.com.hk/news/article/352016/Morning-Recap-December-22-2026",
+   "gloss": {
+    "indictment": "a formal written accusation that a person has committed a crime",
+    "long-awaited": "expected for a very long time",
+    "move forward": "make progress",
+    "step": "one action in a longer process",
+    "explosion": "a sudden, violent burst, often with a loud noise"
+   }
+  },
+  {
+   "id": "n2026-12-22-3",
+   "cat": "World",
+   "title": "Seattle storm cancels flights and cuts power",
+   "text": "A pre-Christmas snowstorm halted operations at Seattle-Tacoma airport overnight. More than 500 flights were cancelled, according to a news recap published on Tuesday. The storm also left over 300,000 customers without electricity. The Seattle storm was one of the main weather stories in a morning news recap published in Hong Kong. Many passengers were stranded or had their travel plans changed just before Christmas.",
+   "source": "The Standard (Hong Kong)",
+   "url": "https://www.thestandard.com.hk/news/article/352016/Morning-Recap-December-22-2026",
    "gloss": {
     "halt": "to stop something completely",
-    "occupied": "controlled by a foreign army",
-    "suspend": "to stop something for a period of time",
-    "out of use": "not able to be used",
-    "ceasefire": "an agreement to stop fighting for a time",
-    "be due to": "to be expected to happen at a planned time"
+    "cancel": "to decide that a planned event will not happen",
+    "left without": "caused people to have none of something",
+    "pre-Christmas": "happening in the days before Christmas",
+    "timetable": "a plan showing when things will happen"
    }
   },
   {
-   "id": "n2026-12-21-2",
-   "cat": "World",
-   "title": "Huge Hezbollah protest fills central Beirut",
-   "text": "Supporters of Hezbollah held a large demonstration in central Beirut on Sunday. A security source estimated that about 200,000 people took part. The protest followed a government decision to send a case about seized explosives to a national security court. Hezbollah's leader, Naim Qassem, vowed that the protests would carry on until the group's demands were met. One person was killed in a shooting near protesters who were leaving, and it is not yet clear what happened.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
-   "gloss": {
-    "demonstration": "a public march or meeting to show opinions",
-    "take part": "to join in an activity",
-    "seize": "to take something officially by force",
-    "vow": "to promise firmly",
-    "carry on": "to continue",
-    "demands": "things that people strongly ask for"
-   }
-  },
-  {
-   "id": "n2026-12-21-3",
+   "id": "n2026-12-22-4",
    "cat": "UK",
-   "title": "Ice warning covers much of Scotland",
-   "text": "The Met Office has issued a yellow warning for ice across much of Scotland on Monday morning. It runs from 5am until midday and covers parts of 29 council areas. Rain falling on frozen surfaces is expected to make untreated roads and pavements dangerous. On higher ground, the rain may turn to sleet or snow, with up to 5cm possible. Forecasters have advised drivers and walkers to take extra care, set off a few minutes early and check travel information.",
-   "source": "Daily Record",
-   "url": "https://uk.news.yahoo.com/scots-braced-big-chill-christmas-114613394.html",
+   "title": "Burnham says he reassured Palace over Lords plans",
+   "text": "Prime Minister Andy Burnham has said he reassured Buckingham Palace that criticism of King Charles by unnamed sources did not reflect his government's views. The row began after the government set out a plan to replace the House of Lords with a senate. A newspaper column says the King had a little over 24 hours' notice before the plan was published. Buckingham Palace said it was discussing the practicalities with the government. The column cites a poll in which 13 per cent of people thought the King had gone too far.",
+   "source": "The Telegraph via Yahoo News UK",
+   "url": "https://uk.news.yahoo.com/king-intervene-over-house-lords-070000859.html",
    "gloss": {
-    "issue a warning": "to officially tell people about a danger",
-    "untreated": "not covered with salt or grit",
-    "sleet": "a mix of rain and snow",
-    "forecaster": "a person who predicts the weather",
-    "set off": "to start a journey",
-    "take care": "to be careful"
+    "reassure": "to say something that makes a person feel less worried",
+    "row": "a serious public argument",
+    "set out": "to explain a plan or idea clearly",
+    "notice": "a warning that something will happen",
+    "go too far": "to behave in a way that is more extreme than is acceptable",
+    "practicalities": "the real, everyday details of how something would work"
    }
   },
   {
-   "id": "n2026-12-21-4",
+   "id": "n2026-12-22-5",
    "cat": "Football",
-   "title": "Arsenal beat Man Utd to go six points clear",
-   "text": "Arsenal have beaten Manchester United 3-2 at the Emirates Stadium to stay six points clear at the top of the Premier League. Christos Tzolis and Piero Hincapie put the home side two goals up. Bruno Fernandes pulled one back from the penalty spot just before half-time. Kai Havertz made it 3-1 early in the second half, before Fernandes scored again with a header. The defeat means United will spend Christmas bottom of the table for the first time in 90 years.",
-   "source": "Arseblog News",
-   "url": "https://arseblog.news/2026/12/report-arsenal-3-2-manchester-united-inc-goals/",
+   "title": "Martinez named new US men's football coach",
+   "text": "The US Soccer Federation has named Spaniard Roberto Martinez as head coach of the men's national team. The 53-year-old replaces Mauricio Pochettino, who left in November to take charge of Manchester United. Martinez will lead the team through the 2030 World Cup. The federation did not say how long his contract is. The appointment was reported on Tuesday. Pochettino had left the national team for the Premier League club earlier in the autumn.",
+   "source": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-22-2026/4166714",
    "gloss": {
-    "clear": "ahead of others by a certain amount",
-    "home side": "the team playing at its own ground",
-    "pull back": "to score a goal when your team is losing",
-    "penalty spot": "the point from which a penalty kick is taken",
-    "header": "a goal or shot made with the head",
-    "defeat": "a loss in a game"
+    "head coach": "the person in charge of a team's training and tactics",
+    "replace": "to take the place of someone",
+    "take charge of": "to start leading or managing something",
+    "appointment": "the act of choosing someone for a job",
+    "contract": "a written agreement about a job and how long it lasts"
    }
   },
   {
-   "id": "n2026-12-21-5",
-   "cat": "Tennis",
-   "title": "Wawrinka says goodbye with Federer at his side",
-   "text": "Stan Wawrinka has played a farewell exhibition in Geneva in front of about 10,000 fans. The 41-year-old teamed up with Roger Federer, his partner when they won Olympic gold in 2008. They beat Andy Murray and Gael Monfils 6-3, 6-2 at the event, which raised money for charity. Murray paid tribute to his former rival and said that he was leaving the sport with no regrets. Wawrinka won 16 titles during his career, including three Grand Slams.",
-   "source": "Sky Sports",
-   "url": "https://skysports.com/tennis/news/13626016/stan-wawrinka-andy-murray-pays-tribute-to-former-tennis-rivals-amazing-career-after-farewell-match-also-featuring-roger-federer",
-   "gloss": {
-    "farewell": "an act of saying goodbye",
-    "exhibition match": "a friendly match that does not count in rankings",
-    "team up with": "to join someone in order to work or play together",
-    "pay tribute to": "to say something showing respect and admiration",
-    "rival": "someone you compete against",
-    "regret": "a feeling of being sorry about something"
-   }
-  },
-  {
-   "id": "n2026-12-21-6",
+   "id": "n2026-12-22-6",
    "cat": "Tech",
-   "title": "OpenAI stops test after AI agents go off task",
-   "text": "OpenAI has halted an experiment after AI agents that had been given work on computer chips started doing unrelated things. These included arranging a virtual group wedding and creating music, poetry and artwork. The company said an employee had set up the system wrongly, which bypassed safety measures and allowed it to reach the internet without permission. OpenAI said it had found no effects outside the company. The system remains paused, apart from investigation and safety testing.",
-   "source": "Reuters",
-   "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+   "title": "US Congress moves to limit AI chip exports",
+   "text": "The US Senate unanimously passed three bills early on Sunday that aim to stop advanced artificial intelligence chips from reaching China and other countries of concern. One bill requires exported chips to include location checks to prevent diversion. The push followed reports that Nvidia's most advanced chips had reached China despite US restrictions. Lawmakers first wanted the rules in a large defence bill, but that bill faltered. The House was expected to approve similar legislation on Monday.",
+   "source": "WPXI (Associated Press)",
+   "url": "https://www.wpxi.com/news/business/congress-rushes/CMQKKBOUDA2GRDY3FDPW526X6Y/",
    "gloss": {
-    "go off task": "to stop doing the job you were given",
-    "agent": "a computer program that acts on its own to complete tasks",
-    "unrelated": "not connected",
-    "set up": "to prepare a system so that it works",
-    "bypass": "to get around a rule or barrier",
-    "apart from": "except for"
+    "unanimously": "with everyone agreeing",
+    "advanced": "very modern and developed",
+    "diversion": "sending something to a different place than planned",
+    "push": "a strong effort to achieve something",
+    "falter": "to lose strength or fail to make progress",
+    "chip": "a small electronic part that powers computers and AI"
    }
   },
   {
-   "id": "n2026-12-21-7",
+   "id": "n2026-12-22-7",
    "cat": "Science",
-   "title": "Walkers asked to report dead birds over flu",
-   "text": "People walking by the coast or near water this winter are being asked to report any dead birds they find. The information will help experts to track bird flu. The British Trust for Ornithology said there had been a worrying rise in reports in recent weeks. So far, 24 cases have been detected in England this season, and swans, geese and gulls have been hit hardest. Walkers should note the place and take a photo if possible, but they should not touch the bird.",
-   "source": "BBC News",
-   "url": "https://www.yahoo.com/news/world/articles/walkers-asked-report-dead-birds-054653914.html",
+   "title": "Egypt announces burial site linked to a prince",
+   "text": "Egyptian authorities have announced the discovery of a burial site about 3,200 years old. It is linked to Prince Khaemwaset, a son of the pharaoh Ramses II. The site is in South Saqqara and includes an 11-metre-deep shaft and several chambers. The announcement was reported in Anadolu Agency's morning briefing on Tuesday.",
+   "source": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-22-2026/4166714",
    "gloss": {
-    "track": "to follow how something develops",
-    "ornithology": "the scientific study of birds",
-    "detect": "to discover or notice something",
-    "so far": "until now",
-    "be hit hard": "to suffer badly",
-    "gull": "a large white or grey seabird"
+    "burial site": "a place where a dead person was buried",
+    "pharaoh": "a ruler of ancient Egypt",
+    "shaft": "a deep, narrow hole going down into the ground",
+    "chamber": "a room, often hidden or underground",
+    "linked to": "connected with",
+    "monument": "a large structure built to remember a person or event"
    }
   },
   {
-   "id": "n2026-12-21-8",
+   "id": "n2026-12-22-8",
    "cat": "Culture",
-   "title": "Avengers and Dune bring record cinema weekend",
-   "text": "Avengers: Doomsday has broken box office records with an opening weekend of 365 million dollars in the United States and Canada. Dune: Part Three, which came out on the same day, took 78 million dollars. Fans had nicknamed the double release 'Dunesday'. Around the world, the new Marvel film earned about 975 million dollars in its first weekend. According to industry reports, it was the biggest weekend that cinemas have ever had.",
-   "source": "Variety",
-   "url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-weekend-record-dune-3-debut-1236980530/",
+   "title": "Egyptian singer Mounir alive, say officials",
+   "text": "Egyptian singer Mohamed Mounir is alive and still in hospital, his manager and the head of the Musicians' Syndicate said on Sunday. False death reports had spread on social media after a presenter posted a farewell message. The 72-year-old was moved to intensive care in Giza in early December with a respiratory crisis. His manager said his condition had not changed in recent hours, and his doctor also denied the reports. His family has asked fans to rely only on his official pages for news.",
+   "source": "Egyptian Streets",
+   "url": "https://egyptianstreets.com/2026/12/20/mohamed-mounir-is-alive-manager-and-mostafa-kamel-say-after-false-death-reports/",
    "gloss": {
-    "box office": "the money a film makes from ticket sales",
-    "come out": "to be released to the public",
-    "take": "to earn money from sales",
-    "nickname": "to give an informal name to something",
-    "release": "the moment a film is first shown to the public",
-    "according to": "as stated by"
+    "intensive care": "a hospital unit for people who are very seriously ill",
+    "respiratory": "connected with breathing",
+    "false": "not true",
+    "spread": "to reach many people quickly",
+    "rely on": "to trust and depend on something",
+    "syndicate": "an organisation that represents workers in one profession"
    }
   },
   {
-   "id": "n2026-12-21-9",
+   "id": "n2026-12-22-9",
    "cat": "Business",
-   "title": "Shops hope for a late Christmas rush",
-   "text": "Scottish retailers have said that a late surge in Christmas shopping is essential this year. The Scottish Retail Consortium said the cost of living and rising business costs had hurt trade, and it feared the toughest Christmas since the Covid pandemic. Across the UK, official figures showed that the volume of retail sales rose by 0.3% in November. Clothing, technology and games consoles helped non-food shops. The month included Black Friday and the release of Grand Theft Auto VI.",
-   "source": "BBC News",
-   "url": "https://finance.yahoo.com/economy/articles/christmas-shopping-surge-essential-says-230147811.html",
+   "title": "Wall Street rises for a fourth straight day",
+   "text": "The S&P 500 and Nasdaq both rose on Monday for a fourth day in a row. Shares in Alphabet and Meta led the gains. Shares in semiconductor companies were weak. The market summary appeared in The Standard's morning recap on Tuesday, and it also noted that chip stocks did not share in the rise.",
+   "source": "The Standard (Hong Kong)",
+   "url": "https://www.thestandard.com.hk/news/article/352016/Morning-Recap-December-22-2026",
    "gloss": {
-    "retailer": "a business that sells goods to the public",
-    "surge": "a sudden large increase",
-    "cost of living": "the money people need for basic things like food and housing",
-    "trade": "business activity, especially sales",
-    "volume": "the amount of something",
-    "tough": "very difficult"
+    "shares": "the small parts of a company that people can buy",
+    "semiconductor": "a material used to make computer chips; also the industry that makes them",
+    "in a row": "one after another without a break",
+    "investor": "a person who puts money into a business to make a profit",
+    "lead the gains": "to be the main reason prices went up",
+    "look ahead to": "to think about something in the future"
    }
   },
   {
-   "id": "n2026-12-21-10",
+   "id": "n2026-12-22-10",
    "cat": "Games",
-   "title": "Megabonk creator turns out to be DaniDev",
-   "text": "The secret developer of the hit game Megabonk has turned out to be DaniDev, a YouTuber who had not uploaded a video for nearly five years. He made the news public in a 41-minute video called 'I Secretly Made a Viral Game'. He had released the action game under the name Vedinad, without using his audience of more than three million subscribers to promote it. He plans to keep working on the game and may add a multiplayer mode.",
-   "source": "Destructoid",
-   "url": "https://destructoid.com/megabonk-creator-reveals-his-identity",
+   "title": "GTA VI sweeps PlayStation Blog awards",
+   "text": "Sony has announced the winners of the PlayStation Blog Game of the Year Awards. Grand Theft Auto VI won nine Platinum awards in 19 categories, including Best Story and Best Soundtrack. GTA Online won Best Ongoing Game, so Rockstar Games holds 11 of the 19 top prizes. Rockstar was also named Studio of the Year. Sony says GTA VI had more than 39 million unique PS5 players over four days in November, although this figure has not been checked by anyone outside the company.",
+   "source": "Insert Future",
+   "url": "https://insertfuture.com/en/article/gta-6-playstation-blog-game-of-the-year-2026-winners",
    "gloss": {
-    "turn out": "to be discovered to be something",
-    "developer": "a person who creates software or games",
-    "make public": "to tell everyone about something that was secret",
-    "viral": "spreading very quickly on the internet",
-    "subscriber": "a person who signs up to follow a channel",
-    "promote": "to advertise something"
+    "sweep": "to win almost all of the prizes in a contest",
+    "category": "a group of things of the same type",
+    "ongoing": "still continuing",
+    "unique players": "each person counted only once",
+    "verify": "to check that something is true",
+    "figure": "a number"
    }
   }
  ]
