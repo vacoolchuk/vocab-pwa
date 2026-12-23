@@ -1,161 +1,155 @@
 {
- "date": "2026-12-22",
- "intro": "Ten stories from the last day or two, rewritten in plain British English. Tap any word you don't know.",
+ "date": "2026-12-23",
+ "intro": "Ten stories from the last few days, rewritten in plain British English. Tap any word you don't know.",
  "items": [
   {
-   "id": "n2026-12-22-1",
+   "id": "n2026-12-23-1",
    "cat": "World",
-   "title": "Iran says it fired missiles at base in Kuwait",
-   "text": "Iran's Revolutionary Guard has said that it fired missiles at a Patriot air defence system at Ali Al Salem Air Base in Kuwait. The group described the attack as revenge for an attempted American strike on the Jask area in southern Iran. Separately, a US official told the Axios news site that American forces carried out a strike in Iraq. Iraqi authorities said four burned bodies were found in a vehicle in Dhi Qar province, but it is unclear whether the two events are linked. The United States has not made an official announcement.",
-   "source": "Anadolu Agency",
-   "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-22-2026/4166714",
+   "title": "Tanker hit off Djibouti as Iran war goes on",
+   "text": "A tanker was hit about 33 nautical miles off the coast of Djibouti, and the UK maritime monitor UKMTO has reported deaths. UKMTO also said another tanker was struck by an unidentified projectile near Basra in Iraq, and the condition of its crew is not confirmed. Iran has announced two-hour power cuts every day for households. US Treasury Secretary Scott Bessent said China is buying no Iranian oil and credited a US naval blockade. Saudi state media said a Houthi attack on a power plant in Jazan caused an outage for a limited number of customers.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out",
    "gloss": {
-    "air defence": "weapons and systems that protect a place from attack from the air",
-    "retaliation": "an attack made in answer to an earlier attack",
-    "attempted": "tried but not completed",
-    "separately": "as a different matter, not connected to the previous point",
-    "linked": "connected to something else"
+    "projectile": "an object, such as a missile, that is fired or thrown at a target",
+    "unidentified": "not known or not named",
+    "power cut": "a short time when the electricity supply is switched off",
+    "blockade": "an action that stops ships or goods from entering or leaving a place",
+    "outage": "a period when a service such as electricity does not work"
    }
   },
   {
-   "id": "n2026-12-22-2",
+   "id": "n2026-12-23-2",
    "cat": "World",
-   "title": "Lebanon issues indictment over 2020 Beirut blast",
-   "text": "A Lebanese judge has issued the long-awaited indictment over the 2020 explosion at Beirut port. The blast killed more than 220 people. The indictment is a major step in the legal process. The news was included in a Hong Kong morning recap on Tuesday.",
-   "source": "The Standard (Hong Kong)",
-   "url": "https://www.thestandard.com.hk/news/article/352016/Morning-Recap-December-22-2026",
+   "title": "Four UN peacekeepers killed in the Golan",
+   "text": "Israeli fire has killed four Nepalese peacekeepers from the UN force in the Israeli-occupied Golan and injured at least eight others, according to UN peacekeeping chief Jean-Pierre Lacroix. The reports come as the wider war involving Iran continues across the region. Tankers have been attacked at sea, and Houthi shelling has hit the Yemeni city of Taiz, where a local office said one civilian was killed and three were injured, including a child. The World Food Programme says about 80 per cent of people in Taiz face food insecurity.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out",
    "gloss": {
-    "indictment": "a formal written accusation that a person has committed a crime",
-    "long-awaited": "expected for a very long time",
-    "move forward": "make progress",
-    "step": "one action in a longer process",
-    "explosion": "a sudden, violent burst, often with a loud noise"
+    "peacekeeper": "a soldier sent by the UN to help keep peace in a conflict area",
+    "occupied": "controlled by a foreign army",
+    "shelling": "firing many shells from large guns",
+    "food insecurity": "not having enough safe food to eat regularly",
+    "injured": "hurt, but not killed"
    }
   },
   {
-   "id": "n2026-12-22-3",
-   "cat": "World",
-   "title": "Seattle storm cancels flights and cuts power",
-   "text": "A pre-Christmas snowstorm halted operations at Seattle-Tacoma airport overnight. More than 500 flights were cancelled, according to a news recap published on Tuesday. The storm also left over 300,000 customers without electricity. The Seattle storm was one of the main weather stories in a morning news recap published in Hong Kong. Many passengers were stranded or had their travel plans changed just before Christmas.",
-   "source": "The Standard (Hong Kong)",
-   "url": "https://www.thestandard.com.hk/news/article/352016/Morning-Recap-December-22-2026",
-   "gloss": {
-    "halt": "to stop something completely",
-    "cancel": "to decide that a planned event will not happen",
-    "left without": "caused people to have none of something",
-    "pre-Christmas": "happening in the days before Christmas",
-    "timetable": "a plan showing when things will happen"
-   }
-  },
-  {
-   "id": "n2026-12-22-4",
+   "id": "n2026-12-23-3",
    "cat": "UK",
-   "title": "Burnham says he reassured Palace over Lords plans",
-   "text": "Prime Minister Andy Burnham has said he reassured Buckingham Palace that criticism of King Charles by unnamed sources did not reflect his government's views. The row began after the government set out a plan to replace the House of Lords with a senate. A newspaper column says the King had a little over 24 hours' notice before the plan was published. Buckingham Palace said it was discussing the practicalities with the government. The column cites a poll in which 13 per cent of people thought the King had gone too far.",
-   "source": "The Telegraph via Yahoo News UK",
-   "url": "https://uk.news.yahoo.com/king-intervene-over-house-lords-070000859.html",
+   "title": "Christmas Day could be one of the warmest ever",
+   "text": "Forecasters say Christmas Day in the UK could reach about 15C, and a white Christmas has been ruled out. The Met Office meteorologist Tom Morgan called the weather exceptionally mild. The UK record for 25 December is 15.6C, set in Devon in 1920, and the article says it could be broken. Before that, a yellow ice warning covered much of Scotland and northern England on Monday, with lows of -7C in some places. Gusts of 50 to 60mph are possible in northern areas on Wednesday, and there were 29 flood alerts in England on Sunday.",
+   "source": "Irish News (Press Association)",
+   "url": "https://www.irishnews.com/news/uk/white-christmas-ruled-out-as-forecasters-expect-exceptionally-mild-day-GJVRGXJWOZJFPM6SZDWD6DQHFY/",
    "gloss": {
-    "reassure": "to say something that makes a person feel less worried",
-    "row": "a serious public argument",
-    "set out": "to explain a plan or idea clearly",
-    "notice": "a warning that something will happen",
-    "go too far": "to behave in a way that is more extreme than is acceptable",
-    "practicalities": "the real, everyday details of how something would work"
+    "mild": "warmer than is usual for the time of year",
+    "yellow warning": "an alert from the Met Office that bad weather may cause some disruption",
+    "gust": "a sudden strong rush of wind",
+    "flood alert": "an official message that flooding is possible",
+    "rule out": "to say that something will not happen"
    }
   },
   {
-   "id": "n2026-12-22-5",
+   "id": "n2026-12-23-4",
    "cat": "Football",
-   "title": "Martinez named new US men's football coach",
-   "text": "The US Soccer Federation has named Spaniard Roberto Martinez as head coach of the men's national team. The 53-year-old replaces Mauricio Pochettino, who left in November to take charge of Manchester United. Martinez will lead the team through the 2030 World Cup. The federation did not say how long his contract is. The appointment was reported on Tuesday. Pochettino had left the national team for the Premier League club earlier in the autumn.",
-   "source": "Anadolu Agency",
-   "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-22-2026/4166714",
+   "title": "Everton beat Fleetwood 4-0 to reach semi-finals",
+   "text": "Everton have reached the League Cup semi-finals after a 4-0 win away at Fleetwood Town on Thursday. James Tarkowski scored in the 26th minute, and Thierno Barry added two goals early in the second half. Tyrique George scored the fourth in the 90th minute, set up by Jack Grealish, who came on as a substitute. In the draw, Everton will play the holders Manchester City, while Liverpool will face Crystal Palace. Both semi-finals are played over two legs, in January and February 2027.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/sports/2026/12/18/everton-league-cup-fleetwood-town-semifinals-barry-tarkowski",
    "gloss": {
-    "head coach": "the person in charge of a team's training and tactics",
-    "replace": "to take the place of someone",
-    "take charge of": "to start leading or managing something",
-    "appointment": "the act of choosing someone for a job",
-    "contract": "a written agreement about a job and how long it lasts"
+    "semi-final": "the match before the final",
+    "holders": "the team that won the competition last time",
+    "leg": "one of two matches in a tie",
+    "set up": "to pass the ball so that a team-mate can score",
+    "substitute": "a player who comes on to replace another player"
    }
   },
   {
-   "id": "n2026-12-22-6",
+   "id": "n2026-12-23-5",
+   "cat": "Football",
+   "title": "Manchester United plan January transfer moves",
+   "text": "Manchester United are considering a January move for Al-Ahli striker Ivan Toney, who has 24 goals in 23 appearances this season, according to World Soccer Talk. Sky Sources say other targets are ahead of him and there has been no approach. A new centre-back is a top priority, with Calvin Bassey and Jarrad Branthwaite among the names mentioned. Meanwhile, supporters' groups plan a protest called Global Green and Gold Day at the Nottingham Forest match. They want the owners to pause new stadium plans until fans have been consulted.",
+   "source": "World Soccer Talk",
+   "url": "https://worldsoccertalk.com/news/manchester-united-news-and-rumors-today-december-22-2026/",
+   "gloss": {
+    "striker": "a player whose main job is to score goals",
+    "approach": "a first formal contact to ask about signing a player",
+    "centre-back": "a defender who plays in the middle of the defence",
+    "consult": "to ask people for their opinions before making a decision",
+    "pause": "to stop something for a short time"
+   }
+  },
+  {
+   "id": "n2026-12-23-6",
    "cat": "Tech",
-   "title": "US Congress moves to limit AI chip exports",
-   "text": "The US Senate unanimously passed three bills early on Sunday that aim to stop advanced artificial intelligence chips from reaching China and other countries of concern. One bill requires exported chips to include location checks to prevent diversion. The push followed reports that Nvidia's most advanced chips had reached China despite US restrictions. Lawmakers first wanted the rules in a large defence bill, but that bill faltered. The House was expected to approve similar legislation on Monday.",
-   "source": "WPXI (Associated Press)",
-   "url": "https://www.wpxi.com/news/business/congress-rushes/CMQKKBOUDA2GRDY3FDPW526X6Y/",
+   "title": "Google to pay $1bn over Gemini and children",
+   "text": "Google has agreed to pay $1bn over claims that it launched its Gemini chatbot to children under 13 without parental consent. Schools and parents will be able to turn off AI features in Google Search in the coming months. Separately, the attorneys general of four US states, Rhode Island, Kentucky, New Mexico and New Hampshire, have sued several AI companies in federal court. They want development of the most advanced models to stop until independent safety monitoring is in place.",
+   "source": "Fox News",
+   "url": "https://www.foxnews.com/live-news/ai-news-cyberattacks-anthropic-openai-meta-12-16-26.amp",
    "gloss": {
-    "unanimously": "with everyone agreeing",
-    "advanced": "very modern and developed",
-    "diversion": "sending something to a different place than planned",
-    "push": "a strong effort to achieve something",
-    "falter": "to lose strength or fail to make progress",
-    "chip": "a small electronic part that powers computers and AI"
+    "settlement": "an agreement that ends a legal dispute, often with a payment",
+    "consent": "permission to do something",
+    "attorney general": "the top legal officer of a US state",
+    "sue": "to take someone to court to ask for money or action",
+    "federal court": "a US court that deals with national law"
    }
   },
   {
-   "id": "n2026-12-22-7",
-   "cat": "Science",
-   "title": "Egypt announces burial site linked to a prince",
-   "text": "Egyptian authorities have announced the discovery of a burial site about 3,200 years old. It is linked to Prince Khaemwaset, a son of the pharaoh Ramses II. The site is in South Saqqara and includes an 11-metre-deep shaft and several chambers. The announcement was reported in Anadolu Agency's morning briefing on Tuesday.",
-   "source": "Anadolu Agency",
-   "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-22-2026/4166714",
+   "id": "n2026-12-23-7",
+   "cat": "Health",
+   "title": "Muscle loss linked to higher dementia risk",
+   "text": "Researchers have linked age-related muscle loss to a 42 per cent higher risk of dementia, according to a report published on ScienceDaily. Another study reported that three common sleep habits, including sleeping too little and napping often in the daytime, may be linked to brain damage that comes with ageing. A third report said scientists have found a previously unknown genetic cause of diabetes in babies, in an overlooked part of human DNA.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/news/top/health",
    "gloss": {
-    "burial site": "a place where a dead person was buried",
-    "pharaoh": "a ruler of ancient Egypt",
-    "shaft": "a deep, narrow hole going down into the ground",
-    "chamber": "a room, often hidden or underground",
-    "linked to": "connected with",
-    "monument": "a large structure built to remember a person or event"
+    "dementia": "an illness that affects memory and thinking, mostly in older people",
+    "link to": "to show that two things are connected",
+    "ageing": "the process of getting older",
+    "overlooked": "not noticed or not given attention",
+    "mutation": "a change in a gene"
    }
   },
   {
-   "id": "n2026-12-22-8",
+   "id": "n2026-12-23-8",
    "cat": "Culture",
-   "title": "Egyptian singer Mounir alive, say officials",
-   "text": "Egyptian singer Mohamed Mounir is alive and still in hospital, his manager and the head of the Musicians' Syndicate said on Sunday. False death reports had spread on social media after a presenter posted a farewell message. The 72-year-old was moved to intensive care in Giza in early December with a respiratory crisis. His manager said his condition had not changed in recent hours, and his doctor also denied the reports. His family has asked fans to rely only on his official pages for news.",
-   "source": "Egyptian Streets",
-   "url": "https://egyptianstreets.com/2026/12/20/mohamed-mounir-is-alive-manager-and-mostafa-kamel-say-after-false-death-reports/",
+   "title": "Low-budget horror films shine in Hollywood year",
+   "text": "The horror film Obsession has earned $521.3m worldwide, on an estimated budget of only $750,000. Backrooms, another horror film, has made $400m on a budget of about $10m. Hoppers has taken $389m, and Steven Spielberg's Disclosure Day $247m. In the US and Canada, the box office stands at $9.44bn through 13 December, still about $10bn short of the best year since the pandemic. Avengers: Doomsday and Dune: Part Three are expected to take nearly $500m at the domestic box office in their opening weekend.",
+   "source": "TimesLIVE",
+   "url": "https://www.timeslive.co.za/lifestyle/2026-12-18-the-ups-and-downs-of-hollywood-in-2026/",
    "gloss": {
-    "intensive care": "a hospital unit for people who are very seriously ill",
-    "respiratory": "connected with breathing",
-    "false": "not true",
-    "spread": "to reach many people quickly",
-    "rely on": "to trust and depend on something",
-    "syndicate": "an organisation that represents workers in one profession"
+    "box office": "the money a film earns from ticket sales",
+    "worldwide": "in all countries",
+    "budget": "the amount of money planned for making something",
+    "domestic": "inside the home country, here the US and Canada",
+    "opening weekend": "the first Friday to Sunday that a film is shown"
    }
   },
   {
-   "id": "n2026-12-22-9",
+   "id": "n2026-12-23-9",
    "cat": "Business",
-   "title": "Wall Street rises for a fourth straight day",
-   "text": "The S&P 500 and Nasdaq both rose on Monday for a fourth day in a row. Shares in Alphabet and Meta led the gains. Shares in semiconductor companies were weak. The market summary appeared in The Standard's morning recap on Tuesday, and it also noted that chip stocks did not share in the rise.",
-   "source": "The Standard (Hong Kong)",
-   "url": "https://www.thestandard.com.hk/news/article/352016/Morning-Recap-December-22-2026",
+   "title": "Bank of England holds rates at 4% after close vote",
+   "text": "The Bank of England has kept interest rates at 4 per cent, after the committee voted 5-4 to hold. Markets had expected a rise to 4.25 per cent. Inflation was 3.6 per cent in the year to November, unchanged from October, and the Bank expects it to peak at 4 per cent in mid-2027. Governor Andrew Bailey said it was a close decision. The Bank said oil and wholesale gas prices have each fallen by about 20 per cent since November, but a further rise could come in February.",
+   "source": "ITV News",
+   "url": "https://www.itv.com/news/2026-12-17/bank-of-england-holds-interest-rates-at-4-but-warns-of-possible-rises-ahead",
    "gloss": {
-    "shares": "the small parts of a company that people can buy",
-    "semiconductor": "a material used to make computer chips; also the industry that makes them",
-    "in a row": "one after another without a break",
-    "investor": "a person who puts money into a business to make a profit",
-    "lead the gains": "to be the main reason prices went up",
-    "look ahead to": "to think about something in the future"
+    "interest rate": "the cost of borrowing money, shown as a percentage",
+    "inflation": "the rate at which prices rise over time",
+    "committee": "a small group chosen to make decisions",
+    "peak": "to reach the highest point",
+    "wholesale": "sold in large amounts to businesses, not to the public"
    }
   },
   {
-   "id": "n2026-12-22-10",
+   "id": "n2026-12-23-10",
    "cat": "Games",
    "title": "GTA VI sweeps PlayStation Blog awards",
-   "text": "Sony has announced the winners of the PlayStation Blog Game of the Year Awards. Grand Theft Auto VI won nine Platinum awards in 19 categories, including Best Story and Best Soundtrack. GTA Online won Best Ongoing Game, so Rockstar Games holds 11 of the 19 top prizes. Rockstar was also named Studio of the Year. Sony says GTA VI had more than 39 million unique PS5 players over four days in November, although this figure has not been checked by anyone outside the company.",
-   "source": "Insert Future",
-   "url": "https://insertfuture.com/en/article/gta-6-playstation-blog-game-of-the-year-2026-winners",
+   "text": "Grand Theft Auto VI has won nine Platinum trophies at the 2026 PlayStation Blog Game of the Year Awards, announced on 18 December. They include Best PS5 Game, Best Story and Best Soundtrack, and Rockstar Games was named Studio of the Year. GTA Online won Best Ongoing Game, the studio's 11th Platinum trophy. Hades II took Best Independent Game, and The Witcher 4 was voted Most Anticipated Game of 2027 and Beyond. Public voting had opened on 1 December.",
+   "source": "Inven Global",
+   "url": "https://www.invenglobal.com/articles/30225/grand-theft-auto-vi-sweeps-playstation-blog-game-of-the-year-awards-with-nine-platinum-trophies",
    "gloss": {
-    "sweep": "to win almost all of the prizes in a contest",
-    "category": "a group of things of the same type",
+    "sweep": "to win almost everything in a competition",
+    "platinum": "the top level of award in these prizes",
+    "soundtrack": "the music in a game or film",
     "ongoing": "still continuing",
-    "unique players": "each person counted only once",
-    "verify": "to check that something is true",
-    "figure": "a number"
+    "anticipated": "looked forward to with excitement"
    }
   }
  ]
