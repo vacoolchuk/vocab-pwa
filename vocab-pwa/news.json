@@ -1,155 +1,155 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "intro": "Ten stories from the last day or so, rewritten in plain British English. Tap any word you don't know.",
  "items": [
   {
-   "id": "n2027-01-01-1",
+   "id": "n2027-01-02-1",
    "cat": "World",
-   "title": "World welcomes 2027 with fireworks and bells",
-   "text": "People around the world have welcomed 2027 with fireworks, music and traditional ceremonies. Kiribati was among the first places to enter the new year, and crowds in Auckland watched fireworks from the Sky Tower. In Sydney, the midnight show used more than nine tonnes of fireworks over 12 minutes, even though it rained. Buddhist temples in Japan rang their bells 108 times, and the mayor of Seoul helped ring the bell at the Bosingak pavilion. Rome limited fireworks because of concerns for pets and wildlife.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies",
+   "title": "US strike on Cuban drone site reported",
+   "text": "The United States bombed a drone facility in Casablanca, a district of Havana, on 28 December, according to reports. A Cuban official said the site made about 20 to 30 aerial drones and 50 naval drones for defence. Cuba has released footage of the site and says the drones were purely defensive. In his New Year message, Raul Castro called for unity, while President Trump said he would strengthen the United States as a dominant superpower.",
+   "source": "La Nación",
+   "url": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-cuba-en-vivo-raul-castro-envio-un-mensaje-al-pueblo-cubano-y-aseguro-que-nid01012027/",
    "gloss": {
-    "revellers": "people who are enjoying a party or celebration",
-    "ceremony": "a formal event held on a special occasion",
-    "tonne": "a unit of weight equal to 1,000 kilograms",
-    "pavilion": "a light building used for events or shelter",
-    "limit": "to keep something at a fixed or lower amount"
+    "facility": "a building or place built for a particular purpose",
+    "footage": "film or video of an event or place",
+    "call for": "to ask publicly for something to happen",
+    "dominant": "stronger or more powerful than all others",
+    "superpower": "a country with very great military and political power"
    }
   },
   {
-   "id": "n2027-01-01-2",
+   "id": "n2027-01-02-2",
    "cat": "World",
-   "title": "Iran to host regional talks in Tehran",
-   "text": "Iran plans to host a regional diplomatic meeting in Tehran on 3 January. Foreign ministers from Pakistan, Qatar, Turkey, Saudi Arabia and Egypt are expected to attend. The talks are likely to cover regional security, diplomatic cooperation and a possible regional security framework. The meeting comes at a time of continuing tension between Tehran and Washington. No further details about the agenda have been published so far.",
-   "source": "Dainik Jagran English",
-   "url": "https://english.dainikjagranmpcg.com/international/world-news-roundup-new-year-2027-celebrations-trumps-canada-tariff/article-55759",
+   "title": "US and Israel resume operations against Iran",
+   "text": "The United States and Israel have resumed operations against Iran, according to AP headlines published on 1 January. Reports also mention explosions in Tehran, and President Trump has threatened Iran's energy infrastructure. In Gaza, at least 18 people were killed in Israeli strikes, including seven from one family. In Cuba, the activist Manuel Cuesta Morúa was released but placed under house arrest. These are early reports, so some details may change.",
+   "source": "Associated Press",
+   "url": "https://www.inquirer.com/wires/ap/ap-top-headlines-703-pm-est-20270101.html",
    "gloss": {
-    "foreign minister": "the government minister who deals with relations with other countries",
-    "framework": "a basic set of rules or ideas for a plan",
-    "tension": "a feeling of worry when people or countries disagree",
-    "agenda": "a list of things to be discussed at a meeting",
-    "come at a time of": "to happen during a particular period of difficulty"
+    "resume": "to start again after a break",
+    "infrastructure": "the basic systems a country needs, such as power and roads",
+    "strike": "a military attack, often from the air",
+    "house arrest": "a punishment in which a person must stay at home",
+    "threaten": "to say that you may harm or punish someone"
    }
   },
   {
-   "id": "n2027-01-01-3",
+   "id": "n2027-01-02-3",
    "cat": "UK",
-   "title": "New Year Honours recognise 1,171 people",
-   "text": "The King's New Year Honours list for 2027 names 1,171 recipients. Nick Park, the creator of Wallace and Gromit, has been knighted for services to animation, the creative industries and charity. Sarah Storey, the Paralympian, has become a Dame for services to active travel. Matthew Jukes, a deputy commissioner at the Metropolitan Police, has been knighted for policing. Former football manager Chris Hughton has received an OBE.",
-   "source": "UK News in Pictures",
-   "url": "https://uknip.co.uk/news/uk/uk-news/new-year-honours-2027-nick-park-shirley-ballas-sarah-millican/",
+   "title": "Cold and wintry start to 2027 across the UK",
+   "text": "The UK has begun 2027 with cold, wintry weather, the Met Office has said. New Year's Day brought wet and windy conditions to southern England and Wales, and Storm Eric, named by Météo-France, could bring gusts of 60 to 70 mph. Saturday is colder and mostly brighter, with frost and icy stretches first thing and highs of 4 to 5°C. Showers may fall as snow over higher ground in Scotland and northern England. There are signs of milder weather next week, but this is uncertain.",
+   "source": "Met Office",
+   "url": "https://www.metoffice.gov.uk/blog/2026/weekend-weather-a-cold-and-wintry-start-to-2027",
    "gloss": {
-    "honours list": "an official list of people given awards by the King",
-    "recipient": "a person who receives something",
-    "knight": "to give someone the title 'Sir' as an honour",
-    "deputy commissioner": "a senior police officer ranking below the top officer",
-    "active travel": "walking, cycling and other travel using your own energy"
+    "gust": "a sudden strong rush of wind",
+    "frost": "a thin white layer of ice on the ground outside",
+    "icy": "covered with ice, or very cold",
+    "higher ground": "hills and mountains",
+    "mild": "warmer than usual for the time of year"
    }
   },
   {
-   "id": "n2027-01-01-4",
+   "id": "n2027-01-02-4",
    "cat": "Football",
-   "title": "Liverpool beat Villa 5-2 in seven-goal game",
-   "text": "Liverpool won 5-2 at Aston Villa on Thursday and moved into the Champions League places. Trey Nyoni, Alex Mac Allister, Federico Chiesa, Lewis Koumas and Florian Wirtz scored for the visitors. Pau Torres and John McGinn, from the penalty spot, replied for Villa. Tyrone Mings was sent off for the home side in the first half. The result ended Villa's 13-game unbeaten run in the league, and they finish 2026 in eighth place.",
+   "title": "Liverpool score five at Aston Villa",
+   "text": "Liverpool beat Aston Villa 5-2 on 31 December. Trey Nyoni, Alexis Mac Allister, Federico Chiesa, Lewis Koumas and Florian Wirtz scored for Liverpool, while Pau Torres and John McGinn, from a penalty, replied for Villa. Tyrone Mings was sent off for Villa in the first half. Arsenal won 2-1 at Fulham and lead the table by six points, and Manchester United beat Sunderland 2-0. Liverpool have moved into the Champions League places.",
    "source": "Football360",
    "url": "https://football360.com.au/premier-league-results-liverpool-arsenal-manchester-united-fulham-arbeloa-news/",
    "gloss": {
     "send off": "to order a player to leave the pitch for a serious foul",
-    "penalty spot": "the marked place from which a penalty kick is taken",
-    "unbeaten run": "a series of matches without a defeat",
-    "reply": "to score a goal soon after the other team",
-    "Champions League places": "league positions that qualify a team for European competition"
+    "penalty": "a free shot at goal given after a foul in the box",
+    "lead the table": "to be in first place in the league",
+    "reply": "to score a goal after the other team has scored",
+    "move into": "to reach a new position or place"
    }
   },
   {
-   "id": "n2027-01-01-5",
+   "id": "n2027-01-02-5",
    "cat": "Tennis",
-   "title": "Poland beat USA to reach United Cup final",
-   "text": "Poland beat the United States 2-1 in the United Cup semi-final in Sydney. Hubert Hurkacz defeated Taylor Fritz in two tie-breaks, 7-6, 7-6. Iga Swiatek then lost to Coco Gauff 6-4, 6-2. The tie went to the mixed doubles, where Katarzyna Kawa and Jan Zielinski beat Gauff and Christian Harrison in straight sets. Poland will now play Switzerland in the final.",
-   "source": "Flashscore",
-   "url": "https://www.flashscore.com/news/tennis-tracker-live-scores-results-swiatek-gauff-sabalenka-fritz-medvedev/M9VJFpUq",
+   "title": "United Cup begins in Perth and Sydney",
+   "text": "The United Cup began on 1 January, with group matches in Perth and Sydney until 6 January. Poland are the defending champions after they beat Switzerland 2-1 in 2026. Great Britain are in Group D with Australia and France. The top team in each group and the two best second-placed teams reach the quarter-finals, which start on 6 January in Perth. The semi-finals are on 9 January and the final is on 10 January.",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/tennis/articles/united-cup-live-scores-results-200001536.html",
    "gloss": {
-    "semi-final": "the match before the final",
-    "tie-break": "a short game used to decide a set that is level at six games each",
-    "mixed doubles": "a match with a man and a woman on each team",
-    "in straight sets": "winning without losing a single set",
-    "go to": "to be decided by something, such as a final match"
+    "defending champions": "the winners of the last tournament, who play to keep their title",
+    "group stage": "the first part of a tournament, in which teams play in small groups",
+    "quarter-final": "a match with eight players or teams left in the tournament",
+    "semi-final": "a match with four players or teams left in the tournament",
+    "reach": "to get to a certain stage"
    }
   },
   {
-   "id": "n2027-01-01-6",
+   "id": "n2027-01-02-6",
    "cat": "Tech",
-   "title": "Oracle to borrow $15.7bn for OpenAI chips",
-   "text": "Oracle has agreed to borrow up to $15.7 billion from Broadcom to buy data-centre chips designed by OpenAI. Oracle will own the chips and rent them to OpenAI. Separately, the US plans tighter export controls on AI chips and chip equipment sent to China, starting next week. After the news, shares in Nvidia fell by 2 per cent, and Applied Materials and Lam Research dropped by almost 3 per cent.",
-   "source": "The CODEW",
-   "url": "https://www.thecodew.com/2026/12/daily-tech-briefing-december-31-2026.html",
+   "title": "Five US states declare AI cyber emergencies",
+   "text": "Five US states have declared emergencies after a series of cyberattacks believed to involve artificial intelligence. Maryland acted first on 11 December, after an intrusion took its unemployment portal offline. Missouri, Kansas and Wyoming followed. Virginia then signed a 45-day order that allows up to $12 million in funding and activates its National Guard. The order noted a rise of more than 30 times in global calls for incident response since 1 December.",
+   "source": "Geo News",
+   "url": "https://www.geo.tv/latest/697371-five-states-declare-cyber-emergencies-as-ai-powered-attacks-surge",
    "gloss": {
-    "data centre": "a building full of computers that store and process information",
-    "export controls": "government rules that limit what can be sold to other countries",
-    "equipment": "the tools and machines needed for a job",
-    "shares": "small parts of a company that people can buy and sell",
-    "drop": "to fall in value or level"
+    "declare an emergency": "to officially say that a serious situation needs special action",
+    "intrusion": "an unwanted entry into a computer system",
+    "take offline": "to make a system stop working on the internet",
+    "National Guard": "a US military force that can help in a crisis",
+    "incident response": "the work of dealing with a cyberattack"
    }
   },
   {
-   "id": "n2027-01-01-7",
-   "cat": "Science",
-   "title": "Scientists reveal how a fruit protein tastes sweet",
-   "text": "Researchers at Columbia University's Zuckerman Institute have found how a fruit protein called thaumatin triggers the sensation of sweetness. The protein comes from a fruit grown in West Africa. The team showed that it binds to the human sweet taste receptor and changes the receptor's shape. The study was published in the journal Cell. The scientists say the work could help in developing new protein-based sweeteners.",
-   "source": "BrightSurf",
-   "url": "https://www.brightsurf.com/news/1GRY2KX8/much-sweeter-than-sugar-fruit-protein-gives-up-secrets.html",
-   "gloss": {
-    "receptor": "a part of a cell that reacts to a particular chemical",
-    "bind to": "to attach firmly to something",
-    "trigger": "to make something start to happen",
-    "sweetener": "a substance used instead of sugar to make food sweet",
-    "journal": "a serious publication where scientists publish research"
-   }
-  },
-  {
-   "id": "n2027-01-01-8",
+   "id": "n2027-01-02-7",
    "cat": "Culture",
-   "title": "Ballas, Millican and Goldie honoured",
-   "text": "Several well-known entertainers appear in the New Year Honours list. Shirley Ballas, the Strictly Come Dancing judge, has received an MBE for services to dance and charity. Comedian Sarah Millican has been given an MBE for services to the arts, and broadcaster Steph McGovern has received one for services to broadcasting. The musician Goldie has been made an OBE. Nick Park, the creator of Wallace and Gromit, has been knighted.",
-   "source": "UK News in Pictures",
-   "url": "https://uknip.co.uk/news/uk/uk-news/new-year-honours-2027-nick-park-shirley-ballas-sarah-millican/",
+   "title": "Netflix drama boosts Jeju tourism",
+   "text": "A Netflix drama has boosted tourism on South Korea's Jeju island, the Korea Times reports. Taiwanese interest in Jeju's haenyeo, the island's women divers, grew after the series When Life Gives You Tangerines. Social media mentions rose 970% over three months, and the number of Taiwanese visitors went up 63% to 47,460. South Korea now hopes to turn its K-culture boom into growth for regional tourism.",
+   "source": "The Korea Times",
+   "url": "https://www.koreatimes.co.kr/lifestyle/travel-food/20270102/korea-seeks-to-turn-k-culture-boom-into-growth-for-regional-tourism",
    "gloss": {
-    "entertainer": "a person whose job is to amuse or perform for an audience",
-    "MBE": "Member of the Order of the British Empire, a British honour",
-    "OBE": "Officer of the Order of the British Empire, a higher British honour",
-    "broadcaster": "a person who presents programmes on television or radio",
-    "services to": "the phrase used in honours lists for the work someone is rewarded for"
+    "boost": "to make something increase or improve",
+    "haenyeo": "women divers from Jeju who collect seafood without air tanks",
+    "mention": "a short reference to someone or something",
+    "regional": "connected with one area of a country",
+    "turn into": "to change something into something else"
    }
   },
   {
-   "id": "n2027-01-01-9",
+   "id": "n2027-01-02-8",
    "cat": "Business",
-   "title": "Trump raises tariffs on Canadian cars to 35%",
-   "text": "US President Donald Trump has raised tariffs on Canadian passenger vehicles and car parts from 25 per cent to 35 per cent. The White House said the move addressed concerns about the security of the American car industry. Vehicles that qualify under the USMCA trade deal pay the tariff only on their non-US content. Canadian Prime Minister Mark Carney called the decision entirely unjustified and said it broke US trade obligations. He said his government is reviewing the tariff and will consider measures to protect workers.",
-   "source": "Dainik Jagran English",
-   "url": "https://english.dainikjagranmpcg.com/international/world-news-roundup-new-year-2027-celebrations-trumps-canada-tariff/article-55759",
+   "title": "Think tank puts China's 2026 growth at 0.5%",
+   "text": "The Rhodium Group estimates that China's economy grew by only about 0.5% in 2026. The official figure is 4.6%. The report came out on 29 December. GDP measures the total value of goods and services that a country produces in a year. The gap between the two numbers is large, and official statistics have not confirmed the lower estimate.",
+   "source": "Chiang Rai Times",
+   "url": "https://www.chiangraitimes.com/china/china-gdp-growth/",
    "gloss": {
-    "tariff": "a tax on goods that come from another country",
-    "unjustified": "not fair or not supported by good reasons",
-    "obligation": "something you must do because of a law or agreement",
-    "content": "the parts or materials that something is made from",
-    "break": "to fail to keep a rule or agreement"
+    "GDP": "gross domestic product, the value of everything a country produces in a year",
+    "estimate": "to give an approximate number based on the information you have",
+    "official": "given or approved by a government or authority",
+    "gap": "a big difference between two things",
+    "confirm": "to say or show that something is true"
    }
   },
   {
-   "id": "n2027-01-01-10",
+   "id": "n2027-01-02-9",
    "cat": "Games",
-   "title": "GTA 6 may get a new camera setting",
-   "text": "A dataminer has found a hidden option in GTA 6 called Reduce Vignetting. Its description says it softens camera vignetting effects applied to the screen. The dataminer, known as Tex2, posted the find on 26 December. The setting does not appear in the menu at the moment, and Tex2 says Rockstar could switch it on from its servers. The game's most recent patch was released on 8 December, and it is not clear when the next one will arrive.",
-   "source": "PlayStation LifeStyle",
-   "url": "https://www.playstationlifestyle.net/2026/12/30/gta-6-ps5-update-vignetting-change-leak",
+   "title": "GTA VI passes 65 million sales, analysts say",
+   "text": "Grand Theft Auto VI launched on 19 November 2026 after record pre-orders of 32.5 million copies. Alinea Analytics estimates that the game had sold 65.4 million copies and earned $5.7 billion by 28 December, including about 2.5 million copies in Christmas week. Take-Two has kept its full-year net bookings forecast of $8.0 to $8.2 billion. A report that the online mode could be delayed has not been confirmed.",
+   "source": "KuCoin News",
+   "url": "https://www.kucoin.com/news/flash/gta-6-sales-surge-yet-take-two-stock-falls-2027-outlook-uncertain",
    "gloss": {
-    "dataminer": "a person who looks through a game's files to find hidden content",
-    "vignetting": "a darkening of the edges of a picture or screen",
-    "soften": "to make something less strong",
-    "patch": "a small update that fixes or changes a game",
-    "switch on": "to make a feature start working"
+    "pre-order": "an order for a product before it is on sale",
+    "net bookings": "a measure of sales that a game company reports",
+    "forecast": "a statement about what is expected to happen",
+    "keep": "to stay the same, or to not change something",
+    "delay": "to make something happen later than planned"
+   }
+  },
+  {
+   "id": "n2027-01-02-10",
+   "cat": "Games",
+   "title": "Take-Two chief to speak at CES on 7 January",
+   "text": "Take-Two chief executive Strauss Zelnick and Geoff Keighley of The Game Awards will give a keynote at CES on 7 January. Some fans hope for news about GTA VI Online or a PC version, but neither has been confirmed. The keynote is billed as a look at the next era of interactive entertainment. GameRant notes that CES is a technology show, so big Rockstar announcements there would be unusual.",
+   "source": "GameRant",
+   "url": "https://gamerant.com/gta-6-online-strauss-zelnick-ces-keynote-january-7-2027/",
+   "gloss": {
+    "keynote": "the main speech at a conference or show",
+    "be billed as": "to be advertised or described as something",
+    "interactive": "allowing the user to take part and respond",
+    "confirm": "to say or show that something is true",
+    "announcement": "a public statement about something new"
    }
   }
  ]
